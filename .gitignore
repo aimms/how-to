@@ -65,3 +65,6 @@ Handouts/_build/
 /Articles/157/downloads/WriteOnlyAFewDatabaseTables/MainProject/WebUI/resources/
 /Articles/157/downloads/WriteOnlyAFewDatabaseTables/MainProject/WebUI/webui.json
 /Articles/531/model/WonderfulWebUIWidgets/MainProject/WebUI/resources/javascript/
+
+# uv environment
+.venv/

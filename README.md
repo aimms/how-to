@@ -18,32 +18,40 @@ The folder structure is meant to organize the content into sections on the websi
 Build Locally the HTML documentation
 --------------------------------------
 
-**Requirements:**
- - [Python 3.X, but below 3.10](https://www.python.org/downloads/)
- - [Sphinx package](http://www.sphinx-doc.org/en/master/) (run `python3 -m pip install sphinx==5.3.0`)
- - [Sphinx Design package](https://sphinx-design.readthedocs.io/en/latest/) (run `python3 -m pip install sphinx-design==0.3.0`)
- - [Sphinx Spelling package](https://sphinxcontrib-spelling.readthedocs.io/en/latest/) (run `python3 -m pip install sphinxcontrib.spelling`)
- - [Sphinx AIMMS theme](https://gitlab.com/ArthurdHerbemont/sphinx-aimms-theme) (run `python3 -m pip install sphinx-aimms-theme==0.1.45`)
- - [AIMMS code blocks for PDF](https://gitlab.com/ArthurdHerbemont/aimms-pygments-style) (run `python3 -m pip install aimms-pygments-style`) 
+All aimms docs repos build the same way: with [uv](https://docs.astral.sh/uv/) and the versions pinned in
+`pyproject.toml` (Sphinx 8, sphinx-aimms-theme 1.x). The CI pipeline uses exactly the same setup, so what
+builds here builds there.
 
-Depending on previous installations of python, the above command may be `py` or `python`, instead of `python3`.
+**One-time setup**
 
-After installing all the above requirements, please go to the location of your previously cloned documentation folder:
- * Open a console prompt from this location, using ``ATL+D`` and typing ``cmd`` in the URL of your file explorer (Windows)
- * run ``make html`` (the first time, it may take some time, around 20 secs. progress is shown in your console)
- > 💡 You may also run `python3 -msphinx . _build/html` (to be sure to use a specific python version). [More docs](https://www.sphinx-doc.org/en/master/man/sphinx-build.html)
+1. Install uv: `winget install astral-sh.uv` on Windows, or `curl -LsSf https://astral.sh/uv/install.sh | sh` on macOS and Linux.
+2. Run `uv sync`. It creates a `.venv` folder with Python 3.11 and the exact packages of `uv.lock`.
 
-<details>
-<summary>
-<b>Click me to show more info on console output 👇</b>
-</summary>
+**Build**
 
-* As you may see at the bottom of the wonderfully colored prompt, **your html pages are in `_build\html` folder**, located in the current working directory (the same as always). You may check the build by opening any of those.
-* The red text are warnings (any error would actually break the building process, as in AIMMS): **Those warnings should be avoided**. Most of the time, this is due to a misuse of sphinx. You may correct them yourself, because your are awesome. Or let them be because your don't understand them. In any case, through your development please mind that **you should avoid to create any new warnings** (ask around if you don't understand)
-* Be aware to make title underline longer than the title itself 
-* ⚠️ file names are case sensitive on linux, and not on windows. Thus, your build may break on gitlab/github, and not locally on your computer. 
+```
+uv run sphinx-build -b html . _build/html
+```
 
-</details>
+Open `_build/html/index.html` in your browser. The pipeline runs the same command with `-W --keep-going`,
+which turns every warning into an error: run `uv run sphinx-build -W --keep-going -b html . _build/html`
+before you push.
+
+**Live preview**: rebuilds and refreshes the browser each time you save a file.
+
+```
+uv run --group dev sphinx-autobuild . _build/html
+```
+
+**Spell check**: `uv run sphinx-build -b spelling . _build/spelling`. It needs the enchant library: included
+on Windows, `sudo apt install libenchant-2-2` on Ubuntu, `brew install enchant` on macOS.
+
+**Try a theme change before it is released**: in the sphinx-aimms-theme repo, run
+`scripts\test-docs.ps1 -Repo ..\how-to`. It builds this repo with the theme from your folder and
+changes nothing here.
+
+> File names are case sensitive on Linux (the pipeline) but not on Windows, and a title underline must be at
+> least as long as the title.
 
 > **💡1:** GitLab CI is following exactly the same process when building the documentation in the pipeline. This is defined in the [.gitlab-ci.yml](.gitlab-ci.yml) file. More details below
 
@@ -56,7 +64,7 @@ Run spell checking locally
 
 After installing all the above requirements, please go to the location of your previously cloned documentation folder:
  * Open a console prompt from this location, using ``ATL+D`` and typing ``cmd`` in the URL of your file explorer (Windows)
- * run `python3 -msphinx -b spelling . _build/spelling` (depending on you python this could be just `py` or `python` instead of `python3`; the first time, it may take some time, around 20 secs. progress is shown in your console).
+ * run `uv run sphinx-build -b spelling . _build/spelling` (depending on you python this could be just `py` or `python` instead of `python3`; the first time, it may take some time, around 20 secs. progress is shown in your console).
 
 <details>
 <summary>

@@ -1,62 +1,119 @@
+.. Example home page for a help site (how-to). Copy into the site's index.rst and
+   keep the site's own hidden toctree below it. Needs sphinx_design.
+   Theme options used: home_search_suggestions, ideas_url, support_url, elearning_url.
 
-.. raw:: html
-    
-    <br>
-    <h1 class="home_header">Welcome to How-To</h1>
+.. meta::
+   :description: Practical guides, worked examples and fixes for building with aimms.
 
+How-To
+======
 
-AIMMS How-To website is a knowledge base for everyone involved in projects that use AIMMS, including developers, network administrators, 
-application end-users, and business process stakeholders.
+.. grid:: 1 1 3 3
+    :gutter: 3
+    :class-container: aimms-home-paths
 
-You'll find tutorials, best practices, and practical guidance for using AIMMS Optimization Tooling, including help topics in mathematical modeling, solvers, AIMMS Language, 
-and building applications in optimization and prescriptive analytics. You'll also find support for troubleshooting errors and handling deprecations.
+    .. grid-item-card:: Getting started
+        :link: Articles/363/363-getting-started-aimms
+        :link-type: doc
+        :class-card: aimms-path aimms-path-lime
 
-.. grid:: 3
-    :gutter: 4
+        New to aimms? Install, build your first model and run it.
 
-    .. grid-item-card::  AIMMS Language
-        :img-top: Images/AIMMS-Language-home.png
-        :link: https://how-to.aimms.com/aimms-language/index.html
+    .. grid-item-card:: Example apps
+        :link: C_Examples/index
+        :link-type: doc
+        :class-card: aimms-path aimms-path-beige
 
-        Create complex optimization models easily with AIMMS Language using clear, intuitive syntax for real-world decision support.
+        Download complete projects and open them in aimms.
 
-    .. grid-item-card::  Algorithmic Capabilities
-        :img-top: Images/AC-home.png
-        :link: https://how-to.aimms.com/algorithmic-capabilities/index.html
+    .. grid-item-card:: Software evolution
+        :link: software-evolution/index
+        :link-type: doc
+        :class-card: aimms-path aimms-path-black
 
-        Solve complex optimization problems efficiently with AIMMS algorithmic tools, designed for speed, flexibility, and accuracy.
+        Upgrading? Deprecations, migrations and what changed.
 
-    .. grid-item-card::  Sensai
-        :img-top: Images/SENSAI-home.png
-        :link: https://how-to.aimms.com/aimms-sensai/index.html
+Browse by topic
+---------------
 
-        Sensai Apps embeds an AI assistant in AIMMS applications, 
-        letting users query and improve models and get results in plain language.
+.. grid:: 1 2 3 3
+    :gutter: 2
+    :class-container: aimms-home-topics
 
-    .. grid-item-card::  AIMMS Cloud
-        :img-top: Images/AIMMS-PRO-Cloud-Platform-home.png
-        :link: https://how-to.aimms.com/aimms-pro-cloud-platform/index.html
+    .. grid-item-card:: Licensing
+        :link: licensing/index
+        :link-type: doc
 
-        Deploy AIMMS apps flexibly with guidance, best practices, and tools to ensure secure, scalable, and efficient delivery.
+    .. grid-item-card:: AIMMS IDE
+        :link: aimms-ide/index
+        :link-type: doc
 
-    .. grid-item-card::  WebUI
-        :img-top: Images/WebUI-home.png
-        :link: https://how-to.aimms.com/webui/index.html
+    .. grid-item-card:: AIMMS Language
+        :link: aimms-language/index
+        :link-type: doc
 
-        Build interactive, real-time dashboards to explore data and model results, enabling clear insights across teams and industries.
+    .. grid-item-card:: Algorithmic Capabilities
+        :link: algorithmic-capabilities/index
+        :link-type: doc
 
-    .. grid-item-card::  Examples
-        :img-top: Images/AIMMS-Libraries-home.png
-        :link: https://how-to.aimms.com/C_Examples/index.html
+    .. grid-item-card:: SENSAI
+        :link: aimms-sensai/index
+        :link-type: doc
 
-        Explore AIMMS open source projects you can learn from, use, and expand into your own solutions for faster development.    
+    .. grid-item-card:: AIMMS Libraries
+        :link: aimms-libraries/index
+        :link-type: doc
 
-    .. grid-item-card::  Toolkit
-        :img-top: Images/Toolkit-home.png
-        :link: https://how-to.aimms.com/C_Toolkit/index.html
+    .. grid-item-card:: PRO and Cloud
+        :link: aimms-pro-cloud-platform/index
+        :link-type: doc
 
-        Use and customize open source toolkits to extend and enhance your AIMMS apps with reusable components and shared logic.
+    .. grid-item-card:: Integrations and Data Exchange
+        :link: integrations-data-exchange/index
+        :link-type: doc
 
+    .. grid-item-card:: WebUI
+        :link: webui/index
+        :link-type: doc
+
+    .. grid-item-card:: Toolkit
+        :link: C_Toolkit/index
+        :link-type: doc
+
+Recently added
+--------------
+
+.. container:: aimms-home-recent
+
+    * :doc:`Articles/593/593-dollar-or-pipe`
+    * :doc:`Articles/591/591-hiding-widget-header`
+    * :doc:`Articles/336/336-using-annotations`
+    * :doc:`Articles/571/571-ci-cd-guide`
+    * :doc:`Articles/572/572-progress-webui`
+    * :doc:`Articles/567/567-python-client`
+
+    :doc:`All recent articles <Recently_added>`
+
+Example apps
+------------
+
+.. grid:: 1 2 3 3
+    :gutter: 3
+
+    .. grid-item-card:: Contract Allocation
+        :img-top: Articles/383/images/project-960-high.gif
+        :link: Articles/383/383-contract-allocation
+        :link-type: doc
+
+    .. grid-item-card:: Employee Scheduling
+        :img-top: Articles/387/images/project-960-high.gif
+        :link: Articles/387/387-employee-scheduling
+        :link-type: doc
+
+    .. grid-item-card:: Knapsack
+        :img-top: Articles/390/images/project-960-high.gif
+        :link: Articles/390/390-knapsack-problem
+        :link-type: doc
 
     
 -----------------------------------------------------------

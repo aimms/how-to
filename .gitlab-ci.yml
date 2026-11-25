@@ -3,6 +3,8 @@ stages:
   - doc_build
   - doc_deploy
 
+# Sphinx and its extensions come from pyproject.toml / uv.lock (uv sync), not from the image,
+# so CI and a local build use exactly the same versions.
 .run_on_dockerhost: &run_on_dockerhost
   tags:
     - docker20
@@ -12,6 +14,7 @@ stages:
     # so Git refuses to trust it ("detected dubious ownership"). This makes Sphinx
     # unable to read per-page "last updated" dates. Trust the checkout directory.
     - git config --global --add safe.directory "$CI_PROJECT_DIR"
+    - uv sync --quiet
 
 # Two linkcheck runs, the same pair every AIMMS docs repo has: the gating one
 # checks only links internal to this project, the informational one also checks
@@ -23,26 +26,26 @@ linkcheck:
   variables:
     SPHINX_IGNORE_EXTERNAL_LINKS: "true"
   script:
-    - sphinx-build -W --keep-going -b linkcheck . _build/linkcheck
+    - uv run sphinx-build -W --keep-going -b linkcheck . _build/linkcheck
 
 linkcheck_external:
   <<: *run_on_dockerhost
   stage: doc_test
   script:
-    - sphinx-build -W --keep-going -b linkcheck . _build/linkcheck
+    - uv run sphinx-build -W --keep-going -b linkcheck . _build/linkcheck
   allow_failure: true
 
 spellcheck:
   <<: *run_on_dockerhost
   stage: doc_test
   script:
-    - sphinx-build -W --keep-going -b spelling . _build/spelling
+    - uv run sphinx-build -W --keep-going -b spelling . _build/spelling
 
 build:
   <<: *run_on_dockerhost
   stage: doc_test
   script:
-    - sphinx-build -W --keep-going -b html . _build/html
+    - uv run sphinx-build -W --keep-going -b html . _build/html
 
 # Every branch gets its own parallel Pages deployment at:
 #   <CI_PAGES_URL>/<branch-slug>/
@@ -89,7 +92,7 @@ build_staging:
     name: docs-staging/$CI_COMMIT_REF_SLUG
     url: $CI_PAGES_URL
   script:
-    - sphinx-build -b html . _build/html
+    - uv run sphinx-build -b html . _build/html
     # Pages publishes the "public" directory at the repository root
     - rm -rf public
     - mv _build/html public
@@ -106,7 +109,7 @@ deploy:
       when: on_success
     - when: never
   script:
-    - sphinx-build -b html . _build/html
+    - uv run sphinx-build -b html . _build/html
     - bash load_ssh_key_for_deploy.sh
     - ssh support@data.aimms.com rm -f -r /home/aimms/www/how-to.aimms.com/staging/
     - rsync -rt _build/html/ support@data.aimms.com:/home/aimms/www/how-to.aimms.com
@@ -119,7 +122,7 @@ az_deploy:
       when: on_success
     - when: never
   script:
-    - sphinx-build -b html . _build/html
+    - uv run sphinx-build -b html . _build/html
     - az storage copy -s '_build/html' --recursive --destination-container '$web' -- --overwrite=true --as-subdir=false
     - bash load_ssh_key_for_deploy.sh
     # - ssh support@data.aimms.com rm -f -r /home/aimms/www/how-to-staging/staging/
@@ -132,7 +135,7 @@ upload_html_to_rfx_blob:
       when: on_success
     - when: never
   script:
-    - sphinx-build -b html . _build/html
+    - uv run sphinx-build -b html . _build/html
     - mkdir -p _build/flat
     - |
       set -eo pipefail
