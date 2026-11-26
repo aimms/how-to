@@ -9,7 +9,7 @@ UI Tools Library
 
 .. image:: https://img.shields.io/badge/AIMMS-26.8-white?style=for-the-badge&labelColor=009B00&color=00D400
 
-.. image:: https://img.shields.io/badge/WebUI-26.10-white?style=for-the-badge&labelColor=009B00&color=00D400
+.. image:: https://img.shields.io/badge/WebUI-26.10.1.0-white?style=for-the-badge&labelColor=009B00&color=00D400
 
 .. meta::
    :description: The AIMMS toolkit library libUITools helps to convert WinUI applications to WebUI: a progress procedure that works in both WinUI and WebUI, and a notification manager with a WebUI page.
