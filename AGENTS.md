@@ -79,10 +79,13 @@ Create a scenario
 
 ```
 
-- **description:** one sentence of 120 to 160 characters that says what the reader can do or
+- **Every page has a meta block** with both fields, the home page and section index pages
+  included.
+- **description:** one sentence of 120 to 160 characters (160 is the hard maximum, spaces
+  included; search engines cut longer text) that says what the reader can do or
   learn on this page. Plain text, no markup, no "This page...", not a copy of the title. The
   theme shows it under the title, and search engines show it in their results.
-- **keywords:** 5 to 10 comma-separated terms people would search for: the main topic, its
+- **keywords:** 5 to 10 comma-separated terms (never more than 10) people would search for: the main topic, its
   synonyms, the aimms names of the things involved, and the words a customer would use.
 - New pages always get both. When you edit a page that has no meta block, add one.
 - To list the pages that miss one, from the theme repo:
@@ -141,6 +144,10 @@ Create a scenario
   compatibility limits, experimental features and performance warnings, `.. tip::` and
   `.. warning::` when they fit. Lowercase directive, blank line after it, content indented.
   Only when the reader must not miss it; at most a few per page.
+- **Toctrees:** every `.. toctree::` has `:maxdepth: 1`, so a section page lists only its
+  direct children (the menu on the left shows the deeper levels). The hidden toctree in
+  `index.rst` also has `:titlesonly:`. Entries are file names without `.rst`, lowercase with
+  hyphens, no spaces. Every page is in exactly one toctree.
 - **Tables:** `.. list-table::` for anything with more than plain text in the cells.
 - **No other raw HTML** and no inline styles: the theme does the look.
 - **Do not add** "Help & feedback" blocks, Previous/Next links, support menus or "Last
