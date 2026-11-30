@@ -62,7 +62,7 @@ To play a sound, put the file name in a string parameter, for example ``sp_sound
 .. code-block:: aimms
     :linenos:
 
-    sp_soundFile :="Sounds/solve-finished.wav";
+    sp_soundFile :="Sounds/birds.wav";
     py::run_python_statement(formatString("play_wav(r\"%s\")", sp_soundFile));
 
 The ``r`` before the string makes it a raw Python string, so backslashes in a Windows path are not read as
