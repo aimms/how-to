@@ -13,3 +13,5 @@ Python-Bridge
    /Articles/689/689-nice-to-meet-you-pyaimms
    /Articles/680/680-running-aimms-app
    /Articles/676/676-leveraging-python-lib
+   /Articles/413/413-sending-email-from-aimms
+   /Articles/719/719-playing-a-sound

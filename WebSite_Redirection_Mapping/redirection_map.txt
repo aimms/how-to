@@ -119,3 +119,4 @@ Articles/711/711-tips-and-tricks-winui-to-webui.rst	Articles/718/718-winui-to-we
 Articles/711/711-skill-aimms-workflow-panel.rst	Articles/718/718-winui-to-webui.rst
 Articles/711/711-skill-buttons-to-secondary-action.rst	Articles/718/718-winui-to-webui.rst
 software-evolution/winui-to-webui/index.rst	Articles/718/718-winui-to-webui.rst
+Articles/413/413-e-mail-and-sound-support.rst	Articles/413/413-sending-email-from-aimms.rst
