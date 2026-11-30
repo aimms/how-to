@@ -10,11 +10,11 @@ Performance & Memory
    :titlesonly:
 
 
-   /Articles/144/144-Stopwatch
-   /Articles/125/125-execution-efficiency
-   /Articles/612/612-reduce-memory-use
-   /Articles/134/134-Monitoring-Memory-Use
-   /Articles/170/170-memory-in-use
-   /Articles/613/613-improve-efficiency-and-performance
-   /Articles/713/713-reclaiming-memory-between-data-instances
+   /articles/144/144-Stopwatch
+   /articles/125/125-execution-efficiency
+   /articles/612/612-reduce-memory-use
+   /articles/134/134-Monitoring-Memory-Use
+   /articles/170/170-memory-in-use
+   /articles/613/613-improve-efficiency-and-performance
+   /articles/713/713-reclaiming-memory-between-data-instances
       

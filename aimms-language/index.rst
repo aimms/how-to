@@ -1,7 +1,3 @@
-.. image:: /Images/AIMMS-Language.png
-   :scale: 130
-   :align: right
-
 AIMMS Language
 ========================
 
@@ -26,7 +22,7 @@ Procedures & Execution Flow, Performance & Memory, Debugging & Logging, Modeling
    :maxdepth: 1
    :titlesonly:
 
-   /Articles/151/151-version-control-aimmspack-backup
+   /articles/151/151-version-control-aimmspack-backup
    identifiers-data-modeling/index
    procedures-execution-flow/index
    performance-memory/index

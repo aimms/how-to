@@ -13,7 +13,7 @@ Here, you can find documentation about it:
 .. toctree::
    :maxdepth: 1
 
-   /Articles/85/85-using-axll-library   
-   /Articles/197/197-reading-data-from-excel
-   /Articles/228/228-data-ranges
-   /Articles/122/122-AXLL-Library
+   /articles/85/85-using-axll-library   
+   /articles/197/197-reading-data-from-excel
+   /articles/228/228-data-ranges
+   /articles/122/122-AXLL-Library

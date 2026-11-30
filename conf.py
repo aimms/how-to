@@ -129,7 +129,12 @@ language = 'en'
 # List of patterns, relative to source directory, that match files and
 # directories to ignore when looking for source files.
 # This patterns also effect to html_static_path and html_extra_path
-exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
+# .venv: uv sync creates it in the repo (locally and in CI); Sphinx must not read it.
+exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', '.venv', '.venv-*']
+
+# Sphinx 5+ no longer looks up a plain :doc:`page` in the intersphinx inventories
+# (default ['std:doc']). The articles rely on it, so keep the Sphinx 4 behaviour.
+intersphinx_disabled_reftypes = []
 
 # The name of the Pygments (syntax highlighting) style to use.
 pygments_style = 'default'
@@ -177,19 +182,17 @@ html_theme_options = {
  #   'includehidden': True,
  #   'titles_only': False
     'doc_title' : 'How-To',
+    'home_search_suggestions': 'WinUI to WebUI, SENSAI, WebUI, AIMMS Cloud, Licensing, Data Exchange',
     'home_page_title': 'AIMMS How-To',
     'home_page_description': "AIMMS How-To is a support knowledge base for everyone involved in projects that use AIMMS. You'll find help tutorials, best practices, and practical guidance for using AIMMS Optimization Tooling.",
     'display_community_embeddable' : Display_3rd_Party_Extensions,
     'google_tag_manager_id': 'GTM-5T37RFM',
     'generate_google_tag_manager' : Display_3rd_Party_Extensions,
     'display_algolia_search': Display_3rd_Party_Extensions,
-    'aimms_support_menu_id': 'howto',
-    'generate_aimms_support_menu' : True,
     'algolia_appid': 'IW8ZL7FCKQ',
     'algolia_appkey': '6673ed276a44e7ddcb8638d7c41cf2e3',
     'algolia_indexname':'aimms_how-to',
     'algolia_hitsperpage': 20,
-    'display_help_and_feedback' : True,
     'is_github' : True,
     'repo_url' : "https://github.com/aimms/how-to",
 
@@ -200,7 +203,7 @@ html_last_updated_fmt = '%b %d, %Y'
 # Add any paths that contain custom static files (such as style sheets) here,
 # relative to this directory. They are copied after the builtin static files,
 # so a file named "default.css" will overwrite the builtin "default.css".
-html_static_path = ['_static']
+html_static_path = []  # the theme brings its own static files
 
 
 # The following "context" is passed to templates in _templates folder
@@ -306,3 +309,71 @@ html_extra_path = ['robots.txt', 'ContentIndex.html']
 
 highlight_language = 'aimms'
 numfig = True
+
+# Icons for the big sections: next to the page title and on the home page cards.
+# The names are the icons in sphinx-aimms-theme (sphinx_aimms_theme/icons).
+html_theme_options['section_icons'] = {
+    'articles/363/363-getting-started-aimms': 'start',
+    'licensing/index':                        'key',
+    'aimms-ide/index':                        'ide',
+    'aimms-language/index':                   'code',
+    'algorithmic-capabilities/index':         'bars',
+    'aimms-sensai/index':                     'sparkle',
+    'aimms-libraries/index':                  'books',
+    'aimms-pro-cloud-platform/index':         'cloud',
+    'integrations-data-exchange/index':       'exchange',
+    'webui/index':                            'webui',
+    'software-evolution/index':               'history',
+    'examples/index':                       'box',
+    'toolkit/index':                        'toolbox',
+}
+
+# The Learn and download cards on the home page
+html_theme_options['section_icons'].update({
+    'https://documentation.aimms.com/': 'book',
+    'https://elearning.aimms.com/': 'cap',
+    'https://www.aimms.com/support/downloads/#aimms-dev-download': 'download',
+    'https://www.aimms.com/support/downloads/#aimms-other-download': 'box',
+})
+
+# --- Old URLs keep working ---------------------------------------------------------------
+# The folders Articles, C_Examples and C_Toolkit were renamed to articles, examples and
+# toolkit (lowercase URLs). After each build, every page under those folders also gets a
+# small page at its old URL that sends the reader on (keeping any #anchor), so links from
+# search engines, the community, GitHub READMEs and the other help sites still work.
+OLD_FOLDERS = {'articles/': 'Articles/', 'examples/': 'C_Examples/', 'toolkit/': 'C_Toolkit/'}
+
+_REDIRECT = """<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>This page has moved</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{canonical}">
+<meta http-equiv="refresh" content="0; url={rel}">
+<script>location.replace("{rel}" + location.hash);</script>
+</head><body><p>This page has moved to <a href="{rel}">{canonical}</a>.</p></body></html>
+"""
+
+
+def _write_old_urls(app, exception):
+    if exception or app.builder.format != 'html':
+        return
+    import os
+    base = html_baseurl.rstrip('/') + '/'
+    for doc in app.env.found_docs:
+        for new, old in OLD_FOLDERS.items():
+            if doc.startswith(new):
+                target = app.builder.get_target_uri(doc)
+                path = os.path.join(app.outdir, old + target[len(new):])
+                page = os.path.join(app.outdir, target)
+                # Windows: Articles and articles are the same folder; never overwrite the page
+                if os.path.exists(path) and os.path.samefile(path, page):
+                    continue
+                os.makedirs(os.path.dirname(path), exist_ok=True)
+                with open(path, 'w', encoding='utf-8') as f:
+                    # relative, so it also works on staging and in a local build
+                    rel = '../' * (old + target[len(new):]).count('/') + target
+                    f.write(_REDIRECT.format(rel=rel, canonical=base + target))
+
+
+def setup(app):
+    app.connect('build-finished', _write_old_urls)

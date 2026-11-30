@@ -15,6 +15,6 @@ Here, you can find documentation about it:
 .. toctree::
    :maxdepth: 1
 
-   /Articles/104/104-using-email-client-library
-   /Articles/111/111-creating-email-templates
+   /articles/104/104-using-email-client-library
+   /articles/111/111-creating-email-templates
    

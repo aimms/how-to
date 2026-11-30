@@ -17,6 +17,6 @@ Here, you can find documentation about it:
 .. toctree::
    :maxdepth: 1
    
-   /Articles/378/378-single-user-developer-license
-   /Articles/195/195-transfer-developer-license
-   /Articles/89/89-license-nodelock-error
+   /articles/378/378-single-user-developer-license
+   /articles/195/195-transfer-developer-license
+   /articles/89/89-license-nodelock-error

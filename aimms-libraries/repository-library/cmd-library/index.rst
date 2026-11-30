@@ -10,8 +10,8 @@ This section offers guidance on installing and using CDM.
    :maxdepth: 1
    :titlesonly:
 
-   /Articles/673/673-adding-cdm-in-your-project
-   /Articles/675/675-cdm-troubleshooting
+   /articles/673/673-adding-cdm-in-your-project
+   /articles/675/675-cdm-troubleshooting
 
 
 

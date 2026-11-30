@@ -15,9 +15,9 @@ Here, you can find documentation about it:
    :maxdepth: 1
    :titlesonly:
 
-   /Articles/137/137-Small-Rostering
-   /Articles/140/140-Scheduling-Project-Planning
-   /Articles/142/142-Narrowing-Time-Windows
+   /articles/137/137-Small-Rostering
+   /articles/140/140-Scheduling-Project-Planning
+   /articles/142/142-Narrowing-Time-Windows
    vehicle-routing/index
 
 

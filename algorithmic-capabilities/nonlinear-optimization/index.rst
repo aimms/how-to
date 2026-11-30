@@ -15,7 +15,7 @@ Here, you can find documentation about it:
    :maxdepth: 1
    :titlesonly:
 
-   /Articles/367/367-convex-minlp
-   /Articles/366/366-aoa-for-minlp
-   /Articles/365/365-nonlinear-presolve
-   /Articles/192/192-solve-minlp-with-outer-approximation
+   /articles/367/367-convex-minlp
+   /articles/366/366-aoa-for-minlp
+   /articles/365/365-nonlinear-presolve
+   /articles/192/192-solve-minlp-with-outer-approximation

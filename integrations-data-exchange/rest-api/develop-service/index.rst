@@ -18,9 +18,9 @@ a service, by using the **tasks methods** of the `AIMMS Rest API <https://docume
 .. toctree::
    :maxdepth: 1
 
-   /Articles/585/585-develop-service
-   /Articles/585/585-development-architecture
-   /Articles/585/585-example-conventions
-   /Articles/585/585-AIMMS-server-app
-   /Articles/585/585-Python-client
-   /Articles/585/585-VBA-client
+   /articles/585/585-develop-service
+   /articles/585/585-development-architecture
+   /articles/585/585-example-conventions
+   /articles/585/585-AIMMS-server-app
+   /articles/585/585-Python-client
+   /articles/585/585-VBA-client

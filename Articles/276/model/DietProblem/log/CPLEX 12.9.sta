@@ -1,6 +1,0 @@
-
-Solve problem 'DietProblem' with 9 rows, 15 columns (0 binaries, 9 generals), and 83 nonzeros.
-
-MIP - Integer optimal solution:  Objective = 2.1849999998e+01
-Solution time = 0.03 sec.  Iterations = 20  Nodes = 0
-

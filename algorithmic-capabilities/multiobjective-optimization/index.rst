@@ -15,6 +15,6 @@ Here, you can find documentation about it:
    :maxdepth: 1
    :titlesonly:
 
-   /Articles/276/276-multi-objective-approach
+   /articles/276/276-multi-objective-approach
     
     

@@ -15,15 +15,15 @@ Here, you can find documentation about it:
    :maxdepth: 1
    :titlesonly:
    
-   /Articles/147/147-GMP-Intro
-   /Articles/685/685-continued-solve
-   /Articles/291/291-solve-to-gmp-with-callback
-   /Articles/126/126-TSP-Lazy-Constraints
-   /Articles/192/192-solve-minlp-with-outer-approximation
-   /Articles/264/264-tune-cplex-options
-   /Articles/224/224-automatic-benders-decomposition
-   /Articles/193/193-check-if-variables-satisfy-constraints
-   /Articles/261/261-solve-with-asynchronous-solver-sessions
+   /articles/147/147-GMP-Intro
+   /articles/685/685-continued-solve
+   /articles/291/291-solve-to-gmp-with-callback
+   /articles/126/126-TSP-Lazy-Constraints
+   /articles/192/192-solve-minlp-with-outer-approximation
+   /articles/264/264-tune-cplex-options
+   /articles/224/224-automatic-benders-decomposition
+   /articles/193/193-check-if-variables-satisfy-constraints
+   /articles/261/261-solve-with-asynchronous-solver-sessions
     
 
 .. spelling:word-list::    

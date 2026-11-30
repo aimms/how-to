@@ -9,9 +9,9 @@ These topics help you to use the Data Exchange Library with your AIMMS project.
 .. toctree::
    :maxdepth: 1
 
-   /Articles/561/561-openapi-overview
-   /Articles/562/562-geolocation-abstractapi
-   /Articles/564/564-LocationIQ
-   /Articles/567/567-aimms-service
-   /Articles/567/567-python-client
+   /articles/561/561-openapi-overview
+   /articles/562/562-geolocation-abstractapi
+   /articles/564/564-LocationIQ
+   /articles/567/567-aimms-service
+   /articles/567/567-python-client
 

@@ -1,72 +1,143 @@
+.. meta::
+   :description: Practical guides, worked examples and fixes for building with aimms.
 
-.. raw:: html
-    
-    <br>
-    <h1 class="home_header">Welcome to How-To</h1>
+How-To
+======
 
+.. grid:: 1 1 3 3
+    :gutter: 3
+    :class-container: aimms-home-paths
 
-AIMMS How-To website is a knowledge base for everyone involved in projects that use AIMMS, including developers, network administrators, 
-application end-users, and business process stakeholders.
+    .. grid-item-card:: Getting started
+        :link: articles/363/363-getting-started-aimms
+        :link-type: doc
+        :class-card: aimms-path aimms-path-lime
 
-You'll find tutorials, best practices, and practical guidance for using AIMMS Optimization Tooling, including help topics in mathematical modeling, solvers, AIMMS Language, 
-and building applications in optimization and prescriptive analytics. You'll also find support for troubleshooting errors and handling deprecations.
+        New to aimms? Install, build your first model and run it.
 
-.. grid:: 3
-    :gutter: 4
+    .. grid-item-card:: Example apps
+        :link: examples/index
+        :link-type: doc
+        :class-card: aimms-path aimms-path-beige
 
-    .. grid-item-card::  AIMMS Language
-        :img-top: Images/AIMMS-Language-home.png
-        :link: https://how-to.aimms.com/aimms-language/index.html
+        Download complete projects and open them in aimms.
 
-        Create complex optimization models easily with AIMMS Language using clear, intuitive syntax for real-world decision support.
+    .. grid-item-card:: Software evolution
+        :link: software-evolution/index
+        :link-type: doc
+        :class-card: aimms-path aimms-path-black
 
-    .. grid-item-card::  Algorithmic Capabilities
-        :img-top: Images/AC-home.png
-        :link: https://how-to.aimms.com/algorithmic-capabilities/index.html
+        Upgrading? Deprecations, migrations and what changed.
 
-        Solve complex optimization problems efficiently with AIMMS algorithmic tools, designed for speed, flexibility, and accuracy.
+Browse by topic
+---------------
 
-    .. grid-item-card::  Sensai
-        :img-top: Images/SENSAI-home.png
-        :link: https://how-to.aimms.com/aimms-sensai/index.html
+.. grid:: 1 2 3 3
+    :gutter: 2
+    :class-container: aimms-home-topics
 
-        Sensai Apps embeds an AI assistant in AIMMS applications, 
-        letting users query and improve models and get results in plain language.
+    .. grid-item-card:: Licensing
+        :link: licensing/index
+        :link-type: doc
 
-    .. grid-item-card::  AIMMS Cloud
-        :img-top: Images/AIMMS-PRO-Cloud-Platform-home.png
-        :link: https://how-to.aimms.com/aimms-pro-cloud-platform/index.html
+    .. grid-item-card:: AIMMS IDE
+        :link: aimms-ide/index
+        :link-type: doc
 
-        Deploy AIMMS apps flexibly with guidance, best practices, and tools to ensure secure, scalable, and efficient delivery.
+    .. grid-item-card:: AIMMS Language
+        :link: aimms-language/index
+        :link-type: doc
 
-    .. grid-item-card::  WebUI
-        :img-top: Images/WebUI-home.png
-        :link: https://how-to.aimms.com/webui/index.html
+    .. grid-item-card:: Algorithmic Capabilities
+        :link: algorithmic-capabilities/index
+        :link-type: doc
 
-        Build interactive, real-time dashboards to explore data and model results, enabling clear insights across teams and industries.
+    .. grid-item-card:: SENSAI
+        :link: aimms-sensai/index
+        :link-type: doc
 
-    .. grid-item-card::  Examples
-        :img-top: Images/AIMMS-Libraries-home.png
-        :link: https://how-to.aimms.com/C_Examples/index.html
+    .. grid-item-card:: AIMMS Libraries
+        :link: aimms-libraries/index
+        :link-type: doc
 
-        Explore AIMMS open source projects you can learn from, use, and expand into your own solutions for faster development.    
+    .. grid-item-card:: PRO and Cloud
+        :link: aimms-pro-cloud-platform/index
+        :link-type: doc
 
-    .. grid-item-card::  Toolkit
-        :img-top: Images/Toolkit-home.png
-        :link: https://how-to.aimms.com/C_Toolkit/index.html
+    .. grid-item-card:: Integrations and Data Exchange
+        :link: integrations-data-exchange/index
+        :link-type: doc
 
-        Use and customize open source toolkits to extend and enhance your AIMMS apps with reusable components and shared logic.
+    .. grid-item-card:: WebUI
+        :link: webui/index
+        :link-type: doc
 
+    .. grid-item-card:: Toolkit
+        :link: toolkit/index
+        :link-type: doc
 
-    
------------------------------------------------------------
+Example apps
+------------
+
+.. grid:: 1 2 3 3
+    :gutter: 3
+
+    .. grid-item-card:: Contract Allocation
+        :img-top: articles/383/images/project-960-high.gif
+        :link: articles/383/383-contract-allocation
+        :link-type: doc
+
+    .. grid-item-card:: Employee Scheduling
+        :img-top: articles/387/images/project-960-high.gif
+        :link: articles/387/387-employee-scheduling
+        :link-type: doc
+
+    .. grid-item-card:: Knapsack
+        :img-top: articles/390/images/project-960-high.gif
+        :link: articles/390/390-knapsack-problem
+        :link-type: doc
+
+Learn and download
+------------------
+
+.. grid:: 1 2 3 3
+    :gutter: 2
+    :class-container: aimms-home-topics
+
+    .. grid-item-card:: aimms Documentation
+        :link: https://documentation.aimms.com/
+
+        The aimms platform, the reference manuals and the release notes.
+
+    .. grid-item-card:: Courses on eLearning
+        :link: https://elearning.aimms.com/
+
+        Online courses, from your first model to WebUI apps.
+
+    .. grid-item-card:: Download aimms
+        :link: https://www.aimms.com/support/downloads/#aimms-dev-download
+
+        The latest aimms Developer release.
+
+    .. grid-item-card:: Other downloads
+        :link: https://www.aimms.com/support/downloads/#aimms-other-download
+
+        Other aimms installers and tools.
+
+Recently added
+--------------
+
+.. aimms-recent::
+    :limit: 6
+    :include: articles/*
+
 
 .. toctree::
     :maxdepth: 1
     :titlesonly:
     :hidden:
 
-    /Articles/363/363-getting-started-aimms
+    /articles/363/363-getting-started-aimms
     licensing/index
     aimms-ide/index
     aimms-language/index
@@ -77,9 +148,8 @@ and building applications in optimization and prescriptive analytics. You'll als
     integrations-data-exchange/index
     webui/index
     software-evolution/index
-    C_Examples/index
-    C_Toolkit/index
-    Recently_added
+    examples/index
+    toolkit/index
 
 .. spelling:word-list::
     

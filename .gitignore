@@ -39,7 +39,7 @@ atomicData
 IncidentMaterials
 IncidentSummary.zip
 PROLog.cfg
-Articles/388/model/Flow Shop/data
+articles/388/model/Flow Shop/data
 Resources/Other/CompoundSets/Downloads/DeprecateCompoundSets/IdentifiersWithShadows.txt
 Resources/Other/CompoundSets/Downloads/DeprecateCompoundSets/forward/example.data
 Resources/Other/CompoundSets/Downloads/DeprecateCompoundSets/msd.ams
@@ -57,11 +57,16 @@ PROtemp-*
 Handouts/.vscode
 Handouts/_build/
 .Rproj.user
-/Articles/585/Develop, Test, and Deploy a Service — AIMMS How-To.pdf
+/articles/585/Develop, Test, and Deploy a Service — AIMMS How-To.pdf
 /venv/
+.venv-sphinx/
 /.idea/
-/Articles/689/notes.txt
-/Articles/711/images/711-dialog-sync-vs-async-branding-comparison.png
-/Articles/157/downloads/WriteOnlyAFewDatabaseTables/MainProject/WebUI/resources/
-/Articles/157/downloads/WriteOnlyAFewDatabaseTables/MainProject/WebUI/webui.json
-/Articles/531/model/WonderfulWebUIWidgets/MainProject/WebUI/resources/javascript/
+/articles/689/notes.txt
+/articles/711/images/711-dialog-sync-vs-async-branding-comparison.png
+/articles/157/downloads/WriteOnlyAFewDatabaseTables/MainProject/WebUI/resources/
+/articles/157/downloads/WriteOnlyAFewDatabaseTables/MainProject/WebUI/webui.json
+/articles/531/model/WonderfulWebUIWidgets/MainProject/WebUI/resources/javascript/
+
+# uv environment
+.venv/
+__pycache__/

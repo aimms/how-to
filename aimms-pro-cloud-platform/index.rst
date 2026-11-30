@@ -1,7 +1,3 @@
-.. image:: /Images/AIMMS-PRO-Cloud-Platform.png
-   :scale: 130
-   :align: right
-
 AIMMS PRO On-Premise & AIMMS Cloud 
 ===================================
 

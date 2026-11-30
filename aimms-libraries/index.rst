@@ -1,7 +1,3 @@
-.. image:: /Images/AIMMS-Libraries.png
-   :scale: 130
-   :align: right
-
 AIMMS Libraries
 =================
 
@@ -19,8 +15,8 @@ Find help topics about the various types of libraries in AIMMS:
    :maxdepth: 1
    :titlesonly:  
 
-   /Articles/84/84-using-libraries
-   /Articles/334/334-data-optimization-libraries
+   /articles/84/84-using-libraries
+   /articles/334/334-data-optimization-libraries
    repository-library/index
    runtime-library/index
 

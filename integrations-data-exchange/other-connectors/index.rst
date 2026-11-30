@@ -9,10 +9,10 @@ Other Connectors
    :maxdepth: 1
    :titlesonly:
 
-   /Articles/521/521-writing-to-snowflake-database
-   /Articles/489/489-access-open-error
-   /Articles/133/133-External-Functions-InputData
-   /Articles/153/153-external-haversine
+   /articles/521/521-writing-to-snowflake-database
+   /articles/489/489-access-open-error
+   /articles/133/133-External-Functions-InputData
+   /articles/153/153-external-haversine
     
     
     

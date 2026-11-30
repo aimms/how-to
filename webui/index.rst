@@ -1,7 +1,3 @@
-.. image:: /Images/WebUI.png
-   :scale: 130
-   :align: right
-
 WebUI
 ======
 
