@@ -36,7 +36,6 @@ don't have an UI.
    /articles/410/410-date-aggregation
    /articles/411/411-distributed-solver-sessions
    /articles/412/412-distributions
-   /articles/413/413-e-mail-and-sound-support
    /articles/414/414-error-handling
    /articles/415/415-experiment
    /articles/416/416-external-procedure

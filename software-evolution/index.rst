@@ -29,7 +29,7 @@ AIMMS Optimization Tooling has evolved over time, to match arising user needs an
    /articles/593/593-dollar-or-pipe
    /articles/659/659-empty-webui-after-upgrade
    /articles/127/127-Progress-Window
-   winui-to-webui/index
+   /articles/718/718-winui-to-webui
    winui/index
 
 
