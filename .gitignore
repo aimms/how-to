@@ -70,3 +70,6 @@ Handouts/_build/
 # uv environment
 .venv/
 __pycache__/
+
+# draft articles 901-971: local only, never committed
+articles/9[0-7][0-9]/
