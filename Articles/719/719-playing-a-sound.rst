@@ -21,11 +21,14 @@ module from the Python standard library.
 Prerequisites
 -------------
 
-* AIMMS 25.4 or later on Windows, with the Python-Bridge set up as described in :doc:`../689/689-nice-to-meet-you-pyaimms`.
+* AIMMS 26.8 or later on Windows, with the Python-Bridge set up as described in :doc:`../689/689-nice-to-meet-you-pyaimms`.
 * A ``.wav`` file. ``winsound`` plays WAV files only.
 
 ``winsound`` is part of the Python standard library on Windows, so you don't need to add a dependency
 to ``pyproject.toml``.
+
+To follow along, download the example project (AIMMS 26.8), which includes a short bird song as sound file:
+:download:`719_playing_a_sound.zip <model/719_playing_a_sound.zip>`.
 
 Steps in the Python File
 ------------------------
@@ -35,16 +38,21 @@ Place ``play_sound.py`` in the ``PythonScripts`` subfolder of your project:
 .. code-block:: python
     :linenos:
 
+    import os
     import winsound
 
 
     def play_wav(filename: str):
         """Plays a WAV file without waiting for it to finish."""
+        if not os.path.isfile(filename):
+            raise FileNotFoundError(f"Sound file not found: {os.path.abspath(filename)}")
         winsound.PlaySound(filename, winsound.SND_FILENAME | winsound.SND_ASYNC)
 
 Remarks:
 
-* Line 6: ``SND_ASYNC`` returns directly, so AIMMS continues while the sound plays.
+* Lines 7-8: ``winsound`` does not report a missing file; you would hear the Windows default sound, or nothing.
+  This check gives a clear error message instead, which AIMMS shows in its error messages.
+* Line 9: ``SND_ASYNC`` returns directly, so AIMMS continues while the sound plays.
   Without it, AIMMS waits until the sound has finished.
 
 Steps in the AIMMS Project
