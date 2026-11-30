@@ -1,5 +1,5 @@
-Check Version Dependencies for AIMMS Developer and AIMMS PRO On-Premise
-=======================================================================
+Version Dependencies: aimms Developer and aimms PRO
+===================================================
 .. meta::
    :description: Which aimms Developer versions work with which aimms PRO On-Premise versions, and when an upgrade of one requires the other.
    :keywords: version dependencies, aimms PRO, aimms Developer, upgrade, compatibility, on-premise

@@ -1,5 +1,5 @@
-Reading Slices of Data via ``ExternalBinding`` Mapping Element
-====================================================================
+Read Slices of Data with ``ExternalBinding``
+============================================
 
 .. meta::
    :description: Read data spread over several similar JSON files with DEX, either with extra parameters or with the ExternalBinding mapping element.

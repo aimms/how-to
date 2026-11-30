@@ -1,6 +1,6 @@
 :orphan:
-Academic and community licenses: No logon response from server
-===========================================================================
+Academic and Community License: No Logon Response
+=================================================
 
 .. meta::
    :description: Fix the "no logon response from server" error when you open aimms with an academic or community license from the license URL.

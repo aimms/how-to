@@ -1,5 +1,5 @@
-A Framework for Progress, Logging, and Error Handling of Tasks
-===============================================================
+Progress, Logging and Error Handling of Tasks
+=============================================
 
 .. meta::
    :description: A framework that adds progress reporting, logging and error handling to long-running tasks of services, for developers and for users.

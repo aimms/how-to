@@ -1,5 +1,5 @@
-AIMMS Outer Approximation Algorithm for MINLP (using GMP functionality)
-==========================================================================
+Outer Approximation (AOA) for MINLP with GMP
+============================================
 
 .. meta::
    :description: Solve MINLP problems with the GMP version of the aimms Outer Approximation algorithm, combined with the nonlinear presolver and multistart.

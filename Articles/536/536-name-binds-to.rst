@@ -1,5 +1,5 @@
-How to create mappings for matrix-oriented data via name-binds-to
-===================================================================
+Map Matrix-Oriented Data with name-binds-to
+===========================================
 
 .. meta::
    :description: Map matrix-style data, with both row and column oriented values, to aimms identifiers with name-binds-to in a DEX mapping file.

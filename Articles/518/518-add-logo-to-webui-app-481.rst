@@ -1,7 +1,7 @@
 :orphan:
 
-Adding a Logo to an AIMMS WebUI App Using AIMMS 4.84 and Older
-==============================================================
+Add a Logo to a WebUI App (aimms 4.84 and Older)
+================================================
 
 .. meta::
    :description: Add your company logo to the top bar of a WebUI app built with aimms 4.84 or older, with a logo file and a small CSS file.

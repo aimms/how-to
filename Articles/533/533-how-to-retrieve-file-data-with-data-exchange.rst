@@ -3,8 +3,8 @@
    :description: Download a JSON file from the internet with the Data Exchange Library (DEX) and its HTTP client, then read it into aimms with a mapping.
    :keywords: Data Exchange Library, DEX, HTTP client, JSON, download file, REST API
 
-How to use the Data Exchange Library for extracting files and data 
-====================================================================
+Retrieve Files and Data with the Data Exchange Library
+======================================================
 
 In `this how-to <https://how-to.aimms.com/articles/528/528-how-to-set-up-data-exchange-basics.html>`__ we've learned how to set up the Data Exchange Library (DEX) so we can integrate data from a JSON-file into identifiers based on a predefined mapping file. Now, let's pretend this JSON-file is available somewhere on the internet and we want to retrieve its data for processing using the DEX. In `this how-to <https://how-to.aimms.com/articles/294/294-Online-XML-HTTP-library.html>`__, we've done the same thing with the HTTP Library. We will describe the differences between the two methods as we will go through the steps.
 

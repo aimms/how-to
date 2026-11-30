@@ -1,5 +1,5 @@
-Routing: Capacitated Vehicle Routing Problem with Time Windows
-===============================================================
+Routing: Vehicle Routing with Time Windows (VRPTW)
+==================================================
 
 .. warning::
    This article references outdated technology and is provided for historical purposes only. 

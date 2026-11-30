@@ -2,8 +2,8 @@
    Please note that the documentation you are currently viewing is for an older version of our technology. 
    While it is still functional, we recommend upgrading to our latest and more efficient option to take advantage of all the improvements we've made.
    
-Integrate AIMMS with Models Built in Languages Like Python or R
-==================================================================================
+Integrate aimms with Python or R Models
+=======================================
 
 .. meta::
    :description: Connect aimms with forecasting and other data science models built in Python or R, for example to feed predicted demand into a MIP.

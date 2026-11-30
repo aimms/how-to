@@ -46,6 +46,11 @@ where the two differ, the rules for this site win. `CLAUDE.md` points here.
 - **Plain and short.** Short sentences, active voice, "you" for the reader. One idea per
   paragraph. Explain the goal before the steps.
 - **Sentence case for headings:** "Create a scenario", not "Create A Scenario".
+- **Page titles: 60 characters at most** (spaces included), so the title fits on one line in
+  the page header, in the menu, in the browser tab and in search results. Say what the reader
+  does or gets, and leave out what the breadcrumb already says: "Migrate the PRO server to a
+  new machine", not "Migrate aimms PRO On-Premise Server to Another Machine". Section headings
+  inside a page: 50 characters at most.
 - **No em dashes** (—). Use a comma, a colon, parentheses or two sentences.
 - **No filler:** no "simply", "just", "easily", "please note that".
 - **Anything you click or choose in the software** (menus, menu paths, buttons, tabs,
@@ -260,8 +265,8 @@ uv run sphinx-build -W --keep-going -b linkcheck . _build/linkcheck
 
 ## How-To specifics
 
-- **One folder per article:** `Articles/<number>/<number>-<slug>.rst`, with its images in
-  `Articles/<number>/images/` and any downloadable model in `Articles/<number>/model/`.
+- **One folder per article:** `articles/<number>/<number>-<slug>.rst`, with its images in
+  `articles/<number>/images/` and any downloadable model in `articles/<number>/model/`.
   Use the next free number; related articles and projects share the number (`711-...`).
 - **Add a new article** to the toctree of its topic (`<topic>/index.rst`). The home page
   lists the newest articles by itself (the date the file was added to git), with their meta

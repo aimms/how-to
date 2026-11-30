@@ -1,5 +1,5 @@
-Configuring the logging of sessions ran on a AIMMS PRO On-Premise
-====================================================================
+Configure Logging of aimms PRO On-Premise Sessions
+==================================================
 
 .. meta::
    :description: Configure the logging of an application published on aimms PRO On-Premise, to get detailed session logs for analysis by aimms User Support.

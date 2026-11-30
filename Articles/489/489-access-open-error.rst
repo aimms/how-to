@@ -1,5 +1,5 @@
-Sudden Microsoft Access Reporting: "Make Sure this is a Valid Datasource"
-==========================================================================
+Microsoft Access: "Make Sure this is a Valid Datasource"
+========================================================
 
 .. meta::
    :description: Fix the sudden Microsoft Access error "make sure this is a valid datasource" that appeared in 2020 in projects that used to work.
