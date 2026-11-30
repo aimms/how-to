@@ -661,7 +661,7 @@ wheels = [
 
 [[package]]
 name = "sphinx-aimms-theme"
-version = "1.1.0"
+version = "1.1.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pagefind", extra = ["extended"] },
@@ -669,9 +669,9 @@ dependencies = [
     { name = "sphinx-design" },
     { name = "sphinx-rtd-theme" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ce/40/98bdb992cc43c82eda538ce4d682b40684edeccf1fa90ff73e233ad72906/sphinx_aimms_theme-1.1.0.tar.gz", hash = "sha256:43f13c848a75d4794e03ec19d71b8ec7660720af01fb710c0c3e013d2a00c0b3", size = 210605, upload-time = "2026-11-30T16:05:51.895Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6f/7a/5526f300292c1988ea1e9bc23a7c063e2578d1adcc10520edd9d62cd77d8/sphinx_aimms_theme-1.1.1.tar.gz", hash = "sha256:9f1249f819389297cce257ae2e6a2503bb066aa8ab65744052f7a00674dd791a", size = 211247, upload-time = "2026-11-30T18:40:11.705Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/8e/f0/f076782c7d1695455cc8672732cd42d55e07d5f775c19396d495de62c960/sphinx_aimms_theme-1.1.0-py3-none-any.whl", hash = "sha256:cc30b3ad2d0dfd1649ce8695ce42d34c4e3ad95d18b94cf54f728b7a17500edd", size = 289391, upload-time = "2026-11-30T16:05:50.551Z" },
+    { url = "https://files.pythonhosted.org/packages/52/78/45cfde529c87f147e4569fa00a6bff5d5a206fe9ebbcbd208186e2c925df/sphinx_aimms_theme-1.1.1-py3-none-any.whl", hash = "sha256:a942443af3e46dca6ea10737e73f83eb53b02c4267e5fa305d686c6daa24ff5c", size = 289910, upload-time = "2026-11-30T18:40:10.192Z" },
 ]
 
 [[package]]
