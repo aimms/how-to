@@ -24,6 +24,8 @@ Prerequisites
   Several of these services have a free plan for a limited number of emails per day.
 * The user name and password for that SMTP server. With Mailjet, these are your API key and secret key,
   and the server is ``in-v3.mailjet.com`` on port 587.
+
+The example in this article was developed and tested with Mailjet, using its free plan.
   Most email services also require you to verify the sender address before you can send.
 
 ``smtplib`` and ``email`` are part of the Python standard library, so you don't need to add a dependency
@@ -156,9 +158,22 @@ Remarks:
 Sending Email from AIMMS Cloud
 ------------------------------
 
-When your application runs on AIMMS Cloud or AIMMS PRO, the email is sent from the server, not from the
-end user's computer. The server must be able to reach the SMTP server, and the environment variables must be
-available there. Check this with your AIMMS Cloud or PRO administrator before you rely on it.
+When your application runs on AIMMS Cloud, the email is sent from the cloud server, not from the end user's
+computer. You cannot set environment variables there. Store the SMTP settings as secrets instead:
+
+#. In the AIMMS Cloud portal, open the **Secrets** page and create a directory for your application,
+   with a secret for each setting (host, port, user name, password).
+#. Give the users or user groups of your application **read** access to these secrets. Only admin users can
+   manage access.
+#. At runtime, read the secrets through the secret-manager REST API
+   (``GET https://[account-name].aimms.cloud/pro/secret-manager/v1/item/{path}``)
+   instead of from environment variables.
+
+For details, see `Managing Secrets <https://documentation.aimms.com/cloud/managing-secrets.html>`_ and the
+`Secrets page of the portal <https://documentation.aimms.com/cloud/newportal-secrets.html>`_.
+
+.. TODO (draft): add how a running app authenticates to the secret-manager API, with example code,
+   and confirm that AIMMS Cloud allows outgoing SMTP on port 587. Neither is in the Cloud documentation yet.
 
 Alternative: an Email API with the Data Exchange Library
 --------------------------------------------------------
