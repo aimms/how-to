@@ -155,26 +155,6 @@ Remarks:
 * Lines 31-34: ``starttls`` encrypts the connection before the password is sent.
 * Lines 37-38: any error, such as a wrong password or an unknown host, is passed back to AIMMS in ``sp_mailStatus``.
 
-Sending Email from AIMMS Cloud
-------------------------------
-
-When your application runs on AIMMS Cloud, the email is sent from the cloud server, not from the end user's
-computer. You cannot set environment variables there. Store the SMTP settings as secrets instead:
-
-#. In the AIMMS Cloud portal, open the **Secrets** page and create a directory for your application,
-   with a secret for each setting (host, port, user name, password).
-#. Give the users or user groups of your application **read** access to these secrets. Only admin users can
-   manage access.
-#. At runtime, read the secrets through the secret-manager REST API
-   (``GET https://[account-name].aimms.cloud/pro/secret-manager/v1/item/{path}``)
-   instead of from environment variables.
-
-For details, see `Managing Secrets <https://documentation.aimms.com/cloud/managing-secrets.html>`_ and the
-`Secrets page of the portal <https://documentation.aimms.com/cloud/newportal-secrets.html>`_.
-
-.. TODO (draft): add how a running app authenticates to the secret-manager API, with example code,
-   and confirm that AIMMS Cloud allows outgoing SMTP on port 587. Neither is in the Cloud documentation yet.
-
 Alternative: an Email API with the Data Exchange Library
 --------------------------------------------------------
 
