@@ -2,8 +2,8 @@ Playing a Sound from AIMMS
 ==========================
 
 .. meta::
-   :description: Shows how to play a WAV file from an AIMMS application on Windows with the Python-Bridge and the Python standard library winsound, and why this only works when AIMMS runs on the user's own computer.
-   :keywords: sound, WAV, play sound, winsound, PlaySound, Python-Bridge, pyaimms, beep, notification
+   :description: Shows how to play a WAV file from an AIMMS application on Windows with the Python-Bridge and the Python standard library winsound, and why this only works when AIMMS runs on the user's own computer, not in the browser of a WebUI user on AIMMS Cloud or PRO.
+   :keywords: sound, WAV, play sound, winsound, PlaySound, Python-Bridge, pyaimms, beep, notification, desktop, WebUI, browser
 
 Sometimes you want your application to make a sound, for example when a long solve has finished.
 This article shows how to play a ``.wav`` file from AIMMS with the **Python-Bridge** and the ``winsound``
@@ -14,6 +14,9 @@ module from the Python standard library.
     The sound plays on the computer where AIMMS runs. This works when you, or your end user, run the
     application in AIMMS Developer or as a desktop application on Windows. When the application runs on
     AIMMS Cloud or AIMMS PRO, AIMMS runs on a server, and the end user hears nothing.
+
+    WebUI has no supported way to play a sound in the end user's browser. The Python code in this article
+    cannot reach the browser either: it runs in the same process as AIMMS.
 
 Prerequisites
 -------------
