@@ -129,7 +129,12 @@ language = 'en'
 # List of patterns, relative to source directory, that match files and
 # directories to ignore when looking for source files.
 # This patterns also effect to html_static_path and html_extra_path
-exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
+# .venv: uv sync creates it in the repo (locally and in CI); Sphinx must not read it.
+exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', '.venv', '.venv-*']
+
+# Sphinx 5+ no longer looks up a plain :doc:`page` in the intersphinx inventories
+# (default ['std:doc']). The articles rely on it, so keep the Sphinx 4 behaviour.
+intersphinx_disabled_reftypes = []
 
 # The name of the Pygments (syntax highlighting) style to use.
 pygments_style = 'default'
@@ -177,7 +182,7 @@ html_theme_options = {
  #   'includehidden': True,
  #   'titles_only': False
     'doc_title' : 'How-To',
-    'home_search_suggestions': 'Data Exchange, Excel, Python, Licensing, CPLEX, Unit test',
+    'home_search_suggestions': 'WinUI to WebUI, SENSAI, WebUI, AIMMS Cloud, Licensing, Data Exchange',
     'home_page_title': 'AIMMS How-To',
     'home_page_description': "AIMMS How-To is a support knowledge base for everyone involved in projects that use AIMMS. You'll find help tutorials, best practices, and practical guidance for using AIMMS Optimization Tooling.",
     'display_community_embeddable' : Display_3rd_Party_Extensions,
@@ -198,7 +203,7 @@ html_last_updated_fmt = '%b %d, %Y'
 # Add any paths that contain custom static files (such as style sheets) here,
 # relative to this directory. They are copied after the builtin static files,
 # so a file named "default.css" will overwrite the builtin "default.css".
-html_static_path = ['_static']
+html_static_path = []  # the theme brings its own static files
 
 
 # The following "context" is passed to templates in _templates folder
@@ -304,3 +309,29 @@ html_extra_path = ['robots.txt', 'ContentIndex.html']
 
 highlight_language = 'aimms'
 numfig = True
+
+# Icons for the big sections: next to the page title and on the home page cards.
+# The names are the icons in sphinx-aimms-theme (sphinx_aimms_theme/icons).
+html_theme_options['section_icons'] = {
+    'Articles/363/363-getting-started-aimms': 'start',
+    'licensing/index':                        'key',
+    'aimms-ide/index':                        'ide',
+    'aimms-language/index':                   'code',
+    'algorithmic-capabilities/index':         'bars',
+    'aimms-sensai/index':                     'sparkle',
+    'aimms-libraries/index':                  'books',
+    'aimms-pro-cloud-platform/index':         'cloud',
+    'integrations-data-exchange/index':       'exchange',
+    'webui/index':                            'webui',
+    'software-evolution/index':               'history',
+    'C_Examples/index':                       'box',
+    'C_Toolkit/index':                        'toolbox',
+}
+
+# The Learn and download cards on the home page
+html_theme_options['section_icons'].update({
+    'https://documentation.aimms.com/': 'book',
+    'https://elearning.aimms.com/': 'cap',
+    'https://www.aimms.com/support/downloads/#aimms-dev-download': 'download',
+    'https://www.aimms.com/support/downloads/#aimms-other-download': 'box',
+})

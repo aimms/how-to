@@ -110,7 +110,7 @@ API Request
 
 You can use the 'forward geocoding' functionality from the PositionStack API to retrieve geo location data. 
 Their `documentation <https://positionstack.com/documentation>`_ describes which parameters are required (and optional), 
-allowing you to build the request using the :aimms:procedure:`dex::client::NewRequest` method of DEX. 
+allowing you to build the request using the :aimms:procedure:`!dex::client::NewRequest` method of DEX. 
 You will send the API key for authentication and as the query you will request the geo location based on a city name. 
 To make the query more specific, you can also send the country in which the city is located, and maximize the result to 1.
 To prevent unwanted errors replace any spaces in city names with the URL-friendly character '%20', as seen below:
@@ -138,8 +138,8 @@ To prevent unwanted errors replace any spaces in city names with the URL-friendl
    dex::client::PerformRequest(sp_loc_requestId);
    dex::client::WaitForResponses(2000); 
 
-The DEX method :aimms:procedure:`dex::client::PerformRequest` will send out the actual request (as defined in :aimms:procedure:`dex::client::NewRequest` by ``requestId``) and the :aimms:procedure:`dex::client::WaitForResponses` forces the callback to be called synchronously.
-The fourth argument of :aimms:procedure:`dex::client::NewRequest` saves he ``responsefile`` in the folder 'out' and the fifth one saves a ``tracefile`` in case something goes wrong and you want to investigate.
+The DEX method :aimms:procedure:`!dex::client::PerformRequest` will send out the actual request (as defined in :aimms:procedure:`!dex::client::NewRequest` by ``requestId``) and the :aimms:procedure:`!dex::client::WaitForResponses` forces the callback to be called synchronously.
+The fourth argument of :aimms:procedure:`!dex::client::NewRequest` saves he ``responsefile`` in the folder 'out' and the fifth one saves a ``tracefile`` in case something goes wrong and you want to investigate.
 
 Mapping the Results
 ~~~~~~~~~~~~~~~~~~~~~~
@@ -174,7 +174,7 @@ After a successful request the geo location data will be in the file 'Output.jso
 
 
 Now you can use a mapping file to instruct AIMMS how to map the data from the output file onto the data model.
-First :aimms:procedure:`dex::AddMapping` should be used to create/add the mapping to AIMMS:
+First :aimms:procedure:`!dex::AddMapping` should be used to create/add the mapping to AIMMS:
 
 .. code-block:: aimms
    :linenos:
@@ -202,7 +202,7 @@ The ``mappingfile`` (based on the JSON output) looks as follows:
 
 You can see that from the JSON array 'data' the 'name', 'latitude' and 'longitude' values are being mapped onto known/existing AIMMS identifiers within the model.
 
-Now that the mapping is defined, the :aimms:procedure:`dex::ReadFromFile` method can be used to actually read in the data of the file:
+Now that the mapping is defined, the :aimms:procedure:`!dex::ReadFromFile` method can be used to actually read in the data of the file:
 
 .. code-block:: aimms
    :linenos:

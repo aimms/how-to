@@ -1,7 +1,3 @@
-.. image:: /Images/Integration.png
-   :scale: 130
-   :align: right
-
 Integrations and Data Exchange
 ==============================
 

@@ -1,7 +1,3 @@
-.. image:: images/Way-Around.png
-   :scale: 130
-   :align: right
-
 Getting Started with AIMMS
 ===========================
 

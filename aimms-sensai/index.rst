@@ -1,7 +1,3 @@
-.. image:: /Images/SENSAI.png
-   :scale: 130
-   :align: right
-
 SENSAI
 ========================
 

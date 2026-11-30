@@ -1,3 +1,8 @@
+# Full git history: the home page lists the newest articles by the date they were added,
+# and the pages show their last update. A shallow clone gets both wrong.
+variables:
+  GIT_DEPTH: "0"
+
 stages:
   - doc_test
   - doc_build
@@ -27,6 +32,16 @@ linkcheck:
     SPHINX_IGNORE_EXTERNAL_LINKS: "true"
   script:
     - uv run sphinx-build -W --keep-going -b linkcheck . _build/linkcheck
+
+# AGENTS.md and CLAUDE.md are generated from sphinx-aimms-theme (the version in uv.lock).
+# Yellow when they are out of date: run `uv run python -m sphinx_aimms_theme.guidelines`
+# and commit the result. Does not block the pipeline.
+ai_guidelines:
+  <<: *run_on_dockerhost
+  stage: doc_test
+  script:
+    - uv run python -m sphinx_aimms_theme.guidelines --check
+  allow_failure: true
 
 linkcheck_external:
   <<: *run_on_dockerhost

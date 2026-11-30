@@ -1,7 +1,3 @@
-.. image:: /Images/Licensing.png
-   :scale: 130
-   :align: right
-
 Licensing
 ========================
 

@@ -1,7 +1,3 @@
-.. image:: /Images/AC.png
-   :scale: 130
-   :align: right
-
 Algorithmic Capabilities
 ========================
 

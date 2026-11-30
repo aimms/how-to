@@ -1,7 +1,3 @@
-.. Example home page for a help site (how-to). Copy into the site's index.rst and
-   keep the site's own hidden toctree below it. Needs sphinx_design.
-   Theme options used: home_search_suggestions, ideas_url, support_url, elearning_url.
-
 .. meta::
    :description: Practical guides, worked examples and fixes for building with aimms.
 
@@ -80,20 +76,6 @@ Browse by topic
         :link: C_Toolkit/index
         :link-type: doc
 
-Recently added
---------------
-
-.. container:: aimms-home-recent
-
-    * :doc:`Articles/593/593-dollar-or-pipe`
-    * :doc:`Articles/591/591-hiding-widget-header`
-    * :doc:`Articles/336/336-using-annotations`
-    * :doc:`Articles/571/571-ci-cd-guide`
-    * :doc:`Articles/572/572-progress-webui`
-    * :doc:`Articles/567/567-python-client`
-
-    :doc:`All recent articles <Recently_added>`
-
 Example apps
 ------------
 
@@ -115,8 +97,40 @@ Example apps
         :link: Articles/390/390-knapsack-problem
         :link-type: doc
 
-    
------------------------------------------------------------
+Learn and download
+------------------
+
+.. grid:: 1 2 3 3
+    :gutter: 2
+    :class-container: aimms-home-topics
+
+    .. grid-item-card:: aimms Documentation
+        :link: https://documentation.aimms.com/
+
+        The aimms platform, the reference manuals and the release notes.
+
+    .. grid-item-card:: Courses on eLearning
+        :link: https://elearning.aimms.com/
+
+        Online courses, from your first model to WebUI apps.
+
+    .. grid-item-card:: Download aimms
+        :link: https://www.aimms.com/support/downloads/#aimms-dev-download
+
+        The latest aimms Developer release.
+
+    .. grid-item-card:: Other downloads
+        :link: https://www.aimms.com/support/downloads/#aimms-other-download
+
+        Other aimms installers and tools.
+
+Recently added
+--------------
+
+.. aimms-recent::
+    :limit: 6
+    :include: Articles/*
+
 
 .. toctree::
     :maxdepth: 1
@@ -136,7 +150,6 @@ Example apps
     software-evolution/index
     C_Examples/index
     C_Toolkit/index
-    Recently_added
 
 .. spelling:word-list::
     

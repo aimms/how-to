@@ -1,7 +1,3 @@
-.. image:: /Images/AIMMS-Language.png
-   :scale: 130
-   :align: right
-
 AIMMS Language
 ========================
 

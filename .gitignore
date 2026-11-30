@@ -59,6 +59,7 @@ Handouts/_build/
 .Rproj.user
 /Articles/585/Develop, Test, and Deploy a Service — AIMMS How-To.pdf
 /venv/
+.venv-sphinx/
 /.idea/
 /Articles/689/notes.txt
 /Articles/711/images/711-dialog-sync-vs-async-branding-comparison.png
@@ -68,3 +69,4 @@ Handouts/_build/
 
 # uv environment
 .venv/
+__pycache__/

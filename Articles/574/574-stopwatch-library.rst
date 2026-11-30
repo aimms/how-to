@@ -88,7 +88,7 @@ There are ten stopwatches available.
 
 .. aimms:procedure:: pr_scheduleOver
 
-This is a small frontend to :aimms:func:`ScheduleAt`, and accepts an elapsed time in seconds, (and a payload procedure):
+This is a small frontend to :aimms:procedure:`ScheduleAt`, and accepts an elapsed time in seconds, (and a payload procedure):
 
 .. code-block:: aimms
 

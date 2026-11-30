@@ -47,7 +47,7 @@ uv run --group dev sphinx-autobuild . _build/html
 on Windows, `sudo apt install libenchant-2-2` on Ubuntu, `brew install enchant` on macOS.
 
 **Try a theme change before it is released**: in the sphinx-aimms-theme repo, run
-`scripts\test-docs.ps1 -Repo ..\how-to`. It builds this repo with the theme from your folder and
+`scripts\build-all-local.ps1 -Sites how-to`. It builds this repo with the theme from your folder and
 changes nothing here.
 
 > File names are case sensitive on Linux (the pipeline) but not on Windows, and a title underline must be at
@@ -113,8 +113,8 @@ Every push to gitlab remote will run a pipeline. This pipeline first "Test" stag
 1. look at the error/warning in the pipeline
    1. fix your broken link
    1. fix expired link, cause website no more reachable - Thanks for your help !
-1. Fix links locally using `make linkcheck` or `python -msphinx -b linkcheck . _build/html`
-1. upgrade your sphinx version and sphinx-aimms-theme version (`python -mpip --upgrade sphinx sphinx-aimms-theme`)
+1. Fix links locally using `uv run sphinx-build -b linkcheck . _build/linkcheck`
+1. move to the latest sphinx-aimms-theme with `uv lock --upgrade-package sphinx-aimms-theme`, then `uv sync`
 1. re-run the job in gitlab: **some links might be temporarily not reachable**
 1. If there is a link you want to **ignore**, put it 
 ``` 
@@ -322,13 +322,10 @@ http://docutils.sourceforge.net/docs/ref/rst/directives.html#include
 Prereq's to build a PDF version (optional) 
 -------------------------------------------
 
-You can use the ``make latexpdf`` command to locally create a .pdf from the .rst source files.
+You can use ``uv run sphinx-build -M latexpdf . _build`` to locally create a .pdf from the .rst source files.
 
 First, make sure you installed Latex - https://miktex.org/howto/install-miktex
 
-Then, to get the AIMMS code to look right, you need to run this:
-   
-   ``python -m pip install aimms-pygments-style``
- 
-   This will install an extension enabling latex to find the AIMMS style sheet define in the following open source repo 
+The AIMMS code style for LaTeX (``aimms-pygments-style``) is already installed by ``uv sync``.
+   It is an extension enabling latex to find the AIMMS style sheet define in the following open source repo 
    https://gitlab.com/ArthurdHerbemont/aimms-pygments-style. Please contribute if you think you can improve it ! :)
