@@ -6,8 +6,8 @@ Convert Audio File with IBM API
 ================================================
 
 .. meta::
-   :description: Shows how to use the IBM Speech-to-Text API with the AIMMS HTTP Client Library to convert an audio file into a text transcript via a POST request.
-   :keywords: IBM API, Speech-to-Text, HTTP Client Library, base64 authentication, JSON, Data Exchange Library, POST request, IAM
+   :description: An overview of the IBM Cloud APIs and an example that converts an audio file to text with the Speech to Text API from aimms.
+   :keywords: IBM Cloud, Speech to Text, API, HTTP Client Library, audio, REST API
 
 This article contains an overview of IBM APIs, and a short example using the Speech-to-Text API.
 

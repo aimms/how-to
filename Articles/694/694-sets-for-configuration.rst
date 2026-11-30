@@ -12,8 +12,8 @@ Sets for Configuration
 .. image:: https://img.shields.io/badge/WebUI-25.9.2.8-white?style=for-the-badge&labelColor=009B00&color=00D400
     
 .. meta::
-   :keywords: configuration set, element parameters, named constants, refactoring, s_config, DefinesIdentifiers, application logic, best practices, Git diff, hard-coding
-   :description: Shows how to declare element parameters as named constants for AIMMS configuration sets so that renaming an option requires only one change instead of modifying procedures and pages throughout the project.
+   :description: Use sets and element parameters for configuration choices and switches, instead of hard-coded element names throughout your model and pages.
+   :keywords: configuration, sets, element parameters, switches, maintainability, best practices
 
 Some sets in AIMMS are not data-driven, but represent configuration 
 choices or application logic switches, for example:

@@ -6,8 +6,8 @@ Facility Location Choice
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :keywords: Facility location, distribution center, mixed-integer programming, Benders decomposition, constraint generation, auxiliary model, MILP
-   :description: Selects distribution center locations and assigns customer zones using MILP, then applies Benders decomposition to scale the approach to larger datasets.
+   :description: Example project: select distribution centers and their customer zones with a MIP, and speed up the solve for larger datasets.
+   :keywords: example project, facility location, distribution centers, MIP, customer zones, supply chain
 
 Direct download AIMMS Project :download:`Facility Location Choice.zip <model/Facility Location Choice.zip>`
 

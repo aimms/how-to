@@ -2,8 +2,8 @@ Conventions Used in the Examples Provided
 ==========================================
 
 .. meta::
-   :description: Describes the configuration file conventions used across the CountTheStars example clients to switch between localhost and AIMMS Cloud service endpoints.
-   :keywords: configuration, REST API, localhost, AIMMS Cloud, apiKey, service name, app version, CountTheStars, client conventions
+   :description: The conventions used in the aimms service example apps, such as the Config folder that steers the HTTP requests of the test clients.
+   :keywords: aimms service, conventions, example apps, configuration, HTTP request, testing
 
 This article just enumerates some of the conventions used in the associated example apps.
 

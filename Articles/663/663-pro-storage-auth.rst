@@ -2,8 +2,8 @@ Control Panel
 =========================================
 
 .. meta::
-   :description: Provides two downloadable WinUI utility apps — ControlPanel and AlterAuthorization — for managing file permissions and folder structures in AIMMS PRO Storage on AIMMS Cloud.
-   :keywords: AIMMS PRO Storage, ControlPanel, AlterAuthorization, bucket, authorization, WinUI, userdata, environment, AIMMS Cloud, file management
+   :description: Utility apps to change the authorization of files and folders in PRO Storage and to delete them, ready to publish on your aimms Cloud.
+   :keywords: PRO Storage, authorization, control panel, delete files, aimms Cloud, utility apps
 
 This article provides for the source of four utility apps to operate on AIMMS PRO Storage.
 

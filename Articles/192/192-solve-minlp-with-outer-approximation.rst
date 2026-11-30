@@ -2,8 +2,8 @@ Solve MINLP Problems with AOA
 ==============================
 
 .. meta::
-   :description: Explains how to use the AIMMS Outer Approximation Algorithm to solve mixed integer nonlinear programming problems via the GMP library.
-   :keywords: AOA, MINLP, GMP, outer approximation, GMPOuterApproximation, nonlinear presolver, multi-start, BARON, KNITRO, mixed integer nonlinear
+   :description: Solve mixed integer nonlinear (MINLP) problems with the aimms Outer Approximation algorithm (AOA) from the GMPOuterApproximation module.
+   :keywords: MINLP, outer approximation, AOA, GMP, nonlinear optimization, GMPOuterApproximation
 
 .. index:: AOA, MINLP, GMP
 

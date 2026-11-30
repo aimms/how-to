@@ -2,8 +2,8 @@ Number of running and pending solver sessions
 =============================================
 
 .. meta::
-   :description: Shows how to query the number of running and active solver sessions on AIMMS Cloud using the PRO session manager API to inform job scheduling decisions.
-   :keywords: AIMMS Cloud, solver sessions, session manager, ListSessionSinceDate, job queue, PRO deployment, session status, parallel solving
+   :description: Find out how many solver sessions are running and waiting on your aimms Cloud before you start a new one, with the PRO library.
+   :keywords: solver sessions, server sessions, aimms Cloud, queue, running jobs, PRO library
 
 .. RetrieveSessionList
 .. ListActiveSessions

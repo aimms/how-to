@@ -6,8 +6,8 @@
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Illustrates surface-style 3D chart rendering in AIMMS, with a slider-driven scalar parameter and a complementarity model as the second visualization example.
-   :keywords: 3D chart, surface chart, slider object, complementarity variable, complementarity model, visualization, scalar parameter
+   :description: Example project: show model data as a surface in the WinUI 3D chart and change a parameter with a slider to see the chart update.
+   :keywords: example project, 3D chart, surface chart, WinUI, slider, charts
 
 Direct download AIMMS Project :download:`3D Chart.zip <model/3D Chart.zip>`
 

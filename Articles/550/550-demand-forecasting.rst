@@ -2,8 +2,8 @@ Demand Forecasting
 ===================
 
 .. meta::
-   :description: Demonstrates six forecasting algorithms — exponential smoothing, moving average, and linear regression — applied to cookie factory demand data using the AIMMS Forecasting Library.
-   :keywords: Forecasting Library, exponential smoothing, moving average, linear regression, demand forecasting, WebUI, combination chart, workflow 
+   :description: Example project: forecast the demand of a small cookie factory from past data and compare several forecasting algorithms in WebUI.
+   :keywords: example project, demand forecasting, forecasting, time series, WebUI, data analysis
 
 .. image:: https://img.shields.io/badge/Zip-white?style=for-the-badge&logo=github&labelColor=000081&color=1847c9
    :target: https://github.com/aimms/demand-forecasting/releases/latest/download/demand-forecasting.zip

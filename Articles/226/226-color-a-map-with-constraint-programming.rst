@@ -2,8 +2,8 @@ Color a Map with Constraint Programming
 ==========================================
 
 .. meta::
-   :description: Demonstrates how to solve the map coloring problem for US states using constraint programming in AIMMS with GIS visualization.
-   :keywords: constraint programming, map coloring, element variable, GIS, network object, graph coloring, USA states, WinUI, four-color theorem
+   :description: Color a map so that neighboring countries differ, as an introduction to constraint programming in aimms (older technology).
+   :keywords: map coloring, constraint programming, CP, puzzle, introduction, CP Optimizer
 
 .. warning::
    This article references outdated technology and is provided for historical purposes only. 

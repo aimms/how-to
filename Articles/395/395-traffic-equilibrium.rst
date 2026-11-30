@@ -6,8 +6,8 @@ Traffic Equilibrium
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Models Wardrop traffic equilibrium as a mixed complementarity problem and extends it to toll road revenue maximization formulated as an MPCC solved with PATH and KNITRO.
-   :keywords: traffic equilibrium, mixed complementarity problem, MCP, MPCC, Wardrop equilibrium, Braess paradox, toll roads, PATH solver, KNITRO, network object
+   :description: Example project: find how traffic spreads over the roads when every driver takes the fastest route, as a mixed complementarity problem (MCP).
+   :keywords: example project, traffic equilibrium, MCP, complementarity, routing, network
 
 Direct download AIMMS Project :download:`Traffic Equilibrium.zip <model/Traffic Equilibrium.zip>`
 

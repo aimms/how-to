@@ -2,8 +2,8 @@ Deploying AIMMS set functionality to composite objects
 =================================================================
 
 .. meta::
-   :description: Demonstrates that the reference element-based approach for composite objects supports element parameters, iterative operators, indexed sets, and NBest, unlike the component-based approach.
-   :keywords: composite objects, reference element, set semantics, element parameter, indexed set, NBest, argMax, AIMMS language, time-space network
+   :description: Use the set functionality of aimms, like element parameters and iterative operators, on composite objects modeled with reference elements.
+   :keywords: composite objects, element parameters, iterative operators, indexed sets, reference elements, sets
 
 This is a companion article to :doc:`../526/526-modeling-composite-objects`.
 

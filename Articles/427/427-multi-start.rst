@@ -6,8 +6,8 @@ Multi Start
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :keywords: Nonlinear Programming, NLP, Multistart Algorithm, GMP, clustering, local optima, system module
-   :description: Illustrates how AIMMS multistart clustering algorithm improves NLP reliability by launching multiple starting points and grouping convergent searches to reduce redundant solves.
+   :description: Example project: make a local NLP solver more reliable with the multistart algorithm, which starts it from many well spread points.
+   :keywords: example project, multistart, NLP, local optimum, global optimization, nonlinear
 
 Direct download AIMMS Project :download:`Multi Start.zip <model/Multi Start.zip>`
 

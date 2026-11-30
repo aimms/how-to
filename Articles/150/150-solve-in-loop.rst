@@ -12,8 +12,8 @@ Solve in a Loop
 .. image:: https://img.shields.io/badge/AimmsXLLibrary-26.1.1.1-white?style=for-the-badge&labelColor=009B00&color=00D400
     
 .. meta::
-   :description: Shows how to iteratively solve multiple problem instances from Excel input files using a for loop in AIMMS, reading data and storing results in each iteration.
-   :keywords: solve loop, batch solve, Excel input, for loop, while loop, iterative solve, math program, AXLL library, case file
+   :description: Solve several instances of a problem in one run: loop over Excel input files, read the data, solve and store each result in aimms.
+   :keywords: solve in loop, for loop, multiple instances, Excel, batch solve, math program
 
 This article provides an example of how to solve several instances of a problem at once, using a loop. 
 

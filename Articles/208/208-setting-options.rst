@@ -2,8 +2,8 @@ Adjust Engine and Solver Settings
 =================================
 
 .. meta::
-   :description: Compares different ways to set AIMMS engine and solver options including the Project Options dialog, OPTION statement, OptionSetValue, and block where.
-   :keywords: OPTION statement, OptionSetValue, OptionSetString, block where, Project Options, solver settings, Options.txt, MIP tolerance, engine configuration
+   :description: Set aimms engine and solver options in the option tree, in the Options.txt settings file, or in procedures with the option statement.
+   :keywords: options, solver options, option statement, settings, Options.txt, engine options
 
 AIMMS offers many options to customize the behavior of the engine and its solvers. 
 This article describes various ways to set these options. 

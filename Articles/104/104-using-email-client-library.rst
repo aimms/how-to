@@ -11,8 +11,8 @@ Using Email Client Library
 ==============================
 
 .. meta::
-   :description: Demonstrates how to send emails from AIMMS using the Email Client Library, including SMTP setup, HTML templates, placeholders, and file attachments.
-   :keywords: Email Client Library, SMTP, email template, placeholder, attachment, AIMMS library, string parameter, WebUI
+   :description: Send emails from an aimms project with the Email Client Library: set up SMTP, build HTML templates and attach files, in aimms Developer and on aimms PRO.
+   :keywords: Email Client Library, send email, SMTP, email template, attachments, aimms PRO, email from aimms
 
 
 .. note:: Since AIMMS 24, the Email Client Library is no longer supported.  See also `AIMMS Product Lifecycle <https://documentation.aimms.com/deprecation-table.html>`_

@@ -6,8 +6,8 @@ Economic Exchange Equilibrium
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Models general equilibrium for multi-agent goods exchange, computing consumption allocations, equilibrium prices, and marginal utility of wealth via a nonlinear system.
-   :keywords: economic exchange equilibrium, utility function, general equilibrium, duality, nonlinear system, endowment, elasticity of demand, price computation
+   :description: Example project: model the exchange of goods between agents with their own endowments and utility functions, and find the equilibrium.
+   :keywords: example project, economic equilibrium, exchange, utility function, MCP, economics
 
 Direct download AIMMS Project :download:`Economic Exchange Equilibrium.zip <model/Economic Exchange Equilibrium.zip>`
 

@@ -2,8 +2,8 @@
 ====================================================
 
 .. meta::
-   :description: Illustrates the use of sets, subsets, indices, and element parameters in AIMMS through a fantasy football modeling example.
-   :keywords: set, subset, index, element parameter, parameter mapping, AllDifferent, domain condition, AIMMS language reference, binary parameter
+   :description: Learn the basics of sets, subsets, indices and element parameters in aimms, with a fantasy football model as the example.
+   :keywords: set, subset, index, element parameter, aimms language, modeling basics, beginners
 
 
 .. note::

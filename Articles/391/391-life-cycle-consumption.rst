@@ -6,8 +6,8 @@ Life Cycle Consumption
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Optimizes lifetime consumption and labor decisions under exponential or square-root utility functions, with optional borrowing constraints modeled as nonlinear programs.
-   :keywords: life-cycle consumption, utility function, discount factor, present value, nonlinear programming, borrowing constraints, labor, assets, curve object
+   :description: Example project: plan consumption, labor and assets over a lifetime to get the most utility, with exponential or square root utility functions.
+   :keywords: example project, life cycle, consumption, utility, nonlinear optimization, economics
 
 Direct download AIMMS Project :download:`Life Cycle Consumption.zip <model/Life Cycle Consumption.zip>`
 

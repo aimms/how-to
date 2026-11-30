@@ -4,8 +4,8 @@ Creating and Connecting Python Service to AIMMS
 =====================================================
 
 .. meta::
-   :description: Explains how to build a FastAPI/Uvicorn Python service, generate an OpenAPI AIMMS client library from it, and deploy the combo on AIMMS Cloud using pro::service::LaunchService.
-   :keywords: FastAPI, Uvicorn, Pydantic, OpenAPI, Python service, AIMMS Cloud, pro::service::LaunchService, dex::schema::GenerateClientFromOpenAPISpec, machine learning, REST API
+   :description: Build a Python service with FastAPI, Pydantic and Uvicorn, and call it from your aimms model through a generated OpenAPI library.
+   :keywords: Python, FastAPI, OpenAPI, machine learning, integration, REST API
    :robots: noindex, nofollow
 
 In today's data-driven world, integrating robust machine learning capabilities into optimization applications is becoming increasingly important.

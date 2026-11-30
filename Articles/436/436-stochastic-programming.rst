@@ -6,8 +6,8 @@ Stochastic Programming
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :keywords: Stochastic Programming, Scenario Tree, Benders Decomposition, extensive form, descriptive sampling, GMP library, multi-stage, production planning
-   :description: Illustrates AIMMS stochastic programming by automatically generating a multi-stage scenario tree for a production-inventory model and solving it via standard solver or Benders decomposition.
+   :description: Example project: turn a deterministic LP or MIP into a stochastic model automatically, with a scenario tree and stochastic data.
+   :keywords: example project, stochastic programming, scenario tree, uncertainty, LP, MIP
 
 Direct download AIMMS Project :download:`Stochastic Programming.zip <model/Stochastic Programming.zip>`
 

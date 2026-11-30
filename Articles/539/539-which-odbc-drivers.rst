@@ -2,8 +2,8 @@ Which ODBC Drivers
 ===================
 
 .. meta::
-   :description: Presents a small AIMMS app that lists all ODBC drivers installed on the current system, useful when the Windows ODBC control panel is inaccessible.
-   :keywords: ODBC, drivers, SQLNumberOfDrivers, SQLDriverName, database connection, AIMMS Cloud, connection string
+   :description: Find out which ODBC drivers are installed on a computer from inside your aimms application, also where users cannot open the ODBC panel.
+   :keywords: ODBC drivers, database, installed drivers, connection, data exchange, troubleshooting
 
 Before making a connection using ODBC to a database, it is important to know which ODBC drivers are installed on the systems that will be used for your application.
 

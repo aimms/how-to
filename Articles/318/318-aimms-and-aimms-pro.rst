@@ -1,8 +1,8 @@
 Check Version Dependencies for AIMMS Developer and AIMMS PRO On-Premise
 =======================================================================
 .. meta::
-   :description: Provides a reference table of version dependencies between AIMMS Developer and AIMMS PRO On-Premise to ensure compatibility during upgrades.
-   :keywords: AIMMS PRO, version compatibility, AIMMS Developer, upgrade, dependency, PRO On-Premise, solver lease, deployment
+   :description: Which aimms Developer versions work with which aimms PRO On-Premise versions, and when an upgrade of one requires the other.
+   :keywords: version dependencies, aimms PRO, aimms Developer, upgrade, compatibility, on-premise
 
 
 There is a dependency between AIMMS Developer versions and AIMMS PRO On-Premise versions. The version dependencies are minimal, but in some cases an upgrade of one product requires upgrade of the other.

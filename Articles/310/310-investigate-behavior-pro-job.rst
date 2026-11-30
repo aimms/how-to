@@ -2,9 +2,9 @@ Investigate Behavior of AIMMS PRO Server Session (Job)
 ======================================================
 
 .. meta::
-   :description: Explains how to investigate and reduce execution time of AIMMS PRO solver session jobs by analyzing case transfer, queueing, initialization, and solve steps.
-   :keywords: AIMMS PRO, solver session, profiling, DelegateToServer, case file, session log, execution time, troubleshooting, ManagedSessionInputCaseIdentifierSet
-   
+   :description: Find out where an aimms PRO job spends its time, compared to the same procedure on your own computer, with logs and timing measurements.
+   :keywords: aimms PRO, server session, PRO job, performance, logging, aimms Cloud
+
 An `AIMMS PRO Server Session <https://documentation.aimms.com/pro/intro.html#running-apps-from-the-aimms-pro-portal>`_, AIMMS PRO job, or job for short, is the run of an AIMMS procedure on AIMMS PRO On-Premise or on AIMMS Cloud.
 Such an AIMMS procedure typically involves optimization, and a license to optimize is associated with such a job.
 

@@ -6,8 +6,8 @@ Link an SQLite Database to a Project
 =========================================
 
 .. meta::
-   :description: Shows how to install the SQLite ODBC driver and link an SQLite database to an AIMMS project using DSN files or connection strings.
-   :keywords: SQLite, ODBC driver, DSN file, connection string, SQLCreateConnectionString, database table, data source, AIMMS identifier
+   :description: Install the SQLite ODBC driver and link an SQLite database to your aimms project with a DSN file or a connection string, then check the link.
+   :keywords: SQLite, ODBC driver, database, DSN, connection string, database table, data exchange
 
 
 Say you have a wonderful AIMMS application that needs to link a Database Table identifier |db| (an AIMMS identifier) to your amazing SQL database that is, however, an SQLite database. To be able to read it, AIMMS needs the appropriate driver. This article presents how to:

@@ -2,8 +2,8 @@ Add Qualitative Color Palettes
 ================================
 
 .. meta::
-   :description: Shows how to convert JSON color palettes to CSS rules for use in AIMMS WebUI applications, enabling qualitative data-dependent coloring of charts.
-   :keywords: color palette, CSS, WebUI, annotations, data visualization, bar chart, JSON, i-want-hue, styling
+   :description: Add qualitative color palettes to your WebUI so bars, lines and other chart items get distinct colors that look good together.
+   :keywords: color palette, WebUI, charts, colors, data visualization, CSS
 
 A practical aspect of data visualization is the choice of colors for the 
 

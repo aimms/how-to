@@ -34,6 +34,6 @@ piecewise linear transportation problem, European Journal of Operational
 Research 245(3), pp. 645-655 (2015)
 
 .. meta::
-   :description: Models a transportation problem with a piecewise linear cost function representing price discounts, formulated as a MIP using SOS2 special ordered sets.
-   :keywords: Piecewise linear, special ordered set, SOS2, network object, transportation, MIP, price discount
+   :description: Example project (older technology): a transportation problem with piecewise linear costs per route, modeled as a small MIP.
+   :keywords: example project, piecewise linear, transportation, costs, MIP, SOS2
 

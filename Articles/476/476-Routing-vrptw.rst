@@ -36,8 +36,8 @@ Studies, B.L. Golden and A.A. Assad (eds), Studies in Management Science and Sys
 vol. 16, 1988, pp. 65-84
 
 .. meta::
-   :description: Solves the Capacitated Vehicle Routing Problem with Time Windows using a MIP formulation where each customer must be served within its assigned delivery time window.
-   :keywords: VRPTW, Vehicle Routing, Time Windows, Incumbent callback, network object, MIP, Solomon instances, Desrochers
+   :description: Example project (older technology): capacitated vehicle routing with time windows, where every customer has a delivery window, as a MIP.
+   :keywords: example project, VRPTW, vehicle routing, time windows, CVRP, MIP
 
 .. spelling:word-list::
 

@@ -2,8 +2,8 @@ Exposing the Vessel Scheduling as a REST Service
 ==================================================
 
 .. meta::
-   :keywords: REST service, dex::ServiceName, dex::ReadFromFile, dex::WriteToFile, statelessness, pr_initTask, AimmsCmd, AIMMS Cloud, Python requests, task polling
-   :description: Explains how to expose an AIMMS vessel scheduling procedure as a REST service via dex::ServiceName, implement stateless task reset, manage service lifecycle, and test with a Python polling client.
+   :description: Expose the vessel scheduling algorithm as a REST service, so other systems, web frontends and scripts can run it and get the results.
+   :keywords: REST service, aimms service, vessel scheduling, API, integration, aimms Cloud
 
 Many Operations Research applications employ complex, powerful algorithms that perform sequential tasks, such as generating candidate data, formulating a mathematical program, and finding an optimal solution.
 

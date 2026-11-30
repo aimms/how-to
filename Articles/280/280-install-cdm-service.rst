@@ -2,8 +2,8 @@ Install CDM Service
 ====================
 
 .. meta::
-   :description: Explains how to install and configure the CDM service for collaborative AIMMS applications, including database linking and application connection setup.
-   :keywords: CDM, CDM service, collaboration, multi-user, SQLite, PostgreSQL, MySQL, SQL Server, CDMConfig.xml, cdm::ConnectToApplicationDB
+   :description: Install the CDM service on your own server to share data between users with Collaborative Data Management, outside aimms Cloud.
+   :keywords: CDM, Collaborative Data Management, CDM service, install, server, multi-user data
 
 During the development of an application using CDM, the embedded CDM server is ideal, as mistakes and restarts are easily captured by manually switching and/or clearing the database that stores the CDM data.
 

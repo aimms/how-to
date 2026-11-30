@@ -3,9 +3,9 @@
 Change Widget Styles with CSS
 ===================================
 .. meta::
-   :description: Explains how to apply CSS selectors and annotations to style AIMMS WebUI line chart widgets, including identifier-level and element-level color customization.
-   :keywords: CSS, WebUI, line chart, styling, annotations, widget customization, stroke, fill, selector
-   
+   :description: Change the colors and styles of WebUI widgets with CSS, shown on the line chart, and choose the right selectors for each element.
+   :keywords: WebUI, CSS, widget styling, colors, line chart, annotations
+
 .. todo:: Clarify difference between AIMMS set elements and HTML elements.
 
 This article uses the `Line Chart <https://documentation.aimms.com/webui/line-chart-widget.html>`_ as an example to show how CSS styling can be applied to WebUI widgets.

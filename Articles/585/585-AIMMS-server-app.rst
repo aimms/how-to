@@ -2,8 +2,8 @@ Creating an AIMMS Server App
 =============================
 
 .. meta::
-   :description: Covers how to define, implement, unit test, and document REST task services in an AIMMS server application using the Data Exchange Library and dex::ServiceName.
-   :keywords: REST service, dex::ServiceName, Data Exchange Library, unit testing, aimmsunit, dex::api::StartAPIService, AIMMS Cloud, task, JSON, CSV, Parquet
+   :description: Create an aimms app that acts as a server for REST API tasks on aimms Cloud, so clients can be developed independently and scale up.
+   :keywords: aimms service, server app, REST API, client-server, aimms Cloud, scalability
 
 There are several advantages to setting up a client-server architecture:
 

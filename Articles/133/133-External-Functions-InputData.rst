@@ -2,8 +2,8 @@ Exchange Data with External Source
 ========================================
 
 .. meta::
-   :description: Demonstrates how to create a C++ DLL with external functions and call them from AIMMS to read data from a proprietary plain-text format.
-   :keywords: external function, DLL, C++, ExternalFunction, BODYCALL attribute, constraint programming, CSPLIB, car sequencing, Visual Studio
+   :description: Read data from a proprietary source in aimms by writing external functions in a C++ DLL and calling them from your model.
+   :keywords: external function, DLL, C++, data exchange, proprietary data, external procedure
 
 
 

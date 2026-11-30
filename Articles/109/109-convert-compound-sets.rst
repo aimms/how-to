@@ -5,8 +5,8 @@ Prepare for the Deprecation of Compound Sets
 ==============================================
 
 .. meta::
-   :description: Describes a step-by-step procedure for converting compound sets to set mappings in AIMMS projects to comply with the deprecation of compound sets.
-   :keywords: compound sets, set mapping, deprecation, DeprecateCompoundSetUtilities, shadow case, atomic index, runtime library, set mapping relation
+   :description: Replace the deprecated compound sets in your aimms project with set mappings, step by step, without losing the functionality they gave you.
+   :keywords: compound sets, set mapping, deprecation, convert compound sets, migration, aimms language
 
 
 .. _Section_Summary:

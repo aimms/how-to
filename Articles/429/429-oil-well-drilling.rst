@@ -6,8 +6,8 @@ Oil Well Drilling
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :keywords: Model Edit Functions, Error Handling, runtime formulation, stochastic decision, drill depth, expected profit
-   :description: Illustrates combining AIMMS Model Edit functions with Error Handling so end-users can enter proprietary cost and payoff formulas at runtime for an oil-well drilling decision model.
+   :description: Example project: let end users enter their own formulations at runtime with the Model Edit Functions, safely combined with error handling.
+   :keywords: example project, Model Edit Functions, error handling, runtime formulations, oil wells, flexibility
 
 Direct download AIMMS Project :download:`Oil Well Drilling.zip <model/Oil Well Drilling.zip>`
 

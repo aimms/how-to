@@ -2,8 +2,8 @@ Multiple Indices for a Set
 ==========================
 
 .. meta::
-   :description: Explains how to associate multiple indices with a single set in AIMMS to enable multi-dimensional parameter definitions over the same set.
-   :keywords: set, index, multiple indices, alias, index attribute, dimension, parameter, AIMMS model, index wizard
+   :description: Declare several indices for one set, for example to define a distance between two cities from the same set, without extra subsets.
+   :keywords: index, multiple indices, set, distance matrix, aimms language, declaration
 
 This article explains how to use different indices to refer to the elements of a set.
 

@@ -2,8 +2,8 @@ ODBC data exchange of composite objects
 ================================================================================
 
 .. meta::
-   :description: Compares ODBC database writing for composite arc objects using both the component-based and reference element-based approaches with SQLite database table mappings.
-   :keywords: composite objects, ODBC, database, reference element, component-based, DatabaseTable, SQLite, arc, element parameter
+   :description: Exchange data of composite objects, such as arcs between locations, with ODBC databases, for both ways of modeling them in aimms.
+   :keywords: composite objects, ODBC, database, data exchange, reference elements, arcs
 
 This is a companion article to :doc:`../526/526-modeling-composite-objects`.
 

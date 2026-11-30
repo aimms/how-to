@@ -10,8 +10,8 @@ Select Constraints and Variables
 .. image:: https://img.shields.io/badge/AIMMS-26.4-white?style=for-the-badge&labelColor=009B00&color=00D400
    
 .. meta::
-   :description: Demonstrates how to select specific variables and constraints for a mathematical program declaration and how to analyze infeasibility in AIMMS.
-   :keywords: mathematical program, AllConstraints, AllVariables, variable selection, constraint selection, infeasibility analysis, GMP, subset, goal programming
+   :description: Choose which constraints and variables a math program uses, and use that to find the constraints that make a model infeasible.
+   :keywords: math program, constraints, variables, infeasibility, AllConstraints, model analysis
 
 In this article we will explore how you can control the constraints or variables used in a math program. Then we'll show an example of how to use this method to analyze infeasibility of a mathematical program. 
 

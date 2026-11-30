@@ -6,8 +6,8 @@ Routing: Capacitated Vehicle Routing Problem
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Solves the Capacitated Vehicle Routing Problem using a three-index MIP formulation with Miller-Tucker-Zemlin and subtour elimination constraint variants.
-   :keywords: Subtour elimination, Miller-Tucker-Zemlin, incumbent callback, network object, CVRP, vehicle routing, MIP
+   :description: Example project: the capacitated vehicle routing problem with Miller-Tucker-Zemlin subtour elimination and an incumbent callback.
+   :keywords: example project, CVRP, vehicle routing, Miller-Tucker-Zemlin, callback, MIP
 
 Direct download AIMMS Project :download:`CVRP.zip <model/CVRP.zip>`
 

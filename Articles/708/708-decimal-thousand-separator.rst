@@ -2,8 +2,8 @@ Change Thousand and Decimal Separators in WebUI
 =================================================
 
 .. meta::
-   :description: Explains how AIMMS WebUI reads the browser language to set thousand and decimal separators, and how to apply a new separator by changing the browser language and reloading WebUI.
-   :keywords: thousand separator, decimal separator, number formatting, browser language, locale, WebUI, refresh, reload
+   :description: How WebUI chooses the decimal and thousand separators from the browser language, and how to change them for the users of your app.
+   :keywords: WebUI, decimal separator, thousand separator, browser language, number format, localization
 
 AIMMS WebUI uses your browser's language setting to determine which characters
 to use as the thousand separator and the decimal separator.

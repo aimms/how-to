@@ -6,8 +6,8 @@ Engineering: Structural Optimization
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Designs a vertically corrugated oil-tanker bulkhead for minimum weight by solving an NLP subject to stress, moment of inertia, and plate thickness constraints.
-   :keywords: structural optimization, NLP, minimum weight, bulkhead design, stress constraints, moment of inertia, oil tanker
+   :description: Example project: design the lightest corrugated bulkhead of an oil tanker within stress, inertia and plate thickness limits, as an NLP.
+   :keywords: example project, structural optimization, bulkhead, NLP, engineering design, weight
 
 Direct download AIMMS Project :download:`StructuralOptimization.zip <model/StructuralOptimization.zip>`
 

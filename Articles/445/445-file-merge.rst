@@ -6,8 +6,8 @@ File Merge
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :keywords: File merge, network program, simplex method, column generation, reduced cost, statistical database, LP
-   :description: Solves statistical database file merging as a network LP using both the simplex method and a column-generation algorithmic approach that controls model size via reduced-cost evaluation.
+   :description: Example project: merge two large statistical files, income and population data, with a network model solved column by column.
+   :keywords: example project, file merge, statistical matching, network model, column generation, LP
 
 Direct download AIMMS Project :download:`File Merge.zip <model/File Merge.zip>`
 

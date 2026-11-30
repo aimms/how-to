@@ -2,8 +2,8 @@ Remove Elements from a Set
 ==========================
 
 .. meta::
-  :description: Explains how the empty statement behaves differently for regular sets versus subsets of predefined sets such as AllIdentifiers in AIMMS, why a defined set cannot be emptied at all, and how to clear every set in a section except a named few.
-  :keywords: empty statement, set, AllIdentifiers, AllSets, AllVariables, AllVariablesConstraints, remove elements, clear values, inactive data, empty set assignment, Cleanup, CleanDependents, predefined sets, subset, defined set, section name, exclude by name
+  :description: Remove elements from a set or reset the data of identifiers with the empty statement, and how it behaves for sets of identifiers.
+  :keywords: empty statement, clear set, remove elements, AllIdentifiers, reset data, aimms language
 
 
 The ``empty`` statement in AIMMS is used to clear the contents of a set or reset values of identifiers within a subset of predefined sets. 

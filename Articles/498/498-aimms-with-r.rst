@@ -7,8 +7,8 @@ Integrate AIMMS with R
 ============================================
 
 .. meta::
-   :description: Integrates an R Sankey diagram visualization into an AIMMS blending problem app by exposing an R Plumber REST API that returns PNG images, deployed via Docker.
-   :keywords: R, Plumber, Sankey diagram, networkD3, DataExchange, HTTP library, Docker, blending problem, visualization, integration
+   :description: Extend an aimms app with an R model that draws a Sankey diagram with the networkD3 package, as part of the data science series.
+   :keywords: R, networkD3, Sankey diagram, data science, integration, visualization
 
 .. |sankeyHTML| replace:: :download:`View interactive version here. <images/sankey.html>`
 

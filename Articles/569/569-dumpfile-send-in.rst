@@ -2,8 +2,8 @@ Sending a dump file?
 ============================
 
 .. meta::
-   :description: Guides users on when and how to send AIMMS dump files after a severe internal error, including what information to include and how AIMMS staff uses them.
-   :keywords: dump file, severe internal error, error reporting, AIMMS Developer, debugging, reproducible example, log folder, ErrorReports
+   :description: Send the .dmp file that aimms Developer writes after a severe internal error to aimms User Support, so the cause can be found and fixed.
+   :keywords: dump file, crash, severe internal error, support, aimms Developer, bug report
 
 What?
 -----------------------

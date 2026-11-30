@@ -6,8 +6,8 @@ Experiment
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Runs repeated transport model solves with LogNormal-distributed demand, then computes and displays the resulting profit distribution as a histogram using AIMMS statistical functions.
-   :keywords: experiment, histogram, LogNormal distribution, statistical functions, distribution functions, bar chart, transport model, Monte Carlo, profit distribution
+   :description: Example project: run an experiment on a transport model with random demand and look at the distribution of the profit in charts.
+   :keywords: example project, experiment, simulation, random demand, distribution, transport model
 
 Direct download AIMMS Project :download:`Experiment.zip <model/Experiment.zip>`
 

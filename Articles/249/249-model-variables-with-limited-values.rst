@@ -2,8 +2,8 @@ Model Variables with Limited Values
 =======================================
 
 .. meta::
-   :description: Demonstrates how to model a variable that can only take a limited discrete set of values using binary variables and equality constraints in AIMMS.
-   :keywords: discrete variable, binary variable, limited values, integer programming, linearization, MIP modeling, equality constraint, algebraic modeling
+   :description: Model a variable that can only take a few given values, with binary variables that select exactly one of them, and get the chosen value back.
+   :keywords: discrete values, binary variable, limited values, MIP, modeling trick, selection
 
   
 

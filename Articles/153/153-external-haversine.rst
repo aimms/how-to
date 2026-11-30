@@ -2,8 +2,8 @@ Create an External Function with Visual Studio
 ================================================
 
 .. meta::
-   :description: Demonstrates how to build a C++ DLL in Visual Studio implementing the Haversine formula and declare it as an external function in an AIMMS project.
-   :keywords: external function, DLL, Visual Studio, Haversine, C++, ExternalFunction, 32-bit, 64-bit, depends.exe, distance calculation
+   :description: Build a C++ DLL in Visual Studio that computes the Haversine distance between locations, and call it from aimms as an external function.
+   :keywords: external function, Visual Studio, DLL, C++, Haversine, distance, external procedure
 
 .. .. image:: images/icons8-puzzle-512.png
 

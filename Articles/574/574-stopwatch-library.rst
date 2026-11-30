@@ -2,8 +2,8 @@
 ==========================
 
 .. meta::
-   :description: Introduces the AIMMS Stopwatch Library, which provides pr_start and fnc_elapsed procedures to measure execution time of code blocks with support for ten simultaneous stopwatches.
-   :keywords: Stopwatch Library, execution time, performance measurement, pr_start, fnc_elapsed, ScheduleAt, CurrentToString, StringToMoment, timing
+   :description: Measure the execution time of blocks of aimms code with the Stopwatch Library: add it, start a timer and read the elapsed time.
+   :keywords: Stopwatch Library, execution time, timing, toolkit, performance, library
 
 .. image:: https://img.shields.io/badge/Zip-white?style=for-the-badge&logo=github&labelColor=000081&color=1847c9
    :target: https://github.com/aimms/stopwatch-library/releases/latest/download/stopwatch-library.zip

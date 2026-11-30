@@ -6,8 +6,8 @@ Goal Programming
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :keywords: Goal Programming, Violation Penalty, soft constraints, hard constraints, weighted deviation, mathematical program
-   :description: Illustrates how goal programming with weighted soft-constraint deviations is implemented using the Violation Penalty attribute of an AIMMS mathematical program.
+   :description: Example project: goal programming with hard constraints and soft goals, minimizing the weighted deviations from the goals.
+   :keywords: example project, goal programming, soft constraints, deviations, multi-objective, LP
 
 Direct download AIMMS Project :download:`Goal Programming.zip <model/Goal Programming.zip>`
 

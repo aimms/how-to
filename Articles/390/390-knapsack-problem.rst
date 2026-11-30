@@ -1,8 +1,8 @@
 Knapsack Problem
 ==================
 .. meta::
-   :description: Maximizes knapsack value across classic, unbounded, and bounded integer variants by adjusting variable bounds, with AXLL-based Excel import and export.
-   :keywords: knapsack problem, integer programming, binary variables, bounded knapsack, unbounded knapsack, AXLL library, WebUI, combination chart, randomized data
+   :description: Example project: choose which of 16 items to put in a knapsack to get the most value without going over its maximum weight.
+   :keywords: example project, knapsack problem, MIP, binary variables, optimization basics, WebUI
 
 .. image:: https://img.shields.io/badge/Zip-white?style=for-the-badge&logo=github&labelColor=000081&color=1847c9
    :target: https://github.com/aimms/knapsack/releases/latest/download/knapsack.zip

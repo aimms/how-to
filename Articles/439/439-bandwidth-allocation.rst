@@ -6,8 +6,8 @@ Bandwidth Allocation
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :keywords: Bandwidth allocation, binary programming, interference minimization, mobile communications, point-to-point links, MIP
-   :description: Models bandwidth interval assignment for mobile point-to-point communication links as a binary program that minimizes total interference across the allocated bandwidth.
+   :description: Example project: assign bandwidth to point-to-point links in a mobile communication network, as an integer programming model.
+   :keywords: example project, bandwidth allocation, telecommunication, network, MIP, assignment
 
 Direct download AIMMS Project :download:`Bandwidth Allocation.zip <model/Bandwidth Allocation.zip>`
 

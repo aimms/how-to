@@ -6,8 +6,8 @@ Rolling Horizon
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :keywords: Rolling Horizon, Calendar, production planning, stock model, submodel, time-based optimization
-   :description: Demonstrates solving a weekly chocolate-bar production and inventory model both as a full calendar model and as a sequence of smaller submodels using rolling horizon decomposition.
+   :description: Example project: solve a time-based model with a rolling horizon and compare it with solving the full calendar model at once.
+   :keywords: example project, rolling horizon, horizon, calendar, time-based modeling, planning
 
 Direct download AIMMS Project :download:`Rolling Horizon.zip <model/Rolling Horizon.zip>`
 

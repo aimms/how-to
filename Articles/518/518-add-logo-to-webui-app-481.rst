@@ -4,8 +4,8 @@ Adding a Logo to an AIMMS WebUI App Using AIMMS 4.84 and Older
 ==============================================================
 
 .. meta::
-   :description: Illustrates adding a custom logo to an AIMMS WebUI app header using a CSS file with background image and sizing properties, compatible with AIMMS 4.84 and older.
-   :keywords: WebUI, logo, CSS, header, app branding, background image, icon.css, AIMMS 4.81
+   :description: Add your company logo to the top bar of a WebUI app built with aimms 4.84 or older, with a logo file and a small CSS file.
+   :keywords: WebUI, logo, branding, CSS, top bar, older versions
 
 This short article illustrates adding a logo to an AIMMS WebUI application.
 

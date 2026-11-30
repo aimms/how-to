@@ -1,8 +1,8 @@
 ﻿Upgrade WebUI Page Actions
 =========================================
 .. meta::
-   :description: Explains how to upgrade experimental Page Actions V1 to the official Page Actions V2 feature in AIMMS WebUI applications.
-   :keywords: WebUI, page actions, upgrade, deprecation, indexPageActionSpec, webui.json, string parameter, experimental features
+   :description: Upgrade WebUI page actions from the experimental version to the released feature, with adjustable icons and inactive or hidden states.
+   :keywords: WebUI, page actions, upgrade, icons, migration, action buttons
 
 Overview
 ---------

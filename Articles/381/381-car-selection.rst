@@ -6,8 +6,8 @@ Car Selection
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Solves a people-to-cars matching problem as a MIP model and visualizes assignments using bitmap images as network object nodes.
-   :keywords: matching problem, Mixed Integer Programming, MIP, network object, project user files, bitmap, nodes and arcs, assignment problem
+   :description: Example project: match people to cars when not everyone can drive every car, so that as many people as possible can drive, solved as a MIP.
+   :keywords: example project, car selection, assignment, matching, MIP, download
 
 Direct download AIMMS Project: :download:`Car Selection <model/CarSelection.zip>`
 

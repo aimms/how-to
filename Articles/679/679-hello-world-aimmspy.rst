@@ -11,8 +11,8 @@ Hello to the World of ``aimmspy`` from Python-Bridge
 .. image:: https://img.shields.io/badge/AIMMS-25.9-white?style=for-the-badge&labelColor=009B00&color=00D400
 
 .. meta::
-   :keywords: aimmspy, Python-Bridge, Hello World, Python-in-the-lead, pyenv, uv, virtual environment, data exchange, AIMMS session, procedure execution
-   :description: Introduces the aimmspy Python-Bridge workflow by opening an AIMMS session from Python, assigning array data to a model parameter, executing MainExecution, and retrieving the scalar result.
+   :description: A first aimmspy script with the Python Bridge: open an aimms project from Python, read and write data and run procedures.
+   :keywords: aimmspy, Python Bridge, Python, hello world, data exchange, procedures
 
 This Hello World guide introduces ``aimmspy`` from the AIMMS Python-Bridge, focusing on the core "Python-in-the-lead" workflow.
 

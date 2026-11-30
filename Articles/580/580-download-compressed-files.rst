@@ -2,8 +2,8 @@ Zipping and Unzipping Files
 ====================================
 
 .. meta::
-   :description: Explains how to compress and expand file archives in AIMMS using the Execute procedure with PowerShell Compress-Archive on Windows and zip/unzip on Linux.
-   :keywords: zip, unzip, compress, Compress-Archive, Expand-Archive, PowerShell, Execute, Linux, AIMMS Cloud, file transfer
+   :description: Zip a collection of files into one archive and unzip it again in aimms, for example to upload or download many files at once.
+   :keywords: zip, unzip, archive, compression, upload, download, ZipLibrary
 
 Downloading and uploading a collection of files is achieved by first compressing into a single file, 
 called an archive, and then transferring the archive from one machine to the other.

@@ -6,8 +6,8 @@ Engineering: Largest small polygon
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Finds the polygon with maximum area among all n-sided polygons with diameter at most 1, an NLP with many local minima where general solvers typically find only local solutions.
-   :keywords: largest small polygon, NLP, area maximization, diameter constraint, local minima, nonlinear programming
+   :description: Example project: find the polygon with the largest area for a given number of sides and diameter at most 1, an NLP with many local optima.
+   :keywords: example project, largest small polygon, NLP, local optima, COPS, geometry
 
 Direct download AIMMS Project :download:`LargestSmallPolygon.zip <model/LargestSmallPolygon.zip>`
 

@@ -2,8 +2,8 @@ The library AimmsPLET
 ======================
 
 .. meta::
-   :description: Describes the AimmsPLET library functions for recording task start, finish, errors, and solver progress to a MySQL database from within an AIMMS service procedure.
-   :keywords: AimmsPLET, plet, pr_initTask, pr_finishTask, pr_log, pr_errorHandler, ODBC, MySQL, error handling, Stopwatch library
+   :description: Record progress, log entries and errors of long running tasks in your aimms service with the AimmsPLET library, step by step from installation.
+   :keywords: AimmsPLET, PLET, progress, logging, error handling, library
 
 :download:`AimmsPLET library download <model/AimmsPLET.zip>`
 

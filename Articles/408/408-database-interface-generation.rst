@@ -6,8 +6,8 @@ Database Interface Generation
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :keywords: Database, Datasource, GetDataSourceProperty, SQLNumberOfColumns, SQLNumberOfTables, SQLColumnData, SQLTableName, Mapping, Database Info, Model Edit Functions
-   :description: Shows how to use Model Edit functions to automatically generate database table links and AIMMS identifier mappings from existing database schemas.
+   :description: Example project: generate the identifiers and database table links for a database automatically with the Model Edit Functions.
+   :keywords: example project, database, Model Edit Functions, database table, code generation, ODBC
 
 Direct download AIMMS Project :download:`Database Interface Generation.zip <model/Database Interface Generation.zip>`
 

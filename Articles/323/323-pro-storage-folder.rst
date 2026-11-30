@@ -2,8 +2,8 @@ Copy Folder Operations in PRO Storage
 =========================================
 
 .. meta::
-   :description: Provides downloadable WinUI utility apps for copying files and folders between AIMMS PRO Storage and a local Windows machine.
-   :keywords: AIMMS PRO Storage, file copy, WinUI, utility app, PRO deployment, cloud storage, folder operations, authorization
+   :description: Four small aimms apps to copy folders between PRO Storage and Windows, or within PRO Storage, ready to publish on your aimms Cloud.
+   :keywords: PRO Storage, copy folder, aimms Cloud, utility apps, file transfer, aimmspack
 
 This article provides for the source of four utility apps to operate on AIMMS PRO Storage.
 

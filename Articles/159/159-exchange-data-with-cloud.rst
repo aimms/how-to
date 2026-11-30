@@ -1,6 +1,6 @@
 .. meta::
-   :description: Provides an overview of options for exchanging data with AIMMS Cloud, including Azure Data Lake, application database, VPN, PRO Storage, and REST web services.
-   :keywords: AIMMS Cloud, Azure Data Lake, application database, VPN, PRO Storage, REST API, HTTP Client Library, Data Exchange library, data integration
+   :description: An overview of the ways to exchange data with aimms Cloud: Azure Data Lake Storage Gen2, REST APIs, databases and file upload.
+   :keywords: aimms Cloud, data exchange, Azure Data Lake, ADLS Gen2, REST API, data integration, database
 
 Exchange Data with the AIMMS Cloud
 ===========================================

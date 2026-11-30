@@ -4,8 +4,8 @@ Creating and Testing Database Connections
 =========================================
 
 .. meta::
-   :description: Explains how to create and test database connections from AIMMS to vendors such as MySQL, SQLite, Oracle, SQL Server, and Microsoft Access.
-   :keywords: database connection, MySQL, SQLite, Oracle, SQL Server, Microsoft Access, ODBC, data exchange
-   
+   :description: Create and test the connection from aimms to databases such as MySQL, SQLite, Oracle, SQL Server and Microsoft Access, with ODBC.
+   :keywords: database connection, ODBC, MySQL, SQLite, Oracle, SQL Server, Microsoft Access
+
 AIMMS exchanges data with 
 

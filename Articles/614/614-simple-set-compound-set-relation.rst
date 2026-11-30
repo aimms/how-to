@@ -2,8 +2,8 @@ Types of Set
 ======================== 
 
 .. meta::
-   :description: Describes the four AIMMS set types — root set, calendar, subset, and relation — with declaration syntax and examples for each, including a note on deprecated compound sets.
-   :keywords: set, root set, calendar, subset, relation, compound set, index, element parameter, tuple, TimeslotFormat
+   :description: The kinds of sets you can declare in aimms, root sets, calendars, subsets and relations, explained with short declarations as examples.
+   :keywords: sets, root set, subset, relation, calendar, aimms language
 
 A set is a collection of unique elements. In AIMMS, a set is finite. 
 When you declare a set in AIMMS, it is one of the following:

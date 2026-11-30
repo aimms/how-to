@@ -2,8 +2,8 @@ Python Client
 ================
 
 .. meta::
-   :description: Presents a Python client that submits, polls, and retrieves results from an AIMMS machine scheduling REST task service using the AIMMS Pro REST API.
-   :keywords: Python, REST API, AIMMS Cloud, task, polling, requests library, GUID, task status, machine scheduling, pro-api
+   :description: A Python client that tests an aimms service: submit a task, poll until it is finished, get the response and report the solution.
+   :keywords: Python, client, REST API, aimms service, polling, task
 
 To create a service, it helps to have a client available that can test that service.
 

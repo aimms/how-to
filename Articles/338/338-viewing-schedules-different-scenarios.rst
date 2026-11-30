@@ -2,8 +2,8 @@ Comparing Schedules from Scenarios
 ===================================
 
 .. meta::
-   :description: Shows how to compare Gantt Chart schedules from multiple scenario case files side by side in an AIMMS WebUI application using case referencing and dot-notation.
-   :keywords: Gantt Chart, scenario comparison, case management, CurrentCaseSelection, dot-notation, WebUI, data manager, flow shop
+   :description: Compare the schedules of several scenarios side by side in one Gantt chart, from the end user's view and from the developer's.
+   :keywords: compare scenarios, cases, Gantt chart, schedule, flow shop, case comparison
 
 .. Purpose - view and study schedules from different scenarios.
 

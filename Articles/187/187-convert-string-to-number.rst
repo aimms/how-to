@@ -2,8 +2,8 @@ Convert String to Numerical Value
 =====================================
 
 .. meta::
-   :description: Explains how to convert a string or element parameter to a numerical value in AIMMS using the Val function with proper error handling.
-   :keywords: Val function, string to number, type conversion, element parameter, error handling, Integers set, string parameter, intrinsic function
+   :description: Turn a number stored as a string or as a set element into a numerical value with the aimms Val function, with a short example.
+   :keywords: Val, string to number, convert string, element to number, string parameter, aimms language
 
 This article explains how to convert a string representation of a number to a numerical value.
 

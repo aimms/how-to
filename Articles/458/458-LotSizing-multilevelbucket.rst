@@ -6,8 +6,8 @@ Lot Sizing: Multi level bucket
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Solves a multi-item, multi-level lot-sizing MIP where production in a period incurs setup costs or capacity losses due to machine changeover or order placement.
-   :keywords: lot sizing, multi-level, MIP, production planning, setup cost, capacity, machine changeover
+   :description: Example project: plan production lot sizes over several levels of a bill of materials, with setup costs and capacity, as a MIP.
+   :keywords: example project, lot sizing, multi-level, production planning, setup costs, MIP
 
 Direct download AIMMS Project :download:`MultiLevelBucket.zip <model/MultiLevelBucket.zip>`
 

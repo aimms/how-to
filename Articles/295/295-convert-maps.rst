@@ -1,8 +1,8 @@
 Upgrade Old WebUI Maps
 ========================
 .. meta::
-   :description: Explains how to upgrade the deprecated Map V1 widget to the Map V2 widget in AIMMS WebUI applications for compatibility with newer AIMMS versions.
-   :keywords: WebUI, Map widget, Map V2, upgrade, deprecation, latitude, longitude, arc set, node set
+   :description: Upgrade old WebUI maps to the current Map widget, to get multiple node and arc sets, straight arcs and the other new features.
+   :keywords: WebUI, Map widget, upgrade, nodes, arcs, migration
 
 Overview 
 ---------

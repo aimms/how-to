@@ -6,8 +6,8 @@ Add a Custom Startup Image in WinUI
 =============================================================
 
 .. meta::
-   :description: Explains how to add a custom startup splash screen to a WinUI AIMMS application by providing a BMP file named after the project file.
-   :keywords: splash screen, WinUI, startup image, BMP, custom branding, application deployment, aimms project file, loading screen
+   :description: Replace the standard aimms splash screen of your WinUI app with your own startup image, by adding a BMP file to the project.
+   :keywords: splash screen, startup image, WinUI, BMP, branding, deployment
 
              
 When you deploy your application, AIMMS uses a standard splash screen at startup as shown below. You have the option to customize this startup image for WinUI apps. 

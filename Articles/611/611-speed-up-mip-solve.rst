@@ -2,8 +2,8 @@ Speed Up MIP Solve
 ===================
 
 .. meta::
-   :description: Covers techniques to reduce MIP solve time, including solver selection, LP relaxation reformulation, variable priorities, and providing heuristic starting solutions.
-   :keywords: MIP, branch-and-bound, LP relaxation, CPLEX, Gurobi, CBC, COPT, solver options, MIP start, Big M, Barrier algorithm
+   :description: Speed up a MIP that takes too long: stronger formulations, better LP relaxations, solver options and other ways to help the solver.
+   :keywords: MIP, speed up solve, LP relaxation, solver options, performance, CPLEX
 
 When you have a weak LP relaxation, or a hard LP problem that needs to be solved for your MIP problem, solving the problem can take a long time.
 

@@ -6,8 +6,8 @@ More Logging of WinUI Published Applications
 ===================================================
 
 .. meta::
-   :description: Explains how to enable additional logging for published WinUI applications on AIMMS PRO using a LoggerConfig.xml configuration file.
-   :keywords: logging, WinUI, published application, LoggerConfig, AIMMS PRO, session log, debug, configuration
+   :description: Get detailed logs from a WinUI app that is published on aimms PRO, on the end user's computer, to analyze a problem in that app.
+   :keywords: logging, WinUI, published app, aimms PRO, log files, troubleshooting
 
 To obtain more logging from a published WinUI application, the following steps are needed:
 

@@ -6,8 +6,8 @@ Arcs and Nodes
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Illustrates interactive network editing with graphical arc and node insertion, comparing ARC/NODE language constructs against an equivalent LP formulation using element parameters for linked selection.
-   :keywords: network model, network object, ARC and NODE formulation, SetElementAdd, linear programming, element parameters, interactive GUI, coloring
+   :description: Example project: a network model where end users add, delete and change nodes and arcs on a page, with arc and node based formulations.
+   :keywords: example project, network flow, arcs, nodes, network model, WinUI
 
 Direct download AIMMS Project :download:`Arcs and Nodes.zip <model/Arcs and Nodes.zip>`
 

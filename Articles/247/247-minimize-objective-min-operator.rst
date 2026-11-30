@@ -3,8 +3,8 @@ Minimize Objective Containing a ``min`` Operator
 
 
 .. meta::
-   :description: Explains how to linearize a minimization objective containing a binary min or max operator in AIMMS using auxiliary variables and Big M constraints.
-   :keywords: min operator, max operator, linearization, Big M, binary variable, auxiliary variable, linear programming, MIP modeling, objective function
+   :description: Minimize an objective that contains a binary min operator, such as a cap on a variable's contribution, with extra variables and constraints.
+   :keywords: min operator, objective, linearization, MIP, binary variable, modeling trick
 
 
 This article explains how to minimize an objective which contains a binary ``min`` operator. 

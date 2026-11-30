@@ -2,8 +2,8 @@ Zoom and Scroll in a Gantt Chart
 ====================================================
 
 .. meta::
-   :description: Demonstrates how to implement scroll and zoom functionality for a Gantt chart in AIMMS WebUI using a timebar Gantt chart to control the viewport.
-   :keywords: Gantt chart, timebar, scroll, zoom, viewport, WebUI, MomentToString, CurrentToString, time-based scheduling, WebUI widget
+   :description: Zoom and scroll one Gantt chart with a second, single-bar Gantt chart, a small trick that makes long schedules easier to browse.
+   :keywords: Gantt chart, zoom, scroll, schedule, WinUI, page objects
 
 This article presents an elegant trick to use one Gantt Chart to control the scrolling and zooming of another Gantt Chart. The result is shown in the image below.
 

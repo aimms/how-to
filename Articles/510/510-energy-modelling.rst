@@ -18,8 +18,8 @@ Power Systems Planning - Methods and Applications
 ======================================================
 
 .. meta::
-   :description: Overviews short-term power systems planning methods, covering Unit Commitment and Optimal Power Flow problems formulated as MIP and LP models in AIMMS.
-   :keywords: power systems, Unit Commitment, Optimal Power Flow, OPF, energy modelling, MIP, LP, electricity grid, short-term planning
+   :description: An overview of methods and applications of planning in power systems, with pointers to the optimal power flow and unit commitment examples.
+   :keywords: power systems, energy planning, optimal power flow, unit commitment, energy modeling, overview
 
 .. warning::
    This article references outdated technology and is provided for historical purposes only. 

@@ -2,8 +2,8 @@ Accessing Azure Data Lake Storage Externally
 ================================================
 
 .. meta::
-   :description: Explains how to access the AIMMS Cloud Azure Data Lake Storage from external tools using SAS token authentication with the Azure Data Lake Gen2 and Blob REST APIs.
-   :keywords: Azure Data Lake Storage, ADLS, SAS token, Azure Blob REST API, external access, Postman, SHA256, Base64, dex::client::az::ExpiryDateFromNow, file system
+   :description: Reach the Azure Data Lake Storage of your aimms Cloud from outside, to drop input files or pick up results, with SAS tokens and REST calls.
+   :keywords: Azure Data Lake, ADLS, aimms Cloud, SAS token, external access, REST API
 
 You can store structured and unstructured files on the **Azure Data Lake Storage Gen2 (ADLS)** that is, by default, part of your AIMMS Cloud account. On one hand this makes it easy to save the results from your optimization in a file and to expose that file through the ADLS so it can be picked up from an external location. It can also be used the other way around; to put files onto the ADLS that hold data that need to be used within your AIMMS model(s). 
 

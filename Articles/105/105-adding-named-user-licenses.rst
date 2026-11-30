@@ -2,8 +2,8 @@ Named Users in License Manager
 =====================================
 
 .. meta::
-   :description: Explains how to register named users in the AIMMS Network License Manager to grant access to a network license server.
-   :keywords: network license, License Manager, named users, registered users, AIMMS licensing, maintenance mode, Windows username
+   :description: Register named users in the aimms Network License Manager so they can use a network license from any machine on the network.
+   :keywords: named user, network license, license manager, registered users, aimms licensing, add user
 
 Users can access an AIMMS Network License while connected to the network from any machine, 
 if they are logged in with credentials that are registered in the AIMMS Network License Manager as Registered Users. 

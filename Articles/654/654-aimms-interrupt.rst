@@ -4,6 +4,6 @@ AIMMS Interrupt
 ==================================================
 
 .. meta::
-   :description: Provides a placeholder page for the AIMMS Interrupt topic, used as a reference anchor within the AIMMS how-to documentation structure.
-   :keywords: AIMMS Interrupt, orphan, placeholder
+   :description: The aimms Interrupt tool stops an aimms session that is stuck inside one long statement, when the usual interrupt key does not help.
+   :keywords: aimms Interrupt, interrupt, stop execution, hanging, tool, CTRL+Shift+S
 

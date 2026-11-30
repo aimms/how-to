@@ -6,8 +6,8 @@ Investment Portfolio Selection
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :keywords: Portfolio selection, MINLP, BARON, Knitro, hierarchical decision making, investment categories, parametric curve, bar chart
-   :description: Models two-phase hierarchical portfolio allocation where budget is spread over investment categories at the strategic level, with MINLP extensions for nonlinear cost budgets solved by BARON or Knitro.
+   :description: Example project: the strategic portfolio selection model from the aimms Optimization Modeling book, balancing return against risk.
+   :keywords: example project, portfolio selection, investment, risk, return, quadratic programming
 
 Direct download AIMMS Project :download:`Investment Portfolio Selection.zip <model/Investment Portfolio Selection.zip>`
 

@@ -2,8 +2,8 @@ Reduce Memory Usage
 ======================
 
 .. meta::
-   :description: Explains how to diagnose and reduce memory consumption in AIMMS by managing GMP instances, identifier cardinalities, domain restrictions, and NoSave properties.
-   :keywords: memory, GMP, MemoryInUse, GetMemoryUsed, CleanUp, Rebuild, Identifier Cardinalities, domain restrictions, NoSave, virtual memory
+   :description: Reduce the memory your aimms model uses when large problems run out of memory, with tips on data, generated math programs and identifiers.
+   :keywords: memory, memory limit, reduce memory, large models, performance, math program
 
 AIMMS uses computer memory for several tasks, including storing generated mathematical programs and data in sets, parameters, variables and constraints.
 

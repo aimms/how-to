@@ -2,8 +2,8 @@ Export Code to Another Project
 ==================================
 
 .. meta::
-   :description: Explains how to export and import AIMMS model sections as AMS files to share and reuse identifiers across different AIMMS projects.
-   :keywords: import section, export section, AMS file, source file attribute, model explorer, code reuse, AIMMS module, identifier sharing
+   :description: Export a section of your aimms model to an .ams file and import it into another project, to reuse identifiers and procedures quickly.
+   :keywords: export section, import section, ams file, reuse code, model explorer, aimms IDE
 
 When building AIMMS models, you may often find components you’d like to reuse in other projects. 
 For highly reusable components, consider creating an AIMMS library or module. Refer to :doc:`creating-and-managing-a-model/the-model-explorer/creating-and-managing-models` for more details.

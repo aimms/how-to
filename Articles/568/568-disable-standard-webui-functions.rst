@@ -2,8 +2,8 @@ Disable Standard WebUI Functions
 ================================
 
 .. meta::
-   :description: Provides CSS snippets to hide standard WebUI widget header controls such as the filter button, search button, and download/upload menu items globally or per widget.
-   :keywords: CSS, WebUI, widget header, hide, filter, search button, download, upload, widget URI, widget type, stylesheet
+   :description: Hide standard WebUI features in widget headers, like filter, search, download and upload, for the whole project or one widget, with CSS.
+   :keywords: WebUI, hide features, CSS, widget header, download, filter
 
 This is an overview of ``css`` code that allows you to hide standard features of WebUI, found in almost every widget header.
 

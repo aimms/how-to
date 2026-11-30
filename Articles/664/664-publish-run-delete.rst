@@ -2,8 +2,8 @@ Publishing, Running and Deleting Apps on AIMMS Cloud
 =====================================================
 
 .. meta::
-   :description: Provides a Python script using the AIMMS Cloud REST API to publish an aimmspack, run a named task procedure, poll for completion, retrieve the response, and delete the published application.
-   :keywords: AIMMS Cloud, REST API, Python, publish, CI/CD, aimmspack, task, polling, pro-api, API key
+   :description: Publish an app on aimms Cloud, run a task on it and delete it again from Python, for example to test apps in a CI/CD pipeline.
+   :keywords: aimms Cloud, publish app, CI/CD, Python, REST API, automated testing
 
 This article provides an example of Python code that can be used to publish a project, run a specific task on it and delete the published project.
 

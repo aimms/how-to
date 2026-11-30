@@ -2,8 +2,8 @@ Troubleshoot Unresponsive Applications
 ============================================================
 
 .. meta::
-   :description: Shows how to use AIMMS error handling to let users retry a DelegateToServer call that fails due to an unstable internet connection or timeout.
-   :keywords: error handling, DelegateToServer, timeout, unstable connection, AIMMS Cloud, errh::MarkAsHandled, DialogAsk, WinUI, onerror block
+   :description: Let users retry a DelegateToServer call that fails on an unstable connection, with error handling in your aimms Cloud app.
+   :keywords: DelegateToServer, unstable connection, error handling, retry, aimms Cloud, unresponsive app
 
 .. index:: PRO, DelegateToServer, Error Handling
 

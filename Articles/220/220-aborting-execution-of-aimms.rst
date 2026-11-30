@@ -2,8 +2,8 @@ Interrupting Execution During a Single Statement
 ================================================
 
 .. meta::
-   :description: Explains how to use the AIMMS Interrupt Tool to halt long-running single-statement executions that cannot be stopped with the standard keyboard shortcut.
-   :keywords: AIMMS Interrupt Tool, interrupt execution, long-running statement, performance, troubleshooting, AimmsInterrupt.exe, system tray, profiling
+   :description: Interrupt an aimms execution that is stuck inside one long statement, with the aimms Interrupt Tool, when CTRL+Shift+S does not work.
+   :keywords: interrupt, abort execution, Interrupt Tool, CTRL+Shift+S, long statement, hanging
 
 Introduction
 ----------------

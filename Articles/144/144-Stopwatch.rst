@@ -2,8 +2,8 @@
 ==========================
 
 .. meta::
-   :description: Shows how to measure the execution time of AIMMS code blocks using the Stopwatch Library as an alternative to the built-in AIMMS Profiler.
-   :keywords: Stopwatch Library, execution time, profiler, ProfilerStart, ProfilerCollectAllData, time functions, performance measurement, Traveling Salesman
+   :description: Measure how long blocks of aimms code take with the Stopwatch Library, as an alternative to the profiler that also works on aimms Cloud.
+   :keywords: execution time, stopwatch, Stopwatch Library, timing, profiler, performance
 
 There are situations where you would like to know the duration of execution of an AIMMS code-block. 
 In AIMMS Developer, you can do this easily by using the built-in `Profiler <https://documentation.aimms.com/user-guide/creating-and-managing-a-model/debugging-and-profiling-an-aimms-model/the-aimms-profiler.html>`_, 

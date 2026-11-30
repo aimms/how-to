@@ -1,8 +1,8 @@
 Convert Files from DAT to DATA
 ======================================
 .. meta::
-   :description: Explains the differences between DAT and DATA file formats in AIMMS and how to convert projects from the legacy data manager style to disk-based case files.
-   :keywords: DAT file, DATA file, data manager, case management, disk files and folders, CaseFileSave, CaseFileLoad, AIMMS 4, data management style
+   :description: Convert old .dat case files to the .data format before you upgrade past aimms 4.85, and learn why the .dat format was dropped.
+   :keywords: dat file, data file, case files, convert cases, upgrade, case management
 
 
 Overview and Comparison of File Types

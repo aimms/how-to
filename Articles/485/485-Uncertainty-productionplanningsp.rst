@@ -6,9 +6,9 @@ Uncertainty: Production Planning - Stochastic Programming
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Determines optimal raw material purchasing and stocking quantities for a refinery blending LP under uncertain future demand using stochastic programming with scenarios.
-   :keywords: Uncertain data, stochastic programming, scenarios, LP, refinery, blending, inventory, production planning
-        
+   :description: Example project: decide which raw materials a refinery buys and stocks for uncertain demand, with scenarios and stochastic programming.
+   :keywords: example project, stochastic programming, production planning, scenarios, refinery, LP
+
 Direct download AIMMS Project :download:`ProductionPlanningSP.zip <model/ProductionPlanningSP.zip>`
 
 .. Go to the example on GitHub: https://github.com/aimms/examples/tree/master/Practical%20Examples/Uncertainty/ProductionPlanningSP

@@ -11,8 +11,8 @@ Working with Wonderful WebUI Widgets
 =======================================
 
 .. meta::
-   :description: Guides end users through an interactive AIMMS WebUI app featuring a network flow map, a Gantt chart scheduler, and a combination chart assignment problem with optimization.
-   :keywords: WebUI, Map widget, Gantt chart, combination chart, interactive optimization, workflow, item menu, tooltip, assignment problem, network flow
+   :description: Try the Wonderful WebUI Widgets app: short interactive examples where optimization helps the user analyze data and make schedules.
+   :keywords: WebUI, widgets, example app, interactive optimization, demo, scheduling
 
 Purpose
 -------

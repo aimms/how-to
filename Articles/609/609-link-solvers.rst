@@ -2,8 +2,8 @@ How to Link a Solver to AIMMS
 =============================
 
 .. meta::
-   :description: Explains how to link externally licensed solvers — CPLEX, GUROBI, PATH, SNOPT, and MINOS — to AIMMS by registering their DLL files in Solver Configuration.
-   :keywords: solver, CPLEX, GUROBI, SNOPT, MINOS, PATH, Solver Configuration, DLL, link-only license, GRB_LICENSE_FILE
+   :description: Link your own CPLEX, Gurobi, PATH, SNOPT or MINOS license to aimms with a link-only license, and check that aimms uses it.
+   :keywords: link solver, link-only license, CPLEX, Gurobi, solver license, solvers
 
 If you have a license for a solver and your AIMMS license has the link to that solver (a so-called 'link-only' license), you can add that solver to your AIMMS. 
 

@@ -2,8 +2,8 @@ Upload and Download Files on AIMMS Cloud
 =========================================
 
 .. meta::
-   :description: Explains how to upload and download files between AIMMS applications and AIMMS PRO Storage for both WinUI and WebUI deployments on AIMMS Cloud.
-   :keywords: PRO Storage, SaveFileToCentralStorage, RetrieveFileFromCentralStorage, WebUI, Upload Widget, Download Widget, WinUI, bucket
+   :description: Upload files from the user's computer to aimms PRO Storage and download results back, in WinUI and WebUI apps on aimms Cloud.
+   :keywords: upload file, download file, PRO Storage, aimms Cloud, WebUI, file transfer
 
 This article explains how you can upload and download files to and from AIMMS PRO Storage. Please use the following project to follow this article:
 

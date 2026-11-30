@@ -1,8 +1,8 @@
 Comparing Profiler Runs
 ========================
 .. meta::
-   :description: Explains how to capture, download, and compare AIMMS profiler run results across environments such as AWS and Azure to locate performance regressions in deployed applications.
-   :keywords: profiler, performance analysis, profilerData, ProfilerStart, download widget, cloud provider comparison, runtime, debugging
+   :description: Compare the results of two profiler runs to find which part of your aimms code got slower after a change in data, code or environment.
+   :keywords: profiler, performance, compare runs, execution time, diagnostics, slow code
 
 .. image:: https://img.shields.io/badge/Zip-white?style=for-the-badge&logo=github&labelColor=000081&color=1847c9
    :target: https://github.com/aimms/profiler-run-compare/releases/latest/download/profiler-run-compare.zip

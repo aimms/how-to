@@ -2,8 +2,8 @@ EV Charging Location
 ====================
 
 .. meta::
-   :keywords: EV charging, Particle Swarm Optimization, Vulture algorithm, urban infrastructure, MOPTA competition, WebUI, DEX, station placement, non-convex optimization, cost minimization
-   :description: Applies a Particle Swarm Optimization (Vulture) algorithm to optimally place and size electric vehicle charging stations in urban areas, minimizing construction, maintenance, and driving costs.
+   :description: Example project: choose where to place electric vehicle charging stations in a city and how large to make them, at a reasonable cost.
+   :keywords: example project, EV charging, facility location, electric vehicles, MIP, WebUI
 
 .. image:: https://img.shields.io/badge/Zip-white?style=for-the-badge&logo=github&labelColor=000081&color=1847c9
    :target: https://github.com/aimms/ev-charging-locations/releases/latest/download/ev-charging-locations.zip

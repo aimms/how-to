@@ -2,8 +2,8 @@ Analyze Long Execution Time
 ======================================
 
 .. meta::
-   :description: Explains how to identify and reduce long AIMMS execution times using the profiler, domain restrictions, sparse execution, and solver upgrades.
-   :keywords: profiler, execution time, sparse execution, domain restrictions, MIP, solver upgrade, Diagnostic Tools, performance
+   :description: Find where long execution times come from with the aimms profiler, then speed up the slow parts of your model or choose a faster solver.
+   :keywords: profiler, execution time, performance, efficiency, bottleneck, solver
 
 You can find the origin of large execution times with :doc:`creating-and-managing-a-model/debugging-and-profiling-an-aimms-model/the-aimms-profiler`. 
 To decrease the execution time, you could use a faster solver, or handle the cause of the large execution time.

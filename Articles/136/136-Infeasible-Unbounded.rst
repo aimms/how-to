@@ -2,8 +2,8 @@
 ==========================================
 
 .. meta::
-   :description: Explains how to diagnose infeasible or unbounded AIMMS solver results using constraint listing, presolve settings, and the Mathematical Program Inspector.
-   :keywords: infeasible, unbounded, CPLEX presolve, constraint listing, Mathematical Program Inspector, IIS, Gurobi, listing file, debug
+   :description: Find out why the solver says your model is infeasible or unbounded, with constraint listings, presolve settings and the Math Program Inspector.
+   :keywords: infeasible, unbounded, debugging, constraint listing, presolve, Math Program Inspector
 
 
 

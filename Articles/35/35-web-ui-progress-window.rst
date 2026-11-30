@@ -2,8 +2,8 @@ Use the Progress Window in WebUI
 ================================
 
 .. meta::
-   :description: Shows how to display solver progress information in AIMMS WebUI using time callbacks, DelegateToClient, and live PRO messages between sessions.
-   :keywords: WebUI, progress window, time callback, DelegateToClient, AIMMS PRO, solver session, MIP, gap, incumbent, PROMFLAG_LIVE
+   :description: Show the progress of a running solve in WebUI, like the progress window in aimms Developer, so users know how long it will take.
+   :keywords: progress window, WebUI, solve progress, solver session, aimms Cloud, user experience
 
 Introduction
 ------------

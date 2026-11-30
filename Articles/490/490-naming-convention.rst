@@ -2,8 +2,8 @@ Identifier Naming Convention
 =============================
 
 .. meta::
-   :description: Presents the AIMMS identifier naming convention used in How-To articles, covering type prefixes and camelCase base names to distinguish parameters, variables, sets, and procedures.
-   :keywords: naming convention, identifier, prefix, camelCase, parameter, variable, set, Hungarian notation, AIMMS language
+   :description: The identifier naming convention used in many how-to articles, with prefixes like s_, p_ and v_, and the reasons behind each choice.
+   :keywords: naming convention, identifier names, prefixes, coding style, best practices, readability
 
 In this article, we present the identifier naming convention used in a growing portion of our How-To articles.
 It is presented as a motivated choice; we share the considerations that lead us to making this choice.

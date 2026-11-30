@@ -2,8 +2,8 @@ Download Server Session Log
 =============================
 
 .. meta::
-   :description: Explains how to locate, copy, and download the solver session log file from AIMMS PRO On-Premise using session IDs and the WebUI download template.
-   :keywords: solver session log, AIMMS PRO, session ID, WebUI download, DirectoryGetFiles, FileCopy, debugging
+   :description: Download the log file of a solver session that ran on aimms PRO On-Premise, to send it to aimms User Support for analysis.
+   :keywords: session log, solver session, aimms PRO, log file, download, support
 
 This article explains how to obtain the session log file of a solver session ran on an AIMMS PRO On-Premise.
 

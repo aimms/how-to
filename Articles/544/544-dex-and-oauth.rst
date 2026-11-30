@@ -1,8 +1,7 @@
 
 .. meta::
-   :description: Demonstrates how to implement OAuth2 Authorization Code and Client Credentials flows in AIMMS using the Data Exchange Library with Google and Azure APIs.
-   :keywords: OAuth2, Data Exchange Library, DEX, authorization code flow, client credentials flow, Google OpenID, Azure Active Directory, REST API, bearer token, dex::oauth
-   
+   :description: Authorize API calls with OAuth2 in the Data Exchange Library (DEX): how the flows work and how to set them up in your aimms app.
+   :keywords: OAuth2, Data Exchange Library, DEX, API authorization, authentication, REST API
 
 Using OAuth2 for API Authorization with DEX
 =============================================

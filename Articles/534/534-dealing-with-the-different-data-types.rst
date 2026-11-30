@@ -1,7 +1,7 @@
 
 .. meta::
-   :description: Explains how to write mapping files for JSON, XML, CSV, Excel, and Parquet formats in the Data Exchange Library, covering binds-to, maps-to, and format-specific root tags.
-   :keywords: Data Exchange Library, DEX, JSON mapping, XML mapping, CSV mapping, Excel mapping, Parquet, dex::ReadFromFile, dex::WriteToFile, mapping file
+   :description: How the Data Exchange Library handles JSON, XML, CSV, Excel and Parquet, and what differs between tree-based and table-based formats.
+   :keywords: Data Exchange Library, DEX, JSON, XML, CSV, Excel, Parquet
 
 Dealing with Different Data Types
 =============================================

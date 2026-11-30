@@ -2,8 +2,8 @@ Lot Sizing: Single level small bucket
 ========================================
 
 .. meta::
-   :description: Solves a single-level small bucket lot-sizing MIP problem where production in a period triggers discrete events such as setup costs or capacity loss.
-   :keywords: lot sizing, production planning, MIP, small bucket, setup cost, Lotsizelib, discrete event
+   :description: Example project (older technology): single-level lot sizing with small time buckets, where one item is produced per period, as a MIP.
+   :keywords: example project, lot sizing, small bucket, production planning, MIP, setups
 
 .. warning::
    This article references outdated technology and is provided for historical purposes only. 

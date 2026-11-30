@@ -2,8 +2,8 @@ Simplifying Repetitive Loops in AIMMS
 ====================================================================
 
 .. meta::
-   :description: Explains how to use the LoopCount operator in AIMMS to simplify repetitive loops without declaring an explicit counter parameter.
-   :keywords: LoopCount, while loop, for loop, repeat loop, iteration, loop string, nested loops, iterative execution, counter parameter
+   :description: Use LoopCount in for, while and repeat loops instead of your own counting parameter, to keep aimms procedures short and clear.
+   :keywords: LoopCount, loops, for loop, while loop, repeat, counter, aimms language
 
 There are cases where you want to execute some set of statements in an AIMMS procedure a couple of times. 
 If you want to execute the statements :math:`n` times, the trivial (but not very smart) way would be to just copy the statements :math:`n` times.

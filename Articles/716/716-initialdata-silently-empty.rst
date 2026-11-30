@@ -2,8 +2,8 @@
 =================================================
 
 .. meta::
-   :description: InitialData is worked before any procedure runs, so a parameter over a set that MainInitialization fills has nothing to assign to and comes out empty. This is why the same declaration works over one set and not another.
-   :keywords: InitialData, IndexDomain, MainInitialization, PostMainInitialization, initialization order, empty parameter, definition, startup
+   :description: Why InitialData can leave a parameter empty when its domain set is filled later, in MainInitialization, and how to fix the order.
+   :keywords: InitialData, MainInitialization, initialization, empty parameter, sets, aimms language
 
 Two parameters, the same ``InitialData``, and only one of them has values at startup.
 

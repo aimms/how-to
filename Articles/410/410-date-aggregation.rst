@@ -6,8 +6,8 @@ Date Aggregation
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Shows how CreateTimeTable builds a dynamic time unit aggregation switching between days, weeks, and months using TimeSlotCharacteristic for period grouping.
-   :keywords: CreateTimeTable, TimeSlotCharacteristic, date aggregation, dynamic time unit, calendar, weeks, months, time aggregation
+   :description: Example project: aggregate daily data to weeks or months with a dynamic time unit, using CreateTimeTable and TimeSlotCharacteristic.
+   :keywords: example project, date aggregation, CreateTimeTable, TimeSlotCharacteristic, Aggregate, calendar
 
 Direct download AIMMS Project :download:`Date Aggregation.zip <model/Date Aggregation.zip>`
 

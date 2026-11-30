@@ -6,8 +6,8 @@ Diet Problem
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :keywords: Diet problem, measurement units, unit convention, unit-valued parameter, quantity, unit conversion, WebUI, LP
-   :description: Formulates a minimum-cost daily diet LP using McDonald's menu data, demonstrating AIMMS measurement unit conventions that let users view and enter nutritional data in their preferred units.
+   :description: Example project: choose meals from a small menu to meet the needs for calories, protein, fat and carbohydrates at the lowest cost.
+   :keywords: example project, diet problem, LP, nutrition, cost minimization, beginners
 
 Direct download AIMMS 4.84 Project :download:`Diet Problem.zip <model/Diet Problem - AIMMS 4.84.zip>`
 

@@ -17,8 +17,8 @@ Optimal Power Flow (OPF)
 =============================
 
 .. meta::
-   :description: Implements the Optimal Power Flow problem for the IEEE 14-bus system in AIMMS, minimizing total generation cost subject to nodal power balance and branch capacity constraints.
-   :keywords: Optimal Power Flow, OPF, power systems, IEEE 14-bus, NLP, generation cost, MATPOWER, branch model, bus voltage
+   :description: Model and solve the optimal power flow (OPF) problem in aimms: minimize generation cost while meeting demand within the network's limits.
+   :keywords: optimal power flow, OPF, power systems, energy, NLP, electricity network
 
 In this example, we will see how the problem of Optimal Power Flow (OPF) in a power system can be implemented and solved in AIMMS. In the following, we will first review the OPF problem, and then we will see its implementation in AIMMS.
 

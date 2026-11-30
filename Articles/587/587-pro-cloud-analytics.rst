@@ -2,8 +2,8 @@ PRO Cloud Analytics
 ====================
 
 .. meta::
-   :description: Introduces the PRO Cloud Analytics AIMMS application, which reads the session and task CSV exports of the AIMMS Cloud portal and turns them into usage, workload and performance analysis.
-   :keywords: AIMMS Cloud, PRO, session data, tasks table, usage analysis, performance, run time, queue time, CSV export, Data Exchange Library, WebUI
+   :description: Analyze the session and task exports of your aimms Cloud to see which apps are used, by whom, how long work takes and where time goes.
+   :keywords: aimms Cloud, analytics, sessions, tasks, usage, CSV export, monitoring
 
 .. image:: https://img.shields.io/badge/Zip-white?style=for-the-badge&logo=github&labelColor=000081&color=1847c9
    :target: https://github.com/aimms/pro-cloud-analytics/archive/refs/heads/main.zip

@@ -6,8 +6,8 @@ Project Analysis
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Minimizes project completion cost by identifying which activities to crash on the critical path of an activity-on-node network within a given deadline.
-   :keywords: project planning, critical path, activity crashing, AON network, trade-off analysis, network object, 2D chart, precedence constraints
+   :description: Example project: plan the activities of a project in the right order and decide which ones to speed up at extra cost to finish on time.
+   :keywords: example project, project planning, crashing, critical path, scheduling, LP
 
 Direct download AIMMS Project :download:`Project Analysis.zip <model/Project Analysis.zip>`
 

@@ -2,8 +2,8 @@ Reporting data over composite objects
 ======================================
 
 .. meta::
-   :description: Compares tabular and list reporting of arc data for component-based and reference element-based composite object approaches, including element text annotations for descriptive arc names.
-   :keywords: composite objects, reporting, element text annotation, reference element, component-based, tabular display, arc names, WebUI, formatString
+   :description: Show data over composite objects in tabular and composite tables, for both the component and the reference element approach.
+   :keywords: composite objects, reporting, composite table, tabular display, reference elements, WinUI
 
 This is a companion article to :doc:`../526/526-modeling-composite-objects`.
 

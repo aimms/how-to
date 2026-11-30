@@ -2,8 +2,8 @@ Solving Convex MINLP Problems with AIMMS
 ==========================================
 
 .. meta::
-   :description: Benchmarks the AIMMS COA (Quesada-Grossmann) and AOA algorithms for convex MINLP, demonstrating the lazy constraint callback implementation and performance comparison.
-   :keywords: convex MINLP, outer approximation, COA, AOA, GMP, lazy constraint callback, CPLEX, Gurobi, branch-and-bound, GMPOuterApproximation
+   :description: The Quesada and Grossmann algorithm in aimms for convex MINLP problems, compared in benchmarks with the classic outer approximation (AOA).
+   :keywords: convex MINLP, Quesada Grossmann, outer approximation, AOA, benchmark, whitepaper
 
 **Author:** Marcel Hunting. 
 

@@ -3,8 +3,8 @@ Academic and community licenses: No logon response from server
 ===========================================================================
 
 .. meta::
-   :description: Troubleshoots the "no logon response from server" error for AIMMS Academic and Community licenses, covering URL errors, expiry, and network issues.
-   :keywords: Academic license, Community license, license URL, AIMMS Launcher, web-socket, firewall, proxy, license expiry, troubleshooting
+   :description: Fix the "no logon response from server" error when you open aimms with an academic or community license from the license URL.
+   :keywords: academic license, community license, license URL, logon error, troubleshooting, aimms licensing
 
 Your situation
 -------------------------

@@ -2,8 +2,8 @@ Unsupported Browser
 ======================
 
 .. meta::
-   :description: Explains the unsupported browser notification shown in AIMMS WebUI 4.60 or older when Chrome version numbers exceed two digits, and how to resolve it.
-   :keywords: unsupported browser, Chrome, WebUI, AIMMS 4.61, browser compatibility, browser notification
+   :description: Why WebUI apps built with aimms 4.60 or older show an unsupported browser message in Chrome, and how upgrading to aimms 4.61 removes it.
+   :keywords: WebUI, unsupported browser, Chrome, browser version, aimms 4.61, upgrade
 
 Nowadays, the version number of Chrome has three digits.  
 Opening a WebUI using AIMMS 4.60 or older will get you the following message:

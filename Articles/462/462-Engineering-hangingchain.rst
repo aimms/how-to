@@ -6,8 +6,8 @@ Engineering: Hanging chain
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Determines the equilibrium shape of a uniform-density chain suspended between two fixed points by minimizing total potential energy using a small NLP.
-   :keywords: hanging chain, catenary, NLP, potential energy minimization, uniform density, nonlinear programming
+   :description: Example project: find the shape of a chain hanging between two points with minimal potential energy, a small NLP from the COPS set.
+   :keywords: example project, hanging chain, catenary, NLP, COPS, engineering
 
 Direct download AIMMS Project :download:`HangingChain.zip <model/HangingChain.zip>`
 

@@ -2,8 +2,8 @@ DataLake Tools
 =================
 
 .. meta::
-   :description: Introduces the DataLake Tools AIMMS application for managing Azure Data Lake Storage file systems and generating Container and Account SAS tokens for external access.
-   :keywords: Azure Data Lake Storage, ADLS, SAS token, Container SAS Token, Account SAS Token, Data Exchange Library, file system management, AIMMS Cloud, data integration
+   :description: Manage the files in the Azure Data Lake Storage of your aimms Cloud with the DataLake tools, and create the SAS tokens you need.
+   :keywords: Azure Data Lake, ADLS, aimms Cloud, SAS token, file management, tools
 
 .. image:: https://img.shields.io/badge/Zip-white?style=for-the-badge&logo=github&labelColor=000081&color=1847c9
    :target: https://github.com/aimms/datalake-tools/releases/latest/download/datalake-tools.zip

@@ -2,8 +2,8 @@ Publishing an AIMMS Service
 =============================
 
 .. meta::
-   :description: Explains how to expose an AIMMS procedure as a REST task service using dex::ServiceName, handling request and response data paths, and deploying on AIMMS Cloud.
-   :keywords: REST service, dex::ServiceName, AIMMS Cloud, task, Data Exchange Library, request-data-path, response-data-path, deployment, aimmspack
+   :description: Turn an aimms procedure into a REST service: implement the task, publish the app on aimms Cloud and call it as a service.
+   :keywords: aimms service, REST API, publish, aimms Cloud, task, web service
 
 This article illustrates how to create a service from an AIMMS procedure. 
 It requires the following steps:

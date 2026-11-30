@@ -2,8 +2,8 @@
 ==============================
 
 .. meta::
-   :description: Demonstrates how to solve the Traveling Salesman Problem in AIMMS using lazy constraints and subtour elimination constraints with CPLEX and Gurobi.
-   :keywords: Traveling Salesman Problem, TSP, lazy constraints, subtour elimination, branch-and-cut, CPLEX, Gurobi, GMP, callback, MIP
+   :description: Solve the Traveling Salesman Problem in aimms with lazy constraints that add subtour elimination constraints only when the solver needs them.
+   :keywords: lazy constraints, TSP, traveling salesman, subtour elimination, callback, CPLEX, MIP
 
 
 The famous **Travelling Salesman Problem** (TSP) deals with the following problem: given a list of cities and the distances between each pair of cities, a salesman has to find the shortest possible route to visit each city exactly once while returning to the origin city. One way to formulate the TSP is as follows:

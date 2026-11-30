@@ -6,8 +6,8 @@ Nested Solve
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :keywords: Nested solve, Network Flow, GMP, CallbackAddCut, branch-and-cut, simple dicut inequalities, CPLEX, MIP
-   :description: Demonstrates solving an uncapacitated fixed-charge network flow MIP by adding user-generated dicut cuts inside a CPLEX GMP callback via a nested recursive solve.
+   :description: Example project: solve a second problem inside a CPLEX callback with GMP, adding cuts to a facility location problem during the solve.
+   :keywords: example project, nested solve, callback, CallbackAddCut, GMP, CPLEX
 
 Direct download AIMMS Project :download:`Nested Solve.zip <model/Nested Solve.zip>`
 

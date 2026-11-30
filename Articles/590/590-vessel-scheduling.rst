@@ -2,8 +2,8 @@ Vessel Scheduling
 =========================
 
 .. meta::
-   :description: Solves an oil tanker cargo scheduling problem by generating all feasible routes combinatorially and minimizing operational costs via MIP optimization with Python-computed sea distances.
-   :keywords: vessel scheduling, route generation, MIP, cargo allocation, Python Bridge, searoute, Data Exchange Library, Gantt Chart Widget, Map Widget, combinatorial optimization
+   :description: Example project: plan which oil tanker carries which cargo and when, within loading and delivery time windows, for efficient deliveries.
+   :keywords: example project, vessel scheduling, shipping, time windows, MIP, WebUI
 
 .. image:: https://img.shields.io/badge/Zip-white?style=for-the-badge&logo=github&labelColor=000081&color=1847c9
    :target: https://github.com/aimms/vessel-scheduling/releases/latest/download/vessel-scheduling.zip

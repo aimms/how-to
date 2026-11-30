@@ -2,8 +2,8 @@ Check Computations with Units of Measurement
 =============================================
 
 .. meta::
-   :description: Illustrates how AIMMS uses units of measurement to automatically check formula consistency and detect dimensional errors in model equations.
-   :keywords: units of measurement, formula checking, Quantity, SI_Mass, SI_Volume, dimensional analysis, unit consistency, constraint, warning
+   :description: Use units of measurement to catch wrong equations in your aimms model, as aimms checks that both sides of a constraint have the same unit.
+   :keywords: units of measurement, unit consistency, check equations, quantity, units, model errors
 
 
 A classical method to check equations is to use units of measurement.

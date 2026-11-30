@@ -6,8 +6,8 @@ Data Feed
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Demonstrates running an independent data feed as a separate DLL thread that passes live supply and demand updates to an AIMMS transport model using the AIMMS API.
-   :keywords: data feed, external DLL, AIMMS API, multithreading, exclusive control, transport model, linear programming, external procedure, ADL
+   :description: Example project: let an independent data feed, like stock and option prices, pass data to a running aimms project and start its procedures.
+   :keywords: example project, data feed, aimms API, real-time data, finance, external program
 
 Direct download AIMMS Project :download:`DataFeed.zip <model/DataFeed.zip>`
 

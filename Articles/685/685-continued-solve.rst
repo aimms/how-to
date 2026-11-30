@@ -10,8 +10,8 @@ Implementing Continued Solves
 .. image:: https://img.shields.io/badge/AIMMS-25.9-white?style=for-the-badge&labelColor=009B00&color=00D400
 
 .. meta::
-   :keywords: GMP, continued solve, MIP, ResourceInterrupt, GMP::Instance::Generate, GMP::Instance::SetOptionValue, GMP::Solution::GetSolverStatus, CPLEX, Gurobi, optimality gap
-   :description: Demonstrates using GMP::Instance::Generate and GMP::Instance::Solve to resume an interrupted MIP search with relaxed tolerances, preserving branch-and-bound tree progress without regenerating the model.
+   :description: Continue a MIP solve that stopped at its time limit without regenerating the model, so tough instances can reach the gap you need.
+   :keywords: continued solve, MIP, GMP, time limit, optimality gap, warm start
 
 In complex Mixed-Integer Programming (MIP) applications, modelers often face a trade-off between solution quality and computational time. 
 While many data instances solve quickly, "tough" instances may fail to reach a desired optimality gap within a strict time limit.

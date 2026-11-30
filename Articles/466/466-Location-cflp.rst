@@ -37,8 +37,8 @@ Note: The facility location problem is also known as the warehouse location
 problem
 
 .. meta::
-   :keywords: Capacitated facility location, CFLP, Benders decomposition, GMP, warehouse location, MIP, text file input
-   :description: Solves the capacitated facility location problem to site facilities serving customers at minimum cost using Benders decomposition via the GMP library and OR-Library text-file data.
+   :description: Example project (older technology): the capacitated facility location problem (CFLP), with test instances of several sizes, as a MIP.
+   :keywords: example project, facility location, CFLP, capacitated, MIP, Benders
 
 .. spelling:word-list::
 

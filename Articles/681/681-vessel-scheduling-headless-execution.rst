@@ -2,8 +2,8 @@ Headless Execution with AIMMS Application
 ============================================
 
 .. meta::
-   :keywords: AimmsCmd, headless execution, Docker, REST service, SessionArgument, aimms-eo, batch processing, dex::api::RESTServiceHandler, AIMMS Cloud Tasks, volume mount
-   :description: Covers running AIMMS headless via AimmsCmd on Windows, inside a Docker container with mounted volumes, and on AIMMS Cloud using automated task provisioning for the Vessel Scheduling example.
+   :description: Run an aimms application without a user interface, with AimmsCmd on Windows or Linux or in a Docker container, for automation and batch runs.
+   :keywords: headless, AimmsCmd, Docker, batch processing, automation, Linux
 
 Headless execution refers to running an application without a Graphical User Interface (GUI). 
 This mode is essential for automation, batch processing, and deploying applications as services.

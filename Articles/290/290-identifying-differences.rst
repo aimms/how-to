@@ -1,8 +1,8 @@
 Identify Differences
 =======================
 .. meta::
-   :description: Demonstrates how to identify data differences between two versions of an AIMMS model after refactoring using a tracing procedure and a diff tool.
-   :keywords: diff, data comparison, refactoring, AllUpdatableIdentifiers, tracing, WinMerge, troubleshooting, write to file
+   :description: Find where the data of two versions of a model differ after refactoring, by writing each identifier to its own file and comparing them.
+   :keywords: differences, compare data, refactoring, regression, output files, debugging
 
 In this article we'll identify the cause of data differences in a model after a refactorization. 
 

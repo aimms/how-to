@@ -6,8 +6,8 @@ Sudoku
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Solves and generates Sudoku puzzles as a MIP model, supporting multiple solution enumeration via CPLEX and BARON using GMP functions and a uniqueness constraint.
-   :keywords: Sudoku, Mixed Integer Programming, multiple solutions, GMP functions, CPLEX, BARON, puzzle generation, uniqueness model, pivot table
+   :description: Example project: solve Sudoku puzzles with a MIP or with constraint programming in aimms, and find multiple solutions with CPLEX or BARON.
+   :keywords: example project, Sudoku, puzzle, MIP, constraint programming, multiple solutions
 
 
 Direct download AIMMS Project :download:`Sudoku.zip <model/Sudoku.zip>`

@@ -2,8 +2,8 @@ Write to a Database Efficiently
 =====================================
 
 .. meta::
-   :description: Explains how AIMMS selects a safe or efficient database write strategy based on foreign key metadata and how to configure this for optimal performance.
-   :keywords: database, write to table, foreign key, ODBC, database_foreign_key_handling, strategy, performance, schema design
+   :description: Write to database tables safely and fast: how aimms uses keys and foreign keys of a table to choose its write strategy, and schema tips.
+   :keywords: write to table, database, foreign keys, primary key, performance, database schema
 
 This article explores a heuristic for writing to databases safely and efficiently.
 

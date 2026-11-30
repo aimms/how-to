@@ -2,8 +2,8 @@ Keyboard Shortcuts
 ==================
 
 .. meta::
-   :description: Lists the keyboard shortcuts available in AIMMS for navigating the IDE, running procedures, debugging, and managing the model explorer.
-   :keywords: keyboard shortcuts, AIMMS IDE, hotkeys, debugger, Model Explorer, WinUI, developer mode, F-keys, Ctrl shortcuts, procedure execution
+   :description: The keyboard shortcuts of the aimms IDE, for working faster in the model explorer, the identifier editors and the pages.
+   :keywords: keyboard shortcuts, aimms IDE, hotkeys, productivity, model explorer, editor
 
 Sometimes it is easier to work strictly with the keyboard than to switch to the mouse. There are a number of keyboard shortcuts available in AIMMS that allow for quick access to certain features within AIMMS.
 

@@ -2,8 +2,8 @@ The AIMMS application pletR
 ============================
 
 .. meta::
-   :description: Describes the pletR AIMMS application that installs and manages the plet MySQL schema, displays task overviews, follows running tasks in real time, and exposes taskTail and taskLog REST services.
-   :keywords: pletR, plet database, MySQL, task overview, follow service, taskTail, taskLog, REST service, AIMMS 24.5, logging
+   :description: Install, report on and follow the plet MySQL database on your aimms Cloud with the pletR application, to watch long running tasks.
+   :keywords: pletR, PLET, MySQL, aimms Cloud, monitoring, tasks, logging
 
 :download:`AIMMS 24.5 project download <model/pletR.zip>`
 

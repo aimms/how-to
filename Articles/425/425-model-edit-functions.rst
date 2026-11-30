@@ -6,8 +6,8 @@ Model Edit Functions
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :keywords: Model Edit Functions, me::, Runtime Libraries, Excel, identifier creation, data assignment, runtime model
-   :description: Illustrates using AIMMS Model Edit Functions at runtime to empty identifier groups, transfer data between parameters of different dimensions, and read arbitrarily structured Excel tables.
+   :description: Example project: create identifiers at runtime with runtime libraries and the Model Edit Functions, for flexibility a fixed model cannot give.
+   :keywords: example project, Model Edit Functions, runtime library, runtime identifiers, flexibility, metaprogramming
 
 Direct download AIMMS Project :download:`Model Edit Functions.zip <model/Model Edit Functions.zip>`
 

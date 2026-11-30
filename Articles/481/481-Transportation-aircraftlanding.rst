@@ -2,8 +2,8 @@ Transportation: Aircraft landing
 ===================================
 
 .. meta::
-   :description: Solves the Aircraft Landing Problem as a MIP assigning landing times on runways within predetermined time windows while respecting aircraft separation criteria.
-   :keywords: aircraft landing, ALP, MIP, time windows, runway assignment, separation criteria, transportation scheduling
+   :description: Example project (older technology): schedule aircraft landings within their time windows and separation times, as a small MIP.
+   :keywords: example project, aircraft landing, scheduling, time windows, airport, MIP
 
 .. warning::
    This article references outdated technology and is provided for historical purposes only. 

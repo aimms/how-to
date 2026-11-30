@@ -2,8 +2,8 @@ Use a Multi-Objective Approach
 ========================================
 
 .. meta::
-   :description: Compares the CPLEX multi-objective solving approach against single-objective solves in AIMMS using a diet problem example.
-   :keywords: multi-objective, CPLEX, GMP::Column::SetAsMultiObjective, priority, relative tolerance, diet problem, MIP, GMP library, single objective
+   :description: Compare solving several objectives one by one with a multi-objective approach in aimms, using a healthy and affordable diet as example.
+   :keywords: multi-objective, objectives, weighted objective, lexicographic, Pareto, diet problem
 
 In this article we will compare a multi-objective approach to separately solving single objectives.
 

@@ -2,8 +2,8 @@ Write and Read AIMMS Data in Text Format
 =======================================================
 
 .. meta::
-   :description: Shows how to write and read AIMMS identifier data to and from text files for sharing and persisting data between applications in a human-readable format.
-   :keywords: write to file, read from file, text format, data exchange, backup mode, listing options, AllIdentifiers, CurrentInputs
+   :description: Share data between two aimms apps by writing identifiers to text files and reading them back in the other app, with a short example.
+   :keywords: text file, write data, read data, data exchange, put statement, persist data
 
 When two AIMMS apps communicate with each other using the same identifiers, you may want to use the text format.
 

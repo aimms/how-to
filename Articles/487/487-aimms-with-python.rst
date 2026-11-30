@@ -6,8 +6,8 @@ Integrate AIMMS with Python
 ============================================
 
 .. meta::
-   :description: Integrates a scikit-learn KMeans clustering model with an AIMMS app via a Flask REST API, using the DataExchange library for JSON I/O and Docker for deployment.
-   :keywords: python, integration, data science, machine learning, KMeans, scikit-learn, Flask, Docker, DataExchange, HTTP library
+   :description: Integrate an aimms app with a KMeans clustering model built in Python with scikit-learn, as part of the data science series.
+   :keywords: Python, scikit-learn, KMeans, clustering, data science, integration, machine learning
 
 This article is part of a series of examples on how to connect AIMMS with models built in Python or R. 
 If you have not already, read :doc:`Connecting AIMMS with Data Science Models <../494/494-overview-aimms-ds-models>` before continuing. 

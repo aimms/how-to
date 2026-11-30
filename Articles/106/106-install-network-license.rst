@@ -2,8 +2,8 @@ Install and Configure a AIMMS Network License
 ==============================================
 
 .. meta::
-   :description: Explains how to install and configure an AIMMS Network License Server, activate a license, and add registered users via the License Manager.
-   :keywords: network license, License Manager, activation code, nodelock, online activation, offline activation, maintenance mode, license configuration
+   :description: Install and configure the aimms Network License Server: activate the license, add registered users and let client computers connect to it.
+   :keywords: network license, license server, install license, activate license, registered users, aimms licensing
 
 Installing the AIMMS Network License Server
 -------------------------------------------

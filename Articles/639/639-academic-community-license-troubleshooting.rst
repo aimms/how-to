@@ -2,8 +2,8 @@ Academic and Community License Troubleshooting
 ###################################################
 
 .. meta::
-   :keywords: academic license, community license, nodelock, personal nodelock, IP subnet, pending activation, license URL, VPN, logon error
-   :description: Resolves common AIMMS academic and community license errors including wrong nodelock type, pending activation, IP subnet mismatch, and failed server logon.
+   :description: Fix common errors when you activate an academic or community license of aimms, such as nodelock type, network and URL problems.
+   :keywords: academic license, community license, troubleshooting, nodelock, activation, aimms licensing
 
 Error: This License Can Only Be Activated Using a Personal Nodelock
 --------------------------------------------------------------------

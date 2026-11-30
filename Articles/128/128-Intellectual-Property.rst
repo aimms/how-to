@@ -2,8 +2,8 @@
 ==================================================
 
 .. meta::
-   :description: Shows how to protect intellectual property in AIMMS 4 projects by creating encrypted Aimmspack files using standard, password, or key-based encryption.
-   :keywords: encryption, Aimmspack, intellectual property, key-based encryption, password protection, command line export, EndUserEncryption.xml, project security
+   :description: Protect the intellectual property in your aimms model and libraries by creating encrypted .aimmspack files with restricted access.
+   :keywords: encryption, intellectual property, aimmspack, protect model, security, deploy project
 
 
 Encryption is typically used to protect the intellectual property (IP) in your AIMMS model and libraries. AIMMS also allows you to restrict access to your application. 

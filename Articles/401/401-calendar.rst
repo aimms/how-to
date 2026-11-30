@@ -6,8 +6,8 @@ Calendar
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Demonstrates AIMMS calendar declarations with various timeslot formats, date picker dialogs, TimeslotCharacteristic filtering, and TimeslotToMoment elapsed-time computation.
-   :keywords: calendar, DialogGetDate, TimeslotToString, TimeslotToMoment, TimeslotCharacteristic, timeslot format, date picker, time functions
+   :description: Example project: calendars with different timeslot formats, a date picker for the begin and end date, and conversions between dates.
+   :keywords: example project, calendar, timeslot format, date picker, time-based modeling, dates
 
 Direct download AIMMS Project :download:`Calendar.zip <model/Calendar.zip>`
 

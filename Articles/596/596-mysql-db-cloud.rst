@@ -2,8 +2,8 @@ Connecting to and using the AIMMS Cloud Database
 =================================================
 
 .. meta::
-   :description: Describes three options for connecting to the AIMMS Cloud MySQL database: SQLCreateConnectionString from within an app, the DB Tunnel app for local access, and VPN for external access.
-   :keywords: MySQL, AIMMS Cloud database, SQLCreateConnectionString, ODBC, DB Tunnel, VPN, Data Exchange Library, database connection, pro::tunnel
+   :description: Connect to the optional MySQL database of your aimms Cloud from your apps and from your own computer, with the database tunnel.
+   :keywords: aimms Cloud, MySQL, database, DBTunnel, connection, data storage
 
 This article describes several ways to connect to the AIMMS Cloud database. 
 The AIMMS Cloud database is a MySQL database and is an optional addition to the AIMMS Cloud, 

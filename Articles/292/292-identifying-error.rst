@@ -2,8 +2,8 @@ Identify Error
 ===================
 
 .. meta::
-   :description: Shows how to identify which set or parameter definition causes an error during case creation or solver session delegation in AIMMS.
-   :keywords: error handling, definition evaluation, case file, errh, AllDefinedSets, AllDefinedParameters, troubleshooting, DelegateToServer
+   :description: Find which set or parameter definition causes an error while a case file is created, for example in DelegateToServer, with a small procedure.
+   :keywords: error, definitions, case file, DelegateToServer, debugging, defined parameters
 
 When creating a case file, for instance during a ``pro::DelegateToServer``, errors may occur during the evaluation of the definitions.
 Here we show a little trick to identify the set or parameter that has the definition in which this error occurred.

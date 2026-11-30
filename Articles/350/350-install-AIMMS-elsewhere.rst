@@ -2,8 +2,8 @@ Installing AIMMS
 =================
 
 .. meta::
-   :description: Guides installing AIMMS to a non-default location or alternate drive using symbolic links and elevated administrator rights.
-   :keywords: AIMMS installation, custom location, symbolic link, mklink, AIMMS Launcher, license activation, all users, alternate drive
+   :description: Install aimms in its default location or a folder of your choice, together with the aimms Launcher that opens projects in the right version.
+   :keywords: install aimms, aimms Launcher, installation folder, download, setup, aimms versions
 
 Installing AIMMS Optimization Tooling is straightforward. Simply download your chosen version from the `AIMMS downloads page <https://www.aimms.com/support/downloads>`_ and run the installer, such as ``Aimms-24.5.8.5-x64-VS2017.exe``. This installs AIMMS in the default location: ``%localappdata%\Local\AIMMS\IFA\Aimms``.
 

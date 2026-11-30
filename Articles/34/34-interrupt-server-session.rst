@@ -2,8 +2,8 @@ Interrupt the solver session
 =============================
 
 .. meta::
-   :description: Explains how to interrupt a running solver session in AIMMS Cloud from the data session using the PRO library StopExecution procedure.
-   :keywords: solver session, interrupt, StopExecution, AIMMS PRO, WebUI, veil, AIMMSAPI_INTERRUPT_SOLVE, data session, cancel
+   :description: Give users a button to interrupt a solver session that runs in the background on aimms Cloud, when the busy veil is turned off.
+   :keywords: interrupt solve, solver session, background solve, aimms Cloud, WebUI, cancel
 
 .. index:: solver, CPLEX
 

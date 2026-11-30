@@ -6,8 +6,8 @@ Refinery Pooling Planning
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :keywords: Pooling problem, NLP, global optimization, BARON, initial values, local optima, pivot table, network object
-   :description: Maximizes refinery end-product sales by solving a nonlinear pooling model, demonstrating how different initial values yield distinct local optima and how BARON finds the global optimum.
+   :description: Example project: a refinery pooling problem that maximizes the sales value of end products, and how initial values affect the NLP solution.
+   :keywords: example project, pooling problem, refinery, NLP, initial values, blending
 
 Direct download AIMMS Project :download:`Refinery Pooling Planning.zip <model/Refinery Pooling Planning.zip>`
 

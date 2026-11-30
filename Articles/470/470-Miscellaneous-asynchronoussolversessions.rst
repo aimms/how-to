@@ -26,5 +26,5 @@ Note:
 Multiple threads for MIP problems are only supported by CPLEX and Gurobi
 
 .. meta::
-   :description: Demonstrates running multiple FlowShop MIP instances in parallel using asynchronous GMP solver sessions with configurable per-session thread counts.
-   :keywords: Parallel solver sessions, asynchronous, GMP, Threads, FlowShop, CPLEX, Gurobi, MIP
+   :description: Example project (older technology): solve several MIP instances in parallel with asynchronous solver sessions from the GMP library.
+   :keywords: example project, asynchronous solver sessions, parallel solve, GMP, MIP, multiple cores

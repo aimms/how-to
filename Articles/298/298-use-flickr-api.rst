@@ -6,8 +6,8 @@ Extract Photos Using the Flickr API
 =====================================================
 
 .. meta::
-   :description: Demonstrates how to use the Flickr REST API with the AIMMS HTTP Client Library to retrieve gallery photos and download image files.
-   :keywords: Flickr API, HTTP Client Library, REST API, XML mapping, image download, READXML, web::request_invoke, gallery
+   :description: Call a REST API from aimms with the HTTP Client Library, shown step by step by searching and downloading photos with the Flickr API.
+   :keywords: REST API, Flickr, HTTP Client Library, JSON, web service, API example
 
 
 In this article, we'll learn how to use the Flickr REST API. 

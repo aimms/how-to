@@ -6,8 +6,8 @@ Chemical Engineering: Blending problem
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Minimizes the production cost of a metal alloy by blending available market alloys using a small LP model based on Dantzig's linear programming formulation.
-   :keywords: blending problem, LP, alloy, cost minimization, chemical engineering, linear programming
+   :description: Example project: find the cheapest way to produce an alloy by blending other alloys bought on the market, a small LP from Dantzig.
+   :keywords: example project, blending problem, alloy, LP, chemical engineering, cost minimization
 
 Direct download AIMMS Project :download:`BlendingProblem.zip <model/BlendingProblem.zip>`
 

@@ -2,8 +2,8 @@ Read Columns of Data from Excel
 ===================================
 
 .. meta::
-   :description: Compares different methods for reading Excel data into AIMMS including the AXLL library and DataLink with XLSProvider.
-   :keywords: Excel, AXLL, AimmsXLLibrary, XLSProvider, DataLink, axll::ReadList, axll::ReadSet, named ranges, spreadsheet integration
+   :description: Compare two ways to read columns of data from Excel into aimms, the AimmsXLLibrary and DataLink with the XLSProvider, on one example.
+   :keywords: Excel, read columns, AimmsXLLibrary, DataLink, XLSProvider, spreadsheet, data exchange
 
 AIMMS provides various methods for reading Excel data. 
 

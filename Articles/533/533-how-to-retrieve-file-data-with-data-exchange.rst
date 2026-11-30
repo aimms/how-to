@@ -1,7 +1,7 @@
 
 .. meta::
-   :description: Explains how to retrieve remote files and process JSON data using the Data Exchange Library HTTP client, including memory stream and callback-based approaches.
-   :keywords: Data Exchange Library, DEX, HTTP client, dex::client::NewRequest, dex::ReadFromFile, memory stream, callback, JSON, REST API
+   :description: Download a JSON file from the internet with the Data Exchange Library (DEX) and its HTTP client, then read it into aimms with a mapping.
+   :keywords: Data Exchange Library, DEX, HTTP client, JSON, download file, REST API
 
 How to use the Data Exchange Library for extracting files and data 
 ====================================================================

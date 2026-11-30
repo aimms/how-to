@@ -6,8 +6,8 @@ External Procedure
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Illustrates declaring and calling an external C DLL function from AIMMS that computes the average of a dense two-dimensional array passed as an argument.
-   :keywords: external procedure, DLL, C source, dense array, two-dimensional identifier, DLL export, AIMMS API, foreign function interface
+   :description: Example project: call a simple external procedure in C from aimms that computes the average of a two-dimensional identifier.
+   :keywords: example project, external procedure, C, DLL, external function, array
 
 Direct download AIMMS Project :download:`External Procedure.zip <model/External Procedure.zip>`
 

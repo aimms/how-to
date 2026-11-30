@@ -2,8 +2,8 @@ SENSAI Skill: Buttons to Secondary Actions
 ==========================================
 
 .. meta::
-   :description: The SENSAI skill buttons-to-secondary-action moves the buttons of a WebUI page of a converted AIMMS application to the page actions menu.
-   :keywords: SENSAI skill, secondary actions, page actions, secondarypageactions, WinUI to WebUI, buttons
+   :description: Use the SENSAI skill buttons-to-secondary-action to move action buttons of converted pages to the WebUI secondary actions menu.
+   :keywords: SENSAI, skill, secondary actions, page actions, WinUI to WebUI, buttons
 
 Introduction
 ------------

@@ -2,8 +2,8 @@ Run Batch Commands with AIMMS Command Line Tool
 ========================================================
 
 .. meta::
-   :description: Explains how to use the AIMMS Command Line Tool to run batch commands, assign values, execute procedures, and redirect output from a text file.
-   :keywords: AimmsCmd, command line, batch commands, automation, Linux, PowerShell, Python, subprocess, scripting, AIMMS CLI
+   :description: Control an aimms project from the command line with AimmsCmd: open it, run procedures and close it, also from batch files and on Linux.
+   :keywords: AimmsCmd, command line, batch, scripting, Linux, automation
 
 
 In the integrated environment, or on a Linux system, you can control an AIMMS project externally using a command line tool.

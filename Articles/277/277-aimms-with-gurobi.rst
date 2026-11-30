@@ -1,8 +1,8 @@
 Connect AIMMS with Gurobi
 ================================
 .. meta::
-   :description: Explains how to connect an on-premise Gurobi installation to AIMMS for use as a solver, covering single machine and compute server license types.
-   :keywords: Gurobi, on-premise, GRB_LICENSE_FILE, solver configuration, compute server, license file, AIMMS PRO, gurobi.lic, solver integration
+   :description: Connect aimms to your own on-premise Gurobi license, single machine or compute server, and use Gurobi as the solver for your models.
+   :keywords: Gurobi, solver license, compute server, on-premise, solver, Gurobi license
 
 You can connect your on-premise `Gurobi <https://www.gurobi.com/>`_ installation to AIMMS and use Gurobi as the solver for your math programs. 
 

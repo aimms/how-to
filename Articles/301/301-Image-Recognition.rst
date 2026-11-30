@@ -7,8 +7,8 @@ Use the IBM Image Recognition API
 ===================================
 
 .. meta::
-   :description: Demonstrates how to use the IBM Visual Recognition API with the AIMMS HTTP Client Library to classify an image file using a POST request.
-   :keywords: IBM API, image recognition, Visual Recognition, HTTP Client Library, CURL, base64 authentication, JSON, POST request
+   :description: Identify what is in a picture with the IBM image recognition API, called from aimms with the HTTP Client Library, and read its JSON answer.
+   :keywords: image recognition, IBM API, visual recognition, HTTP Client Library, JSON, machine learning
 
 In this article, we will show how to use the Image Recognition API from IBM to identify an image.
 

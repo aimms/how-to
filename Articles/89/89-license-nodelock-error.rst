@@ -2,8 +2,8 @@ Single-User License Troubleshooting
 =====================================
 
 .. meta::
-   :description: Resolves the "nodelock file is read-only" error by clearing the read-only attribute in Windows, and walks through full deactivation and reactivation steps to reset a locked single-user license.
-   :keywords: nodelock, read-only, license update, deactivation, ProgramData, Licenses, Nodelocks, single-user license, license reset, Windows
+   :description: Fix common single-user license errors, such as a read-only nodelock file that blocks the update, step by step in Windows.
+   :keywords: single-user license, nodelock, read-only, license error, troubleshooting, aimms licensing
 
 Error: Update failed - The nodelock file is read-only
 -----------------------------------------------------

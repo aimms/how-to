@@ -6,8 +6,8 @@ AIMMS API
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Demonstrates calling the AIMMS API from an external C DLL to retrieve set and parameter data, writing TransportCost output to a definition file.
-   :keywords: AIMMS API, external DLL, C programming, libaimms, external procedure, data retrieval, TransportCost, programming interface
+   :description: Example project: the basic use of the aimms API from an external DLL, calling a C function on a small model with a tiny dataset.
+   :keywords: example project, aimms API, external DLL, C function, external procedure, integration
 
 Direct download AIMMS Project :download:`AIMMS API.zip <model/AIMMS API.zip>`
 

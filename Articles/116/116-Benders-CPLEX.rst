@@ -2,8 +2,8 @@
 =============================================
 
 .. meta::
-   :description: Explains how to apply Benders decomposition in CPLEX 12.7 for MIP and stochastic programming problems, including manual decomposition via GMP functions.
-   :keywords: Benders decomposition, CPLEX, MIP, stochastic programming, GMP, column decomposition, branch-and-cut, L-shaped method
+   :description: Solve MIP and stochastic programming problems with the Benders decomposition built into CPLEX, and choose the right Benders strategy in aimms.
+   :keywords: Benders decomposition, CPLEX, stochastic programming, L-shaped method, MIP, solver options
 
 .. note::
 

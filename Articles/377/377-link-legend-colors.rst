@@ -2,8 +2,8 @@ Consistent Data Coloring on an AIMMS WebUI Page
 ==================================================
 
 .. meta::
-   :description: Demonstrates how to achieve consistent data coloring across WebUI widgets using legend widgets, CSS annotations, and qualitative color palettes.
-   :keywords: WebUI, color palette, legend widget, CSS annotations, bar chart, Gantt chart, data visualization, consistent coloring
+   :description: Keep the same color for the same item on every widget of a WebUI page, linked to the legend widget, so users read charts at a glance.
+   :keywords: legend widget, WebUI, colors, charts, consistent colors, data visualization
 
 .. Topsites:
 .. https://colorbrewer2.org/#type=sequential&scheme=BuGn&n=3 The classic site for creating color schemes.

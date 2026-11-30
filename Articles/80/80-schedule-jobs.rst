@@ -2,8 +2,8 @@ Schedule Regular Jobs
 ======================
 
 .. meta::
-   :description: Shows how to implement self-rescheduling AIMMS server sessions using pro::DelegateToServer with delegation levels and time increments to execute a payload procedure repeatedly on AIMMS Cloud.
-   :keywords: DelegateToServer, delegation level, scheduled job, self-rescheduling, AIMMS Cloud, Tasks v2, pro::CurrentDelegationLevel, MomentToString, APPLY operator, solver session
+   :description: Solve a model at regular times, like every night or every ten minutes, with Tasks v2 on aimms Cloud or with jobs that reschedule themselves.
+   :keywords: schedule jobs, recurring jobs, Tasks, aimms Cloud, automation, PRO library
 
 .. https://gitlab.aimms.com/Chris/aimms-how-to/issues/80
 .. Nirvana project 0006

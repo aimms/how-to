@@ -2,8 +2,8 @@ Evolution of AIMMS using Transport Layer Security
 =====================================================
 
 .. meta::
-   :description: Documents the TLS version support history across AIMMS Developer and AIMMS PRO On-Premise releases and explains the upgrade steps required for TLS 1.3 compliance.
-   :keywords: TLS, Transport Layer Security, TLS 1.2, TLS 1.3, HTTPS, WSS, AIMMS PRO, AppLauncher, security, SSL
+   :description: Which aimms versions support TLS 1.2 and TLS 1.3, and what to upgrade when your organization requires the latest security standards.
+   :keywords: TLS, TLS 1.2, TLS 1.3, security, HTTPS, aimms versions, encryption
 
 To ensure data security, more and more organizations justifiably 
 require their applications to deploy recent or even latest security standards.

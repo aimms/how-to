@@ -1,8 +1,8 @@
 Update the Project's AIMMS Version
 ====================================
 .. meta::
-    :description: Explains how to identify a project's current AIMMS version from the .aimms file and upgrade it using the AIMMS Launcher to install and open the project under a new version.
-    :keywords: AIMMS version, AIMMS Launcher, .aimms file, Project.xml, upgrade, release notes, WebUI
+    :description: Check which aimms version your project uses and move it to a newer version, and what to read in the release notes before you do.
+    :keywords: aimms version, upgrade project, .aimms file, release notes, aimms Launcher, version
 
 This article details how to change your project's AIMMS version. In the `Release Notes <https://documentation.aimms.com/release-notes.html>`_ section, 
 AIMMS provides details of each change made in each AIMMS version.

@@ -2,8 +2,8 @@ Taking Multiple into Account Calling an OpenAPI REST API
 ============================================================
 
 .. meta::
-   :description: Demonstrates handling multiple servers, endpoints, response items, parallel requests, and rate limits when calling the LocationIQ REST API via an OpenAPI-generated AIMMS library.
-   :keywords: OpenAPI, LocationIQ, REST API, rate limiting, multiple requests, Data Exchange Library, DEX, geocoding, dex::client::WaitForResponses, response hook
+   :description: Handle the "multiple" cases when calling a generated OpenAPI library: several servers, several endpoints and several answers per call.
+   :keywords: OpenAPI, LocationIQ, REST API, multiple responses, servers, endpoints
 
 Calling a generated OpenAPI Library, the word "multiple" comes back in several ways:
 

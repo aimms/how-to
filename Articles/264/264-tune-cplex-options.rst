@@ -2,8 +2,8 @@ Tune CPLEX Options from AIMMS
 ========================================
 
 .. meta::
-   :description: Explains how to automatically tune CPLEX solver options in AIMMS using GMP tuning functions for single GMP instances or multiple MPS files.
-   :keywords: CPLEX, solver tuning, GMP::Tuning::TuneSingleGMP, GMP::Tuning::TuneMultipleMPS, solver options, MPS files, AllOptions, performance optimization
+   :description: Let CPLEX find good option settings for your model with its automatic tuning tool, run from aimms, and apply the settings it suggests.
+   :keywords: CPLEX tuning, tuning tool, solver options, performance, MIP, parameter tuning
 
 
 The CPLEX solver has many options that influence the way CPLEX solves your model. For certain types of constraints and/or models, you can make an educated guess about which combination of options works best for your problem. However, sometimes you need more help.

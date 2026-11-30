@@ -6,8 +6,8 @@ Linked Objects
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :keywords: Forward Link, element parameter, linked objects, network object, GUI synchronization, data slicing
-   :description: Illustrates how GUI data objects are linked via Forward Links on scalar element parameters so that selecting a value in one object automatically updates all dependent objects.
+   :description: Example project: link WinUI objects through scalar element parameters, so selecting an item in one object filters the others.
+   :keywords: example project, linked objects, element parameter, WinUI, page objects, selection
 
 Direct download AIMMS Project :download:`Linked Objects.zip <model/Linked Objects.zip>`
 

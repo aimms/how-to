@@ -15,8 +15,8 @@ Unit Commitment
 ================
 
 .. meta::
-   :description: Presents the standard Unit Commitment problem formulation as a mixed integer linear program covering generator commitment, power balance, line limits, and ramping constraints.
-   :keywords: Unit Commitment, power systems, MIP, mixed integer programming, generator scheduling, ramp constraints, DC power flow, binary variables
+   :description: A standard unit commitment formulation: decide which power plants run in each period to meet demand at minimal cost, as a MIP.
+   :keywords: unit commitment, power plants, energy, MIP, scheduling, power systems
 
 In this section, we give a standard formulation for the Unit Commitment problem. We normally solve this problem as a mixed integer linear programme. However it should be noted that there are nonlinearities in the objective function in form of the binary decision variables. 
 

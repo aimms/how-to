@@ -6,8 +6,8 @@ Database Inspection
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :keywords: database inspection, GetDataSourceProperty, SQLNumberOfColumns, SQLNumberOfTables, SQLColumnData, SQLTableName, SQL query, ODBC, dynamic read, database introspection
-   :description: Demonstrates runtime database schema inspection using SQLNumberOfTables, SQLColumnData, and conditional WHERE-clause filtering to dynamically read table contents.
+   :description: Example project: inspect a database from aimms with GetDataSourceProperty, SQLNumberOfTables, SQLColumnData and related functions.
+   :keywords: example project, database, SQLTableName, SQLColumnData, ODBC, database inspection
 
 Direct download AIMMS Project :download:`Database Inspection.zip <model/Database Inspection.zip>`
 

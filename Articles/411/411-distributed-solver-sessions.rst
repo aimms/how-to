@@ -6,8 +6,8 @@ Distributed Solver Sessions
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Solves an extended cutting stock problem with multiple raw sizes in parallel using distributed GMP solver sessions and an adjusted column generation scheme.
-   :keywords: distributed solver sessions, parallel solving, cutting stock, column generation, GMP, indexed page object, progress window, multi-processor, external procedure
+   :description: Example project: solve two or more optimization programs in parallel with distributed solver sessions, based on the cutting stock problem.
+   :keywords: example project, parallel solve, solver sessions, cutting stock, GMP, multiple cores
 
 Direct download AIMMS Project :download:`Distributed Solver Sessions.zip <model/Distributed Solver Sessions.zip>`
 

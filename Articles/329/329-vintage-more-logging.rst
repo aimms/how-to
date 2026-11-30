@@ -4,8 +4,8 @@ Get More Log Information for AIMMS 4.79 and older
 ==================================================
 
 .. meta::
-   :description: Explains how to enable increased AIMMS logging for versions 4.79 and older using a batch script and the LoggerConfig.xml command-line option.
-   :keywords: LoggerConfig.xml, logging, log4j, AIMMS 4.79, batch script, troubleshooting, logcfg, command line
+   :description: Get more log information from aimms 4.79 and older, with the LoggerConfig.xml template that controls what each logger writes.
+   :keywords: logging, LoggerConfig.xml, older versions, log file, troubleshooting, aimms 4.79
 
 
 The article is a companion article to :doc:`Get more log information <../329/329-more-logging>`, and provides materials that should **only** be used for AIMMS 4.79 and older.

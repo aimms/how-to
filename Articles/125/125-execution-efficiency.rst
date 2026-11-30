@@ -2,8 +2,8 @@
 =======================
 
 .. meta::
-   :description: Provides coding techniques to reduce AIMMS execution time, including avoiding for loops, optimizing index order, and eliminating sub-index expressions.
-   :keywords: execution efficiency, bulk assignment, index order, domain condition, sub-index expression, sparse execution, profiler, performance optimization
+   :description: Make your aimms code run faster: avoid for loops, choose the index order, use bulk assignments and other tricks that cut execution time.
+   :keywords: execution time, performance, efficiency, for loop, sparse execution, optimize code, speed
 
 
 The time spent by AIMMS applications can be divided into AIMMS execution time ( including evaluation parameters with definition, executing procedures, generate matrix for solvers, etc), the time spent by solvers, and the I/O time.  Here are some coding tricks that help you improve AIMMS execution time.

@@ -2,8 +2,8 @@ Set Stop Criteria for Math Programs
 ==============================================
 
 .. meta::
-   :description: Explains how to configure stop criteria for mathematical programs in AIMMS, including time limits, iteration limits, and MIP optimality tolerances.
-   :keywords: stop criteria, time limit, iteration limit, MIP optimality tolerance, solver options, OptionSetValue, block where, solve statement, CPLEX, MIP
+   :description: Stop a solve after a time limit or once the solution is close enough to the best bound, with the stop criteria options of aimms.
+   :keywords: stop criteria, time limit, relative gap, MIP gap, solver options, math program
 
 
 When you solve a Mathematical Program in AIMMS, the default behavior is that AIMMS will let the solver solve the problem to (local) optimality. There might be situations where you want to stop the solve procedure after a set time period, or once a solution within x % of the best value is available. This article will show you how to apply different stop criteria to a ``solve`` statement in AIMMS.

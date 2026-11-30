@@ -2,8 +2,8 @@ Write Selected Database Tables
 ==============================
 
 .. meta::
-   :description: Shows how to selectively write only changed database tables in AIMMS using DatachangeMonitor, ReferencedIdentifiers, and runtime libraries for improved efficiency.
-   :keywords: DatachangeMonitor, ReferencedIdentifiers, database table, runtime library, Model Edit Functions, execution efficiency, DataChangeMonitorHasChanged, ODBC
+   :description: Write only the database tables whose data changed, using ReferencedIdentifiers and the data change monitor functions to save time.
+   :keywords: write database, database table, data change monitor, ReferencedIdentifiers, performance, ODBC
 
 
 

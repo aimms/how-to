@@ -2,8 +2,8 @@ Develop, Test, and Deploy an AIMMS Service
 ============================================
 
 .. meta::
-   :description: Introduces a series of articles on developing, testing, and deploying AIMMS REST task services, with Python and VBA clients for the CountTheStars example.
-   :keywords: REST service, AIMMS Cloud, deployment, Data Exchange Library, Python client, VBA client, task, unit testing, development architecture
+   :description: Develop, test and deploy a robust aimms REST service: an introduction to the series and the aspects that matter for any service.
+   :keywords: aimms service, REST API, develop service, testing, deployment, best practices
 
 .. Should be introduction, and just provide overview.
 .. Should introduce two applications:

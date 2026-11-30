@@ -2,8 +2,8 @@ Linking to AIMMS
 ===================================
 
 .. meta::
-   :description: Summarizes the supported methods for calling AIMMS from external languages and for calling external components from AIMMS, covering AIMMS API, PRO API, .NET, Java, and C++ DLL integration.
-   :keywords: AIMMS API, PRO API, .NET, Java, C++ DLL, integration, external application, interoperability
+   :description: The ways to call aimms from other languages and applications, and to call other applications and languages from your aimms model.
+   :keywords: integration, aimms API, external procedure, REST API, Python, call aimms
 
 This article provides information on possible interaction of AIMMS with other applications.
 

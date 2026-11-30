@@ -1,8 +1,8 @@
 Selecting Pages for Workflow Panels 
 =======================================================
 .. meta::
-   :description: Explains how to use element and string parameters together to configure Workflow Panel steps in AIMMS WebUI, reducing page ID entry errors.
-   :keywords: WebUI, workflow panel, element parameter, string parameter, pageId, indexWorkflowPageSpec, AllRegularPages, WebUI configuration
+   :description: Use element and string parameters to choose the pages of each step in WebUI workflow panels, with fewer configuration errors.
+   :keywords: workflow panel, WebUI, element parameter, string parameter, pages, workflow steps
 
 .. important::
 

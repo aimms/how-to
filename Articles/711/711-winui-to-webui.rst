@@ -2,8 +2,8 @@ Converting a WinUI Application to WebUI
 =======================================
 
 .. meta::
-   :description: Convert an AIMMS WinUI application to WebUI: run the WinUI_to_WebUI converter, then refine each page iteratively by hand, with SENSAI, or with SENSAI skills, and store every step.
-   :keywords: WinUI to WebUI, AIMMS WebUI, WinUI migration, conversion process, SENSAI, SENSAI skills, workflow panel, secondary actions, page actions
+   :description: Convert a WinUI application to WebUI before WinUI support ends, with the WinUI_to_WebUI converter and SENSAI skills, step by step.
+   :keywords: WinUI to WebUI, migration, converter, SENSAI, WebUI, upgrade
 
 Introduction
 ------------

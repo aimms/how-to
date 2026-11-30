@@ -6,8 +6,8 @@ Cutting Stock
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :keywords: Cutting Stock, column generation, GMP, LILE heuristic, branch-and-bound, Gantt Chart, AIMMS API, pattern generation
-   :description: Solves a 1D cutting stock problem using AIMMS column generation and LILE heuristic callback to iteratively generate and select roll-cutting patterns while minimizing raw material waste.
+   :description: Example project: cut rolls into the widths customers order with the least waste, by solving two programs in turn (column generation).
+   :keywords: example project, cutting stock, column generation, GMP, waste, MIP
 
 Direct download AIMMS Project :download:`Cutting Stock.zip <model/Cutting Stock.zip>`
 

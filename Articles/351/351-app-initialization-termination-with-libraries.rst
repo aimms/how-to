@@ -2,8 +2,8 @@ Libraries Initialization and Termination
 ============================================
 
 .. meta::
-   :description: Explains the order of initialization and termination procedures in AIMMS applications, covering libraries, deployment modes, and best practices.
-   :keywords: initialization, termination, LibraryInitialization, PostMainInitialization, MainTermination, library order, deployment, AIMMS PRO, WebUI
+   :description: The order in which aimms runs the initialization and termination procedures of your model and its libraries, and where to put your code.
+   :keywords: initialization, termination, MainInitialization, libraries, LibraryInitialization, startup
 
 When an AIMMS application is launched, the initialization procedures are executed before all else. 
 Likewise, when the app is shut down the termination procedures are executed. 

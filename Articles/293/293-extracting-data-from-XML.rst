@@ -7,8 +7,8 @@ Extract Data from an XML File
 ==============================
 
 .. meta::
-   :description: Explains how to extract data from an XML file into AIMMS identifiers using the XML schema mapping tool, XSD, and AXM mapping files.
-   :keywords: XML, XSD, AXM, schema mapping, READXML, data extraction, binds-to, maps-to, data exchange
+   :description: Read data from an XML file into aimms with the XML schema mapping tool, and learn the XML terms you need on the way, step by step.
+   :keywords: XML, read XML, XML schema, mapping, data exchange, ReadXML
 
 In this article, we will learn how to extract data from an XML file using the AIMMS XML schema mapping tool.
 

@@ -2,8 +2,8 @@ Contract Allocation
 =========================
 
 .. meta::
-   :description: Minimizes commodity delivery costs by allocating producer contracts using semi-continuous variables with minimum delivery thresholds and DEX-based Excel integration.
-   :keywords: semi-continuous variables, Mixed Integer Programming, MIP, contract allocation, DEX, data exchange, Python-Bridge, WebUI, combination chart
+   :description: Example project: decide which producers supply which contracts at minimal cost, with minimum delivery sizes and producer capacities.
+   :keywords: example project, contract allocation, MIP, assignment, cost minimization, WebUI
 
 .. image:: https://img.shields.io/badge/Zip-white?style=for-the-badge&logo=github&labelColor=000081&color=1847c9
    :target: https://github.com/aimms/contract-allocation/releases/latest/download/contract-allocation.zip

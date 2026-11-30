@@ -6,8 +6,8 @@ Employee Training
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :keywords: Personnel planning, multi-period LP, integer program, rounding heuristic, probabilistic constraint, control-state variables, WebUI
-   :description: Models a six-month airline flight-attendant hiring and training schedule as a multi-period LP/IP, comparing LP rounding heuristics against full integer programming with probabilistic demand constraints.
+   :description: Example project: decide how many flight attendants an airline hires and trains each month, with a multi-period stock balance model.
+   :keywords: example project, employee training, personnel planning, multi-period, stock balance, MIP
 
 Direct download AIMMS Project :download:`Employee Training.zip <model/Employee Training.zip>`
 

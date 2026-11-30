@@ -2,8 +2,8 @@ Operating WinUI_to_WebUI
 ========================
 
 .. meta::
-   :description: Run the WinUI_to_WebUI command-line tool to convert the WinUI pages of an AIMMS project into WebUI pages and widgets, choose its options, and review the conversion log.
-   :keywords: WinUI to WebUI, WinUI_to_WebUI, AIMMS WebUI, WinUI migration, page conversion, WebUI widgets, conversion log, generated identifiers, command-line options
+   :description: Run the WinUI_to_WebUI converter from the command line to turn the WinUI pages of an aimms project into WebUI pages and widgets.
+   :keywords: WinUI to WebUI, converter, command line, migration, WebUI pages, widgets
 
 .. image:: https://img.shields.io/badge/Zip-white?style=for-the-badge&logo=github&labelColor=000081&color=1847c9
    :target: https://github.com/aimms/winui-to-webui/releases/latest/download/winui-to-webui.zip

@@ -2,8 +2,8 @@ Development Architecture of an AIMMS Service
 ==============================================
 
 .. meta::
-   :description: Describes the client-server architecture for AIMMS REST task services, detailing URL patterns for submit, monitor, and retrieve operations on localhost and AIMMS Cloud.
-   :keywords: client-server architecture, REST API, AIMMS Cloud, localhost, task URL, submit, monitor, retrieve, dex::api::StartAPIService, url_prefix
+   :description: The architecture behind an aimms service: where the service is hosted and how clients communicate with it, during development and in use.
+   :keywords: aimms service, architecture, client-server, REST API, aimms Cloud, development
 
 The development of an AIMMS service is based on the usual client-server architecture:
 

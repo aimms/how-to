@@ -6,8 +6,8 @@ Distribution Center Allocation
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Compares center-of-gravity, cost-minimization, and service-level approaches for locating distribution centers using GIS coordinates and OpenStreetMap visualization.
-   :keywords: distribution center allocation, center of gravity, transportation cost, service level, GIS, longitude, latitude, network object, supply chain, Excel
+   :description: Example project: choose the location of distribution centers with a center of gravity approach, expected transport cost or a MIP.
+   :keywords: example project, distribution center, facility location, center of gravity, MIP, supply chain
 
 Direct download AIMMS Project :download:`Distribution Center Allocation.zip <model/Distribution Center Allocation.zip>`
 

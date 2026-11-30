@@ -2,8 +2,8 @@ Capacitated Vehicle Routing Problem formulation
 ===============================================
 
 .. meta::
-   :description: Describes the linear integer programming formulation of the Capacitated Vehicle Routing Problem used as the base model in the AIMMS CVRP library.
-   :keywords: CVRP, vehicle routing, integer programming, binary variable, capacity constraint, depot, subtour elimination, MIP formulation
+   :description: The objective and constraints that all formulations of the capacitated vehicle routing problem (CVRP) in the aimms routing library share.
+   :keywords: CVRP, vehicle routing, capacitated vehicle routing, MIP formulation, routing library, objective
 
 There is a library in AIMMS that solves a **Capacitated Vehicle Routing Problem** (**CVRP**). It contains different options of formulating the problem. The difference between these articles is how subtours are eliminated. The objective function and most of the constraints are the same for all four options and will be explained in this article.
 

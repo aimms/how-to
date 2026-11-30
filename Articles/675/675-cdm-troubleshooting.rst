@@ -2,8 +2,8 @@ CDM Troubleshooting
 ==========================================================
 
 .. meta::
-   :description: Covers troubleshooting CDM version upgrade issues including set element handling failures, snapshot checkout errors, RPC format mismatches, and stale legacy service instances running concurrently.
-   :keywords: CDM, AimmsCDM, version upgrade, RPC format, snapshot checkout, legacy service, SQLite, MySQL, AIMMS PRO, packet buffer exhausted
+   :description: Fix common CDM problems, such as set elements that are not committed after upgrading from CDM 25.1 to 25.5 or newer, and checkout errors.
+   :keywords: CDM, troubleshooting, upgrade, commit, checkout, Collaborative Data Management
 
 Issues with CDM Version Upgrades
 ---------------------------------------

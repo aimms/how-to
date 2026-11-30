@@ -37,5 +37,5 @@ Nemhauser, G.L. and L.A. Wolsey, Integer and Combinatorial Optimization, Wiley,
 1999
 
 .. meta::
-   :keywords: Water distribution network, MINLP, pipe diameter, Branch-and-Bound, GMP, generic algorithm, sections
-   :description: Designs a water distribution network by selecting optimal pipe diameters using a custom GMP-based branch-and-bound algorithm implemented as a reusable AIMMS Section.
+   :description: Example project (older technology): design a water distribution network with pipe sizes and pressures, as a small MINLP.
+   :keywords: example project, water distribution, network design, MINLP, pipes, energy

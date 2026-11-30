@@ -2,8 +2,8 @@ Best Practices in your Application
 ===================================
 
 .. meta::
-   :description: Covers WebUI UX best practices including happy path design, button positioning conventions, page structure, visual hierarchy, and page flow layout recommendations.
-   :keywords: WebUI, UX design, happy path, button positioning, page structure, visual hierarchy, homepage, user flow, page hierarchy
+   :description: Best practices for the design of WebUI apps: guide users along the happy path, position buttons and keep pages clear and consistent.
+   :keywords: WebUI, best practices, app design, user experience, buttons, happy path
 
 Happy Path
 ---------------

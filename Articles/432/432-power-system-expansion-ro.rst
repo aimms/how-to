@@ -6,8 +6,8 @@ Power System Expansion RO
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :keywords: Robust Optimization, uncertainty set, box uncertainty, ellipsoidal uncertainty, linear decision rules, adjustable decisions, GMP library, power system
-   :description: Implements a power system expansion model with uncertain electricity demand using AIMMS Robust Optimization, comparing box, ellipsoidal, and polyhedral uncertainty sets with linear decision rules.
+   :description: Example project: plan new power plant capacity for an uncertain increase in electricity demand with robust optimization in aimms.
+   :keywords: example project, robust optimization, power system, capacity expansion, uncertainty, energy
 
 
 Direct download AIMMS Project :download:`Power System Expansion RO.zip <model/Power System Expansion RO.zip>`

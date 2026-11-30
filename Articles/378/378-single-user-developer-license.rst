@@ -2,8 +2,8 @@ Install Single-User License
 ============================================
 
 .. meta::
-   :description: Walks through activating a single-user AIMMS Developer license using a license number, activation code, and personal nodelock protection.
-   :keywords: license installation, activation code, nodelock, single-user license, AIMMS developer, license configuration
+   :description: Install a single-user aimms license with your license number and activation code, or with license files, from the License Configuration.
+   :keywords: single-user license, install license, activation code, license configuration, aimms licensing
 
 
 When you received a license number, activation code, and optionally license files; 

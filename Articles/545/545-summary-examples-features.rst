@@ -2,8 +2,8 @@ Examples vs Features
 =========================
 
 .. meta::
-   :description: Provides a cross-reference index mapping AIMMS WebUI widget types and libraries to the example projects that demonstrate each feature.
-   :keywords: WebUI, features, Text Widget, Image Widget, Workflow, Table Widget, Combination Chart Widget, Gantt Chart Widget, Data Exchange Library, Forecasting Library, CSS Annotations
+   :description: A table of the how-to example projects and the aimms features each one uses, to find an example for the feature you want to learn.
+   :keywords: examples, features, example projects, overview, WebUI, learning
 
 This page has a summary of the examples versus AIMMS features used in them.
 

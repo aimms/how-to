@@ -2,8 +2,8 @@ Version Control in AIMMS Projects
 ======================================
 
 .. meta::
-   :description: Explains best practices for integrating Git version control with AIMMS projects using SourceTree, including branching, committing, and backup strategies.
-   :keywords: version control, Git, SourceTree, gitignore, Aimmspack, branching, commit, VCS, AIMMS 4, text-based source
+   :description: Use Git with your aimms projects: what to commit, branching, merging and working as a team with SourceTree, plus aimmspack backups.
+   :keywords: version control, Git, SourceTree, branching, merge, aimmspack, collaboration
 
 Introduction
 ------------

@@ -2,8 +2,8 @@ Monitor Identifiers for Changes
 ===================================
 
 .. meta::
-   :description: Explains how to use the AIMMS data change monitor functions to detect when identifier values have been modified since the last check.
-   :keywords: DataChangeMonitorCreate, DataChangeMonitorHasChanged, DataChangeMonitorDelete, DataChangeMonitorReset, AllIdentifiers, monitoring, data tracking
+   :description: Check whether the data of a set of identifiers changed since you last looked, with the data change monitor functions of aimms.
+   :keywords: data change monitor, identifiers, changes, data management, cases, save data
 
     
 By default, AIMMS asks you whether you want to save changes to data when you close your project. This behavior depends on which data categories and case type are currently active.

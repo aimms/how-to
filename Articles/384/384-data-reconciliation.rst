@@ -6,8 +6,8 @@ Data Reconciliation
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Demonstrates correcting inconsistent chemical plant flow measurements to satisfy mass balance constraints using a nonlinear data reconciliation model.
-   :keywords: data reconciliation, NLP model, chemical process, mass balance, nonlinear programming, quantities, units, XML, network object, assertion
+   :description: Example project: correct measurement errors in the flows of a chemical plant so the data is consistent again, with a least squares model.
+   :keywords: example project, data reconciliation, measurement errors, chemical plant, least squares, NLP
 
 
 Direct download AIMMS Project :download:`Data Reconciliation.zip <model/Data Reconciliation.zip>`

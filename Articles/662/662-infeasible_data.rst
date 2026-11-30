@@ -6,8 +6,8 @@ Infeasible Data
    This example requires AIMMS 25.1 or higher.
 
 .. meta::
-   :keywords: infeasible data, GMP::Instance::GetInfeasibleData, capacitated warehouse location, SuspicionLevel, WebUI, AnnotationsIdentifier, ElementTextIdentifier, IIS, CSS annotations
-   :description: Demonstrates using GMP::Instance::GetInfeasibleData on an infeasible capacitated warehouse location model to identify and visually highlight infeasibility-causing parameters in WebUI.
+   :description: Example project: a capacitated warehouse location model that is infeasible, and a procedure that traces which data makes it infeasible.
+   :keywords: infeasible, warehouse location, tracing, debugging, logging, example project
 
 Direct download AIMMS Project :download:`CWL.zip <model/CWL.zip>`
 

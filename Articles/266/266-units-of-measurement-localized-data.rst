@@ -2,8 +2,8 @@ Localize Units of Measurement per User
 ========================================
 
 .. meta::
-   :description: Explains how to localize numeric data display per user in AIMMS by linking units of measurement to conventions for Imperial and Metric systems.
-   :keywords: units of measurement, convention, localization, Imperial, Metric, SI_Length, AllConventions, unit conversion, GUI, data display
+   :description: Show each user their own units of measurement, like metric or imperial, with unit conventions, while the model computes in one base unit.
+   :keywords: units of measurement, convention, localization, metric, imperial, unit conversion
 
 
 Optimization applications deal with numeric data. We find it easier to interpret when represented by

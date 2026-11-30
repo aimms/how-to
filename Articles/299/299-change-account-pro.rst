@@ -1,8 +1,8 @@
 Change AIMMS PRO On-Premise Service Account
 =====================================================
 .. meta::
-   :description: Explains how to change the Windows service account used by AIMMS PRO On-Premise so that AIMMS jobs run under a different user account.
-   :keywords: AIMMS PRO, service account, Windows Services, PRO On-Premise, SYSTEM account, job execution, Log On tab
+   :description: Run the aimms PRO On-Premise service and its jobs under another Windows account, so jobs can reach the resources of that account.
+   :keywords: aimms PRO, service account, Windows account, PRO jobs, permissions, on-premise
 
 
 By running a process using a particular account, you can access resources particular to that account. AIMMS jobs are started on the PRO service using the same account that the PRO service is running on. To specify a different account for AIMMS jobs, we need to run the PRO service on the new account. 

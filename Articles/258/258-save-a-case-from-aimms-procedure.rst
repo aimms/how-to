@@ -2,8 +2,8 @@ Save a Case from an AIMMS Procedure
 ====================================
 
 .. meta::
-   :description: Explains how to programmatically save an AIMMS case file from within a procedure using CaseFileSave for automated scenario management.
-   :keywords: case management, CaseFileSave, procedure, AllIdentifiers, scenario, data file, automation, case functions, DirectoryCreate
+   :description: Save a case from a procedure, for example one case per scenario, with the CaseFileSave function instead of saving by hand.
+   :keywords: save case, CaseFileSave, scenarios, case management, procedure, data management
 
 It can be convenient to save a case from within a procedure. 
 

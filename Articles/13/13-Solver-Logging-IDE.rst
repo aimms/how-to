@@ -2,8 +2,8 @@ Retrieve Solver Log Files in AIMMS Developer
 ==============================================
 
 .. meta::
-   :description: Shows how to configure solver log files in AIMMS Developer for LP, MIP, and NLP problems across solvers including CPLEX, Gurobi, CBC, and BARON.
-   :keywords: solver log, solver listing messages, CPLEX, Gurobi, CBC, BARON, CONOPT, MIP display, log file, AIMMS IDE
+   :description: Get detailed solver log files in aimms Developer for LP, MIP and NLP solves with CPLEX, Gurobi and other solvers, and read what they say.
+   :keywords: solver log, log file, solver listing, CPLEX, Gurobi, debugging, aimms Developer
 
 
 Solvers can share information about the solution process up to a very detailed level.

@@ -4,8 +4,8 @@ Create Email Templates
 ========================
 
 .. meta::
-   :description: Shows how to create HTML and plain-text email templates with inline images and placeholders for use with the AIMMS Email Client Library.
-   :keywords: email template, HTML template, Email Client Library, placeholder, MS Word, image attachment, cid reference, TXT template
+   :description: Create HTML and plain-text email templates with placeholders and inline images, filled with data from your project by the Email Client Library.
+   :keywords: email template, HTML email, placeholders, inline images, Email Client Library, send email
 
 
 The Email Client library supports the use of template files in HTML and TXT formats. You can set up templates with placeholders to be replaced by values from identifiers in your AIMMS project. 

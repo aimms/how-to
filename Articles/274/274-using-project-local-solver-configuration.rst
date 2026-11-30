@@ -2,8 +2,8 @@ Create Local Solver Configuration
 ===============================================
 
 .. meta::
-   :description: Explains how to create a project-local solver configuration file in AIMMS to override global solver settings for a specific project.
-   :keywords: solver configuration, solvers.slv, local solver, CurrentSolver, project settings, solver version, Export, LP, MIP, CPLEX
+   :description: Give one project its own list of solvers and solver versions with a project-local solver configuration, without changing other projects.
+   :keywords: solver configuration, local solver, solvers, solver version, project settings, aimms IDE
 
 
 Normally, the list of solvers available via the solver configuration

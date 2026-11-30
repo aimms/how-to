@@ -6,8 +6,8 @@ Chance Constraints
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Maximizes portfolio value-at-risk under uncertain asset returns using robust optimization safe approximations of chance constraints with Ball, Box, and Budgeted uncertainty sets.
-   :keywords: portfolio selection, chance constraints, robust optimization, safe approximation, value-at-risk, uncertainty set, Robust Counterpart, probability distribution
+   :description: Example project: a portfolio selection model with uncertain returns, where a chance constraint limits the risk of a loss.
+   :keywords: example project, chance constraints, robust optimization, portfolio, uncertainty, risk
 
 Direct download AIMMS Project :download:`Chance Constraints.zip <model/Chance Constraints.zip>`
 

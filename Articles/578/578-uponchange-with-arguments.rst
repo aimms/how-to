@@ -2,8 +2,8 @@ Uponchange with Arguments
 =========================
 
 .. meta::
-   :description: Illustrates how to use the WebUI uponchange annotation with hasChanged and oldValue arguments to detect and report multi-cell edits and perform consistency checks.
-   :keywords: uponchange, WebUI, annotation, hasChanged, oldValue, block editing, consistency check, identifier property, FormatString
+   :description: Use the uponchange annotation with arguments in WebUI, to check every changed value, also when users edit many cells at once.
+   :keywords: WebUI, uponchange, annotations, arguments, data validation, block editing
 
 This article illustrates how to use ``uponchange`` annotation with arguments. This can be beneficial when there are block-editing and consistency check per value. 
 

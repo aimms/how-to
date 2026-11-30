@@ -2,8 +2,8 @@
 ====================================
 
 .. meta::
-   :description: Explains how to prepare, publish, and configure access rights for an AIMMS application on AIMMS Cloud using DelegateToServer and the aimmspack format.
-   :keywords: AIMMS Cloud, deploy, DelegateToServer, aimmspack, publish, solver session, data session, WebUI, PRO On-Premise
+   :description: Publish your aimms application on aimms Cloud so colleagues can use it in a browser, without installing aimms or a license.
+   :keywords: deploy app, publish, aimms Cloud, aimmspack, end users, browser
 
 
 Introduction

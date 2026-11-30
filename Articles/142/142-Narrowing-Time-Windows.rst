@@ -2,8 +2,8 @@
 ===========================================
 
 .. meta::
-   :description: Illustrates how to model job scheduling with narrowing time windows and change-over times in AIMMS using Activity and sequential Resource identifiers.
-   :keywords: scheduling, Activity identifier, Resource identifier, time window, change-over time, CP Optimizer, Gantt chart, sequential resource, makespan
+   :description: Schedule jobs with narrower time windows for smaller jobs and change-over times between them, using aimms activities and resources.
+   :keywords: scheduling, time window, change-over, activity, resource, constraint programming
 
 
 The purpose of this example is to illustrate a few features of the AIMMS identifier types ACTIVITIES and RESOURCES.

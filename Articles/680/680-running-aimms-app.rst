@@ -2,8 +2,8 @@ Orchestrating Contract Allocation AIMMS App from Python
 ==========================================================
 
 .. meta::
-   :keywords: aimmspy, Python-Bridge, headless optimization, pandas, Contract Allocation, multi_assign, multi_data, ExcelWriter, data pipeline, solver
-   :description: Shows how to orchestrate a headless AIMMS Contract Allocation optimization from Python using aimmspy — passing Excel input data, calling MainExecution, and writing results back to Excel.
+   :description: Run the Contract Allocation aimms app from a Python script with the Python Bridge, as a headless optimization step in a data pipeline.
+   :keywords: Python Bridge, aimmspy, headless, Python, data pipeline, contract allocation
 
 This guide shows you how to use the AIMMS Python-Bridge to control an AIMMS application from a Python script. 
 This approach is ideal for running an AIMMS model as a "headless" optimization service within a larger data pipeline.

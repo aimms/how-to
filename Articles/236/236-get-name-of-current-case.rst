@@ -2,8 +2,8 @@ Get Name of an AIMMS Case
 ===============================
 
 .. meta::
-   :description: Explains how to retrieve the name of the current or any AIMMS case using the CaseFileURL function and the AllCases predefined set.
-   :keywords: case management, CaseFileURL, AllCases, CurrentCase, data management, case name, case-related functions, element parameter
+   :description: Get the name of the current case, or any case in AllCases, with the case functions of aimms, for example to show it on a page.
+   :keywords: case name, current case, AllCases, case functions, case management, data management
 
 This article explains how to get the name of the current case, or more generally, any case denoted by an element in the predefined set :any:`AllCases`. You can use the case-related AIMMS functions to achieve this.
 

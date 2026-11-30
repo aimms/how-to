@@ -4,8 +4,8 @@ Sharing is rewarding
 ===========================
 
 .. meta::
-   :description: Shows how to share files between AIMMS application users via PRO Storage by constructing authorization strings based on user group entities.
-   :keywords: PRO Storage, file sharing, authorization string, guipro::PopulateEntitySets, user group, SaveFileToCentralStorage, AIMMS Cloud, access control
+   :description: Share results between users of an aimms app through a shared folder in PRO Storage, with the authorization string and a folder structure.
+   :keywords: share files, PRO Storage, authorization, shared folder, aimms Cloud, collaboration
 
 .. sidebar:: Sharing ideas
 

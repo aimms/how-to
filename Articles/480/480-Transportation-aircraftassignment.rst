@@ -2,8 +2,8 @@ Transportation: Aircraft Assignment
 ====================================
 
 .. meta::
-   :description: Maximizes profit from allocating aircraft to flight routes using a linear programming formulation based on Dantzig's classical transportation model.
-   :keywords: aircraft assignment, LP, linear programming, transportation, profit maximization, Dantzig
+   :description: Example project (older technology): assign aircraft types to routes to maximize profit within the available fleet, as a small LP.
+   :keywords: example project, aircraft assignment, fleet assignment, airline, LP, transportation
 
 .. warning::
    This article references outdated technology and is provided for historical purposes only. 

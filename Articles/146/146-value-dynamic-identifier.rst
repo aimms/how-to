@@ -2,8 +2,8 @@ Retrieve Value of Dynamic Identifier
 ====================================
 
 .. meta::
-   :description: Shows how to use AIMMS Model Edit Functions to dereference an element parameter pointing to AllIdentifiers and retrieve the value of the referenced identifier at runtime.
-   :keywords: Model Edit Functions, AllIdentifiers, element parameter, runtime library, me::CreateLibrary, apply statement, ScalarValue, dynamic identifier
+   :description: Get the value of the identifier that an element parameter points to, by dereferencing it with the aimms Model Edit Functions.
+   :keywords: Model Edit Functions, element parameter, AllIdentifiers, dereference, dynamic identifier, runtime
 
 With the addition of :doc:`model-handling/model-edit-functions/index` (MEF), a lot of things that were previously impossible to do with AIMMS became possible.
 

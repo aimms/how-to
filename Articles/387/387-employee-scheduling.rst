@@ -2,8 +2,8 @@ Employee Scheduling
 ==========================
 
 .. meta::
-   :keywords: employee scheduling, assignment problem, MIP, Mixed Integer Programming, SQLite, WebUI, Gantt chart, combination chart, CSS annotations, ODBC
-   :description: Illustrates an optimal employee scheduling model for a restaurant chain, using MIP, SQLite database integration, and a WebUI with Gantt chart visualization.
+   :description: Example project: assign employees with different skills to a chain of restaurants at the lowest cost, taking a shortage of skilled staff into account.
+   :keywords: example project, employee scheduling, staff assignment, skills, MIP, WebUI
 
 .. image:: https://img.shields.io/badge/Zip-white?style=for-the-badge&logo=github&labelColor=000081&color=1847c9
    :target: https://github.com/aimms/employee-scheduling/releases/latest/download/employee-scheduling.zip

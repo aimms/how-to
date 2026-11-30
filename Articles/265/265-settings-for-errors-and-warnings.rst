@@ -2,9 +2,8 @@ Customize Settings for Errors and Warnings
 ===========================================
 
 .. meta::
-   :description: Explains how to configure error and warning settings in AIMMS using project options, including Common Warning Default and Strict Warning Default values.
-   :keywords: error handling, warning settings, Project Options, Common Warning Default, Strict Warning Default, Warning Collect, deployment mode, option values
-   
+   :description: Control which errors and warnings aimms reports and how strictly, with the options for each warning, plus tips for writing cleaner models.
+   :keywords: errors, warnings, options, strict mode, error settings, aimms language, model quality
 
 This article explains how you can control errors and warnings within AIMMS. We'll include some useful tips to create better models.
 

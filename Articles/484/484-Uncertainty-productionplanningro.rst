@@ -6,8 +6,8 @@ Uncertainty: Production Planning - Robust Optimization
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Maximizes profit for a two-drug production plan under uncertain active agent yields from raw materials using robust optimization techniques.
-   :keywords: Uncertain data, robust optimization, LP, production planning, uncertainty, Ben-Tal, Nemirovski
+   :description: Example project: plan drug production from raw materials with uncertain content of the active agent, using robust optimization.
+   :keywords: example project, robust optimization, production planning, uncertainty, LP, pharmaceuticals
 
 Direct download AIMMS Project :download:`ProductionPlanningRO.zip <model/ProductionPlanningRO.zip>`
 

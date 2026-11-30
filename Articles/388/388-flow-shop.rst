@@ -6,8 +6,8 @@ Flow Shop
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Minimizes makespan for a flow shop scheduling problem using a MIP model with start-value initialization and parallel asynchronous solver sessions on multi-core machines.
-   :keywords: flow shop, makespan minimization, MIP model, GMP, AsynchronousExecute, CallBackNewIncumbent, Gantt chart, parallel solver sessions, Rest API
+   :description: Example project: schedule jobs on machines in the same order for every job so that all jobs finish as early as possible (flow shop).
+   :keywords: example project, flow shop, scheduling, makespan, Gantt chart, MIP
 
 
 Direct download AIMMS Project :download:`Flow Shop.zip <model/Flow Shop.zip>`

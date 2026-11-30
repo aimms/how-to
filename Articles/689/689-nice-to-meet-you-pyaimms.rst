@@ -12,8 +12,8 @@ Nice to Meet You ``pyaimms`` from Python-Bridge
 .. image:: https://img.shields.io/badge/pyaimms-26.1.2.1-white?style=for-the-badge&labelColor=009B00&color=00D400
 
 .. meta::
-   :description: Demonstrates how to configure the Python-Bridge in AIMMS, manage dependencies with uv, and exchange multi-dimensional data using aimmspy and Polars.
-   :keywords: Python-Bridge, AIMMS, pyaimms, aimmspy, uv, Polars, DataFrame, data exchange, pyproject.toml, matrix transpose
+   :description: Call Python code from aimms with the Python Bridge: configure it, manage dependencies and pass multidimensional data, shown on a transpose.
+   :keywords: pyaimms, Python Bridge, Python, data exchange, dependencies, integration
 
 The Python-Bridge allows AIMMS applications to call Python code and exchange data with Python libraries.
 This how-to demonstrates a clean integration pattern: **how to configure the bridge, manage dependencies, and 

@@ -6,8 +6,8 @@ Lot Sizing: Single level big bucket
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Solves a single-level big-bucket lot-sizing MIP where each production period carries setup or changeover costs that reduce available capacity.
-   :keywords: lot sizing, single level, big bucket, MIP, production planning, setup cost, machine changeover
+   :description: Example project: plan production lot sizes for several items on one level with big time buckets, setup costs and capacity, as a MIP.
+   :keywords: example project, lot sizing, big bucket, production planning, setup costs, MIP
 
 Direct download AIMMS Project :download:`SingleLevelBigBucket.zip <model/SingleLevelBigBucket.zip>`
 

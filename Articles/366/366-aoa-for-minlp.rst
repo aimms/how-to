@@ -2,8 +2,8 @@ AIMMS Outer Approximation Algorithm for MINLP (using GMP functionality)
 ==========================================================================
 
 .. meta::
-   :description: Explains the GMP-based Outer Approximation algorithm for solving MINLP problems in AIMMS, including nonlinear presolver integration and multi-start combination.
-   :keywords: outer approximation, MINLP, GMP, AOA, nonlinear presolver, multi-start, CPLEX, CONOPT, mixed integer nonlinear programming, GMPOuterApproximation
+   :description: Solve MINLP problems with the GMP version of the aimms Outer Approximation algorithm, combined with the nonlinear presolver and multistart.
+   :keywords: AOA, outer approximation, MINLP, GMP, multistart, nonlinear presolve, whitepaper
 
 **Author:** Marcel Hunting. 
 

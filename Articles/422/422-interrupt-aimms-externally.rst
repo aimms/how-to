@@ -6,8 +6,8 @@ Interrupt AIMMS Externally
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :keywords: AIMMSCOM, AIMMS API, external interrupt, programmatic control, session interruption
-   :description: Demonstrates how an external application can interrupt a running AIMMS or AIMMSCOM session without user-interface access using an interrupt executable.
+   :description: Example project: interrupt a running aimms session from outside aimms, when it runs without a user interface and CTRL+Shift+S is not available.
+   :keywords: example project, interrupt, external control, aimms API, AIMMSCOM, automation
 
 Direct download AIMMS Project :download:`Interrupt AIMMS Externally.zip <model/Interrupt AIMMS Externally.zip>`
 

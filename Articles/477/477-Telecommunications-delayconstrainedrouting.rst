@@ -28,6 +28,6 @@ programs featuring "on/off" constraints, Computational Optimization and
 Applications 52(2) (2012), pp. 537-558
 
 .. meta::
-   :description: Solves the Delay-Constrained Routing Problem as a MINLP using the AIMMS Outer Approximation algorithm to minimize routing cost subject to per-service delay guarantees.
-   :keywords: Outer Approximation, GMP-AOA, convex, lazy constraint callback, MINLP, telecommunications, delay-constrained routing
+   :description: Example project (older technology): route traffic through a telecommunication network within delay limits, as a small MINLP.
+   :keywords: example project, delay constrained routing, telecommunication, MINLP, network, routing
 

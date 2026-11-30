@@ -1,8 +1,8 @@
 Model a Rounded Variable
 =======================================
 .. meta::
-   :description: Demonstrates how to model a variable that must round to the nearest integer in a mixed integer program using auxiliary variables and constraints.
-   :keywords: rounding, integer variable, mixed integer programming, auxiliary variable, Round function, linearization, MIP modeling, Floor, Ceil
+   :description: Model a variable that must equal the rounded value of another variable or parameter, with constraints, since Round is not allowed in a MIP.
+   :keywords: rounding, round, integer variable, MIP, constraint, modeling trick
 
 There might be cases where you need to model a variable ``var1`` as the closest integer to another variable or parameter ``value``. Essentially, a constraint like
 

@@ -2,8 +2,8 @@ Multi timezone applications
 ============================
 
 .. meta::
-   :description: Demonstrates building a multi-timezone rostering application covering UTC model conventions, ODBC and Excel data exchange, and WebUI timezone selector.
-   :keywords: timezone, UTC, Convention, TimeSlotToString, webui::DisplayTimeZone, AimmsXLLibrary, rostering, calendar, Gantt chart, daylight saving
+   :description: Plan across offices in different time zones: choose the time zone of each timestamp and convert them in your aimms application.
+   :keywords: time zones, timestamps, calendar, multi-timezone, international, time conversion
 
 International organizations have offices around the world. 
 Staff from multiple offices may be cooperating to create operational plans.

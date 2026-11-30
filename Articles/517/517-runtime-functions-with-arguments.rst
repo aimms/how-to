@@ -2,8 +2,8 @@ Runtime Functions with Arguments
 ==================================
 
 .. meta::
-   :description: Shows how to add local arguments to AIMMS runtime library functions by creating a global declaration section and moving it under the function using me::Move.
-   :keywords: runtime library, me::Move, model edit functions, AllIdentifiers, local identifiers, function arguments, APPLY operator, runtime compilation
+   :description: Create runtime functions and procedures with arguments in aimms, although the Model Edit Functions work on global identifiers.
+   :keywords: runtime library, Model Edit Functions, arguments, runtime procedures, local identifiers, metaprogramming
 
 On the one hand AIMMS functions and procedures use local identifiers to hold the values of the arguments.
 

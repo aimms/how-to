@@ -33,7 +33,7 @@ Bosch, R.A., Mindsharpener - Monochromatic Squares, OPTIMA Newsletter 71 (2004),
 Mathematical Optimization Society, pp. 6-7
 
 .. meta::
-   :description: Demonstrates three approaches to extract multiple MIP solutions for the dice design problem: incumbent callback, solution pool, and iterative re-solve with forbidden solutions.
-   :keywords: Multiple solutions, Incumbent callback, Solution pool, GMP, MIP, CPLEX, Gurobi, ODH-CPLEX
+   :description: Example project (older technology): design dice that beat each other in a cycle and get several solutions from the solver, as a small MIP.
+   :keywords: example project, dice problem, multiple solutions, solution pool, MIP, puzzle
 
 

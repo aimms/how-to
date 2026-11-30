@@ -6,8 +6,8 @@ Location: Capacitated warehouse location
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Locates a set of warehouses to service customers at minimum cost, subject to capacity constraints on total demand served per warehouse, formulated as a small MIP.
-   :keywords: capacitated warehouse location, MIP, facility location, demand constraints, cost minimization, OR-Library
+   :description: Example project: choose which warehouses to open to serve all customers at minimal cost, within the capacity of each warehouse.
+   :keywords: example project, warehouse location, facility location, capacitated, MIP, supply chain
 
 Direct download AIMMS Project :download:`CapacitatedWarehouseLocation.zip <model/CapacitatedWarehouseLocation.zip>`
 

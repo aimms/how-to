@@ -2,8 +2,8 @@ Create Responding Applications
 ===============================
 
 .. meta::
-   :description: Explains how to design a responding AIMMS application that keeps the user interface interactive during long-running optimization solver sessions on AIMMS Cloud.
-   :keywords: responding application, data session, solver session, AIMMS Cloud, DelegateToServer, veil, WebUI, progress information, PRO
+   :description: Keep your aimms app responsive while a long optimization runs, with a data session for the user and a separate solver session in the background.
+   :keywords: responsive app, data session, solver session, background solve, aimms Cloud, user experience
 
 Applications for decision support have two characteristics:
 

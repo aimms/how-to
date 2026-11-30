@@ -4,6 +4,6 @@ deprecated
 ==========
 
 .. meta::
-   :description: Indicates that this article on AIMMS PRO usage statistics has been deprecated and is no longer maintained.
-   :keywords: AIMMS PRO, usage statistics, deprecated
+   :description: This article on aimms PRO usage statistics is deprecated and no longer maintained; the information in it no longer applies.
+   :keywords: aimms PRO, usage statistics, deprecated, statistics, aimms Cloud
 

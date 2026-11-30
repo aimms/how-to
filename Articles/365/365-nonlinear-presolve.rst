@@ -2,8 +2,8 @@ Nonlinear Presolve Algorithm in AIMMS
 ========================================
 
 .. meta::
-   :description: Describes the AIMMS nonlinear presolve algorithm, covering bound tightening using linear and nonlinear constraints, doubleton removal, and infeasibility detection.
-   :keywords: nonlinear presolve, bound tightening, NLP, MINLP, expression tree, doubleton, infeasibility analysis, feasibility-based bounds, CONOPT, BARON
+   :description: How the aimms presolve algorithm for nonlinear problems works: removing rows and variables and tightening bounds, also through nonlinear terms.
+   :keywords: nonlinear presolve, presolve, NLP, bound tightening, nonlinear optimization, whitepaper
 
 **Author:** Marcel Hunting. 
 

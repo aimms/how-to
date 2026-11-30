@@ -2,8 +2,8 @@
 ===============================
 
 .. meta::
-   :description: Explains how to keep the AIMMS WebUI session active and interactive while a solve procedure runs in the background by removing the veil.
-   :keywords: WebUI, veil, DelegateToServer, waitForCompletion, AIMMS Cloud, background solve, solver session, interactive UI, flowshop
+   :description: Keep a WebUI page usable while a long solve runs in the background on aimms Cloud, instead of the default gray veil over the page.
+   :keywords: WebUI, veil, background solve, aimms Cloud, solver session, user experience
 
 Introduction
 ------------

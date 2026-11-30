@@ -6,8 +6,8 @@ Engineering: Robot arm
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Minimizes the travel time of a robot arm moving between two points by solving a medium-scale NLP optimal control problem over the arm's trajectory.
-   :keywords: robot arm, NLP, time minimization, optimal control, trajectory optimization, robotics, nonlinear programming
+   :description: Example project: minimize the time a robot arm needs to move between two points, an optimal control problem solved as an NLP.
+   :keywords: example project, robot arm, optimal control, NLP, COPS, engineering
 
 Direct download AIMMS Project :download:`RobotArm.zip <model/RobotArm.zip>`
 

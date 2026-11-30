@@ -5,8 +5,8 @@
 Retrieve Geographic Data with Google Maps API
 ===============================================
 .. meta::
-   :description: Shows how to use the Google Maps Distance Matrix API with the AIMMS HTTP Client Library to retrieve distances and travel times between locations.
-   :keywords: Google Maps API, Distance Matrix, HTTP Client Library, XML mapping, geographic data, REST API, web::query_format, AXM
+   :description: Get distances and travel times between locations from the Google Maps Distance Matrix API with the aimms HTTP Client Library.
+   :keywords: Google Maps API, Distance Matrix, HTTP Client Library, distances, travel time, geographic data
 
 In this article, we will learn how to use the HTTP Library to obtain distance data from a Google Maps API. 
 

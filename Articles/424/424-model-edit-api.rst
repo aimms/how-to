@@ -6,8 +6,8 @@ Model Edit API
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :keywords: Model Edit functions, AIMMS API, C++, runtime libraries, transport model, external program
-   :description: Demonstrates building and solving an AIMMS transport model programmatically from a C++ executable using AIMMS API Model Edit functions and runtime library import.
+   :description: Example project: build and solve an aimms transport model from an external program with the Model Edit Functions of the aimms API.
+   :keywords: example project, Model Edit Functions, aimms API, external program, runtime model, transport model
 
 Direct download AIMMS Project :download:`Model Edit API.zip <model/Model Edit API.zip>`
 

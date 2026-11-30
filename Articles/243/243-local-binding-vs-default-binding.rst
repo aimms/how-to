@@ -2,8 +2,8 @@ Local Binding vs. Default Binding
 ====================================
 
 .. meta::
-   :description: Compares local binding and default binding for indices in AIMMS and explains how each affects element ordering functions such as ord.
-   :keywords: index binding, local binding, default binding, ord function, subset, RootSet, index ordering, for statement, iterative operator, AIMMS language
+   :description: The difference between local and default index binding in aimms, and how (i in s) and (i | i in s) evaluate in your expressions.
+   :keywords: index binding, local binding, default binding, index, subset, aimms language
 
 .. image:: images/rootSetSubset.png
 

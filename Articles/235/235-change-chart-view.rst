@@ -5,9 +5,9 @@
 Change Views of 2D Charts in a WinUI Page
 ============================================
 
- .. meta::
-   :description: Describes the mouse shortcuts available to end users for scaling, moving, zooming, rotating, and resetting 2D chart views in WinUI.
-   :keywords: WinUI, 2D chart, zoom, scale, move, rotate, reset, chart view, end user, mouse shortcut
+.. meta::
+   :description: The mouse shortcuts end users have to zoom, move and reset the view of 2D charts on a WinUI page, an older technology kept for reference.
+   :keywords: WinUI, 2D chart, zoom, chart view, mouse shortcuts, charts
 
 The end user of a WinUI app can change the view of 2D charts (e.g. scaling or moving). This article describes the view options and shortcuts available.
 

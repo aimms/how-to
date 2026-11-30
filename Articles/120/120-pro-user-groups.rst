@@ -2,8 +2,8 @@ Create PRO User Groups for Role-Based Access
 =============================================
 
 .. meta::
-    :description: Demonstrates how to implement role-based access control in AIMMS Cloud apps by creating user groups and restricting data visibility per group membership.
-    :keywords: user groups, role-based access control, AIMMS Cloud, AimmsPROLibrary, GetCurrentUserInfo, AllPublicIdentifiers, CurrentInputs, authorization
+    :description: Control who sees what in an aimms Cloud app: create user groups and restrict data and pages by role, using the PRO system library.
+    :keywords: user groups, role-based access, authorization, aimms Cloud, aimms PRO, security, users
 
 In this article, we explore how you can authorize access to information within your AIMMS application by creating and managing **user groups**.
 

@@ -2,8 +2,8 @@ Modeling styles for using reference elements
 ==============================================================
 
 .. meta::
-   :description: Compares three reference element modeling styles for composite objects across clarity, flexibility, and execution efficiency, concluding that the multiple element parameter style performs best.
-   :keywords: composite objects, reference element, modeling style, element parameter, binary parameter, execution efficiency, stock balance, arc, AIMMS language
+   :description: Compare modeling styles for the reference element approach to composite objects, and choose the one that fits your aimms model.
+   :keywords: reference elements, composite objects, modeling style, element parameters, sets, best practices
 
 This is a companion article to :doc:`../526/526-modeling-composite-objects`.
 That article and other companion articles show the advantages of the reference element approach.

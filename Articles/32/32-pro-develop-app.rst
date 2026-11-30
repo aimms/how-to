@@ -2,8 +2,8 @@ Develop Multi-Platform Applications
 ====================================
 
 .. meta::
-   :description: Explains how to develop AIMMS applications that work seamlessly on both the AIMMS IDE and AIMMS Cloud using PRO endpoint detection.
-   :keywords: AIMMS PRO, ProjectDeveloperMode, GetPROEndPoint, DelegateToServer, development, deployment, AIMMS Cloud, multi-platform
+   :description: Keep developing an app you published on aimms Cloud or aimms PRO, and test it from the aimms IDE without the PRO dialog every time.
+   :keywords: develop app, aimms PRO, aimms Cloud, testing, aimms IDE, published app
 
 
 After publishing an app on the AIMMS PRO On-Premise or AIMMS Cloud, it is common to continue development of that application for updates using the AIMMS IDE. 

@@ -2,8 +2,8 @@ Traveling Salesman
 ======================
 
 .. meta::
-   :description: Solves the Traveling Salesman Problem using a 2-opt heuristic and a MIP model with lazy subtour elimination constraints, integrating geocoding via a REST API.
-   :keywords: traveling salesman problem, 2-opt heuristic, subtour elimination, lazy constraint callback, GMP, DEX, REST API, Haversine formula, ScheduleAt, MIP
+   :description: Example project: find the shortest route through a set of locations (TSP), with distances from a web API and several ways to solve it.
+   :keywords: example project, traveling salesman, TSP, routing, DEX, HTTP Client Library
 
 .. image:: https://img.shields.io/badge/Zip-white?style=for-the-badge&logo=github&labelColor=000081&color=1847c9
    :target: https://github.com/aimms/traveling-salesman/releases/latest/download/traveling-salesman.zip

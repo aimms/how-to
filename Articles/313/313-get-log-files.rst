@@ -2,8 +2,8 @@ Get Log Files
 ========================================================================
 
 .. meta::
-   :description: Explains where to find AIMMS log files for the IDE, deployed PRO applications, browser sessions, and the license server for troubleshooting purposes.
-   :keywords: log files, troubleshooting, AIMMS PRO, session log, browser console, license server, messages.log, aimms.err, log management
+   :description: Where to find the log files of the aimms IDE, aimms PRO and aimms Cloud when something goes wrong, and what each one tells you.
+   :keywords: log files, logging, aimms IDE, aimms PRO, troubleshooting, support
 
 Things don't always go according to plan. 
 Sometimes the log files can answer **What happened?** 

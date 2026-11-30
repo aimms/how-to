@@ -6,8 +6,8 @@ Distributions
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Visualizes Pareto, Lognormal, Weibull, and Gamma distributions using density, cumulative, and inverse cumulative operators, and fits shape parameters to an Extreme Value approximation.
-   :keywords: probability distribution, Pareto, Lognormal, Weibull, Gamma, extreme value approximation, distribution operators, skewness, kurtosis, 2D chart
+   :description: Example project: the Pareto, lognormal, Weibull and gamma distributions and their density, cumulative and inverse cumulative operators.
+   :keywords: example project, distributions, Pareto, lognormal, Weibull, gamma, statistics
 
 Direct download AIMMS Project :download:`Distributions.zip <model/Distributions.zip>`
 

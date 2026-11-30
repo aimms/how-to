@@ -2,8 +2,8 @@
 ==========================================
 
 .. meta::
-   :description: Introduces Generated Mathematical Programs (GMP) in AIMMS, showing how to transition from the solve statement to GMP functions for advanced control over the solver.
-   :keywords: GMP, Generated Mathematical Program, GMP::Instance::Generate, GMP::Instance::Solve, solver session, AllGeneratedMathematicalPrograms, mathematical program, AIMMS optimization
+   :description: Move from the solve statement to Generated Mathematical Programs (GMP) for full control over generating, changing and solving models in aimms.
+   :keywords: GMP, generated mathematical program, solve statement, math program, solver control, algorithms
 
 
 In the simplest form solving a Mathematical Program identifier is done by using the intrinsic :ref:`solve statement <solve>` of AIMMS:

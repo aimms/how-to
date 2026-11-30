@@ -2,8 +2,8 @@ Handle errors and warnings
 ===========================
 
 .. meta::
-   :description: Explains how to implement error handling in AIMMS using block-onerror constructs to catch runtime errors and display custom messages to users.
-   :keywords: error handling, onerror, errh module, MarkAsHandled, PendingErrors, block statement, runtime error, warning, exception handling
+   :description: Catch errors and warnings in your aimms procedures, raise your own messages, and show end users errors they can understand and fix.
+   :keywords: error handling, warnings, block onerror, raise error, runtime errors, aimms language
 
 Errors in AIMMS
 ------------------

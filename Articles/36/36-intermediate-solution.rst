@@ -3,8 +3,8 @@ Show Intermediate Solutions
 ===============================
 
 .. meta::
-   :description: Shows how to retrieve and display intermediate incumbent solutions from a solver session to a WebUI data session using PRO storage and case files.
-   :keywords: intermediate solution, incumbent callback, solver session, DelegateToClient, AIMMS PRO, case file, WebUI, CallbackNewIncumbent, MIP
+   :description: Show intermediate results of a long solver session to the end user as soon as they are available, for example after each subproblem.
+   :keywords: intermediate solutions, solver session, callbacks, aimms Cloud, WebUI, progress
 
 
 .. todo  Work the following comments.

@@ -2,8 +2,8 @@
 ====================================
 
 .. meta::
-   :description: Explains how AIMMS handles lead and lag operations on set indices, including behavior when referencing the element after the last in a finite set.
-   :keywords: lead operator, lag operator, cyclic set, empty element, index domain condition, stock balance constraint, set ordering, AIMMS language
+   :description: How aimms evaluates lead and lag references such as t+1 on the last element of a set, and what that means for stock balance constraints.
+   :keywords: lead, lag, element after last, index arithmetic, stock balance, aimms language
 
       .. note::
 

@@ -2,8 +2,8 @@ Adapt Model when Linked Database Table is Modified
 ======================================================
 
 .. meta::
-   :description: Shows how to adapt an AIMMS model when columns are added to a linked ODBC database table, covering derived and key column scenarios.
-   :keywords: ODBC, database table, column mapping, derived column, key column, DatabaseTable, data aggregation, read from table, database integration
+   :description: Adapt your aimms model when columns are added to a database table it reads, so the database table identifier and its mapping keep working.
+   :keywords: database table, columns, mapping, ODBC, schema change, data exchange
 
 AIMMS uses ODBC to connect to database tables. 
 When database table columns are linked to AIMMS identifiers, adding columns to the table may require you to adapt the model.

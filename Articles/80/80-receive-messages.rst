@@ -2,8 +2,8 @@ Send and Receive Messages
 ==============================
 
 .. meta::
-   :description: Explains how to create an AIMMS PRO messaging queue in a WebUI data session and have multiple solver sessions post progress messages to it for real-time monitoring.
-   :keywords: PRO messaging, queue, pro::messaging::CreateQueue, AddQueueToConnection, solver session, data session, WebUI, AIMMS Cloud, inter-session communication
+   :description: Send and receive messages between data and solver sessions on aimms Cloud with queues: create a queue, listen to it and pass its name.
+   :keywords: messages, queues, solver session, data session, aimms Cloud, PRO library
 
 .. https://gitlab.aimms.com/Chris/aimms-how-to/issues/80
 .. Nirvana project 0006

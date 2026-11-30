@@ -2,8 +2,8 @@ Overview: Deprecation of Compound Sets
 ========================================
 
 .. meta::
-   :description: Explains the rationale, definition, and deprecation timeline for compound sets in AIMMS and the recommended replacement using set mappings.
-   :keywords: compound sets, deprecation, set mapping, relation, Cartesian product, WebUI, Datalink, CDM, AIMMS 4.56
+   :description: Why aimms deprecated compound sets, what they were, the timeline since 2018 and what replaces them in your models today.
+   :keywords: compound sets, deprecation, set mapping, deprecation timeline, aimms language, migration
 
    
 .. _Section-Announcement:

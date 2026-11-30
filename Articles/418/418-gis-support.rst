@@ -6,8 +6,8 @@ GIS Support
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :keywords: GIS, WMS, WFS, OpenStreetMap, ESRI, GML, Network Object, Arcs, Nodes
-   :description: Demonstrates displaying GIS map layers from WMS, WFS, OpenStreetMap, and ESRI shape files as backgrounds in an AIMMS network object.
+   :description: Example project: show map data from GIS sources in WinUI, such as WMS, WFS, Bing Maps, OpenStreetMap and ESRI shape files.
+   :keywords: example project, GIS, maps, OpenStreetMap, shape files, WinUI
 
 Direct download AIMMS Project :download:`GIS Support.zip <model/GIS Support.zip>`
 

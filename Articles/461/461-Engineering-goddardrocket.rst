@@ -6,8 +6,8 @@ Engineering: Goddard rocket
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Maximizes the final altitude of a vertically launched rocket by optimizing thrust as a control variable given initial mass, fuel mass, and aerodynamic drag characteristics.
-   :keywords: Goddard rocket, NLP, optimal control, thrust optimization, trajectory, drag, fuel mass
+   :description: Example project: maximize the final altitude of a rocket launched straight up, with the thrust as control, a classic NLP from COPS.
+   :keywords: example project, Goddard rocket, optimal control, NLP, COPS, engineering
 
 Direct download AIMMS Project :download:`GoddardRocket.zip <model/GoddardRocket.zip>`
 

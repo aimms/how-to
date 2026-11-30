@@ -2,8 +2,8 @@ Retrieve Solver Log Files in an AIMMS PRO On-Premise Setup
 ============================================================
 
 .. meta::
-   :description: Explains how to retrieve solver log files from an AIMMS PRO solver session by copying them to PRO Storage and downloading them to the user's device.
-   :keywords: solver log, PRO Storage, SaveFileToCentralStorage, Download Widget, solver session, AIMMS PRO, WebUI, RetrieveFileFromCentralStorage
+   :description: Retrieve solver log files from a solver session on aimms PRO by copying them to PRO Storage and downloading them for inspection.
+   :keywords: solver log, aimms PRO, solver session, PRO Storage, log file, debugging
 
 .. note:: 
 

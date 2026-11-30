@@ -2,8 +2,8 @@ Use Alternative MIP Solutions with CPLEX Solution Pool
 ======================================================
 
 .. meta::
-   :description: Demonstrates how to retrieve alternative MIP solutions using the CPLEX solution pool feature and integer elimination rows in AIMMS.
-   :keywords: solution pool, CPLEX, MIP, GMP, K-best solutions, integer elimination, AddIntegerEliminationRows, knapsack, alternative solutions
+   :description: Get the K best solutions of a MIP model with the CPLEX solution pool in aimms, shown step by step on a binary knapsack problem.
+   :keywords: solution pool, CPLEX, alternative solutions, K-best, MIP, knapsack, GMP
 
 In his blog post `K-best Solutions <http://orinanobworld.blogspot.com/2012/04/k-best-solutions.html>`_, Paul Rubin provides some information on how 
 to obtain the **K-best** solutions for a MIP model. 

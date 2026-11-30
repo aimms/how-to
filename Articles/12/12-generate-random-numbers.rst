@@ -1,8 +1,8 @@
 Generate Random Numbers
 ================================
 .. meta::
-	:description: Shows how to populate multidimensional AIMMS parameters with random values using built-in distribution functions such as uniform and ceil.
-	:keywords: random numbers, uniform distribution, distribution functions, multidimensional parameter, ElementRange, knapsack, stochastic, data generation
+	:description: Fill multidimensional parameters with random values using the aimms distribution functions, for test data or to randomize a model's input.
+	:keywords: random numbers, distribution functions, uniform, test data, generate data, aimms language
 
 AIMMS has a number of distribution functions included, in order for you to be able to generate random numbers very efficiently. 
 This capability might be extremely useful when you want to quickly populate a multidimensional parameter. 

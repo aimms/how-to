@@ -9,8 +9,8 @@ AIMMS Excel Library - AXLL
 ==============================
 
 .. meta::
-   :description: Covers reading and writing Excel data from AIMMS using the AimmsXLLibrary — including OpenWorkBook, ReadSet, ReadList, ReadTable, WriteCompositeTable, and WriteTable functions for serverless Excel access.
-   :keywords: AXLL, AimmsXLLibrary, Excel, OpenWorkBook, ReadList, ReadTable, WriteCompositeTable, WriteTable, spreadsheet, AIMMS Cloud
+   :description: Exchange data with Excel files from aimms with the AimmsXLLibrary (AXLL), also on aimms Cloud where Excel is not installed.
+   :keywords: Excel, AXLL, AimmsXLLibrary, spreadsheet, aimms Cloud, data exchange
 
 
 .. Overview

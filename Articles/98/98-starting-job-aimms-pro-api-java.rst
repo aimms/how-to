@@ -3,8 +3,8 @@ Start a Job via PRO API using Java
 
 
 .. meta::
-   :description: Shows how to configure an IntelliJ IDEA Java project using the PRO API to connect to AIMMS Cloud, schedule and monitor jobs, retrieve results, and interact with running AIMMS procedures.
-   :keywords: Java, IntelliJ IDEA, PRO API, AIMMS Cloud, job scheduling, wss endpoint, notifyClientWithResults, notifyClientWithProgress, pom.xml, PRO On-Premise
+   :description: Start a job on aimms Cloud or aimms PRO from a Java program with the aimms PRO API, set up step by step with the JDK and IntelliJ.
+   :keywords: PRO API, Java, JDK, start job, aimms Cloud, aimms PRO
 
 Prerequisites
 -------------

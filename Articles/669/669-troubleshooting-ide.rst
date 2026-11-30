@@ -2,8 +2,8 @@ AIMMS IDE Troubleshooting
 ===========================================
 
 .. meta::
-   :description: Diagnoses and resolves SSL certificate verification failures when AIMMS connects to the Library Repository, with three solutions including Windows updates, IE mode in Edge, and certificate transfer.
-   :keywords: SSL error, certificate verify failed, library repository, RepositoryLibrary, AutoLib, SSLContext, certmgr, Windows certificate, HTTPS, AIMMS IDE
+   :description: Fix SSL errors such as "certificate verify failed" when you open an aimms project, by exporting and importing the missing root certificate.
+   :keywords: SSL error, certificate, aimms IDE, troubleshooting, root certificate, crash
 
 Error: Handling SSL Errors in your AIMMS Project
 -------------------------------------------------

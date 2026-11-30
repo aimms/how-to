@@ -2,8 +2,8 @@ Tips and Tricks Converting a WinUI Application to WebUI
 =======================================================
 
 .. meta::
-   :description: Tips for converting an AIMMS WinUI application to WebUI: convert dialogs that wait for the user, present many messages as structured notifications, report progress in both WinUI and WebUI, and remove the WinUI splash screen and add a logo to the WebUI.
-   :keywords: WinUI to WebUI, AIMMS WebUI, splash screen, startup bitmap, application logo, theming, progress message, DialogProgress, SetProgressMessage, notifications, libUITools
+   :description: Convert the parts of a WinUI application that are not pages, such as dialogs, progress windows and the splash screen, to WebUI.
+   :keywords: WinUI to WebUI, dialogs, progress window, splash screen, migration, tips
 
 Introduction
 ------------

@@ -2,8 +2,8 @@ Reading Slices of Data via ``ExternalBinding`` Mapping Element
 ====================================================================
 
 .. meta::
-   :description: Demonstrates how to use the DEX ExternalBinding mapping element to read slices of JSON data directly into indexed AIMMS parameters, avoiding intermediate scalar variables.
-   :keywords: Data Exchange Library, DEX, ExternalBinding, JSON mapping, dex::ReadFromFile, sliced data, mapping file, SetElementAdd
+   :description: Read data spread over several similar JSON files with DEX, either with extra parameters or with the ExternalBinding mapping element.
+   :keywords: Data Exchange Library, DEX, ExternalBinding, JSON, mapping, data slices
 
 Data is sometimes provided in several, similarly structured, ``.json``  files; for instance as a result of multiple DEX Client requests.
 Each of these ``.json`` files provides a slice of the data to be worked on.

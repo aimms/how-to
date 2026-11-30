@@ -6,8 +6,8 @@ Two Level Decision
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :keywords: Two-level decision, Stackelberg game, environmental economics, tax policy, subsidy, NLP, bilevel optimization, sensitivity analysis
-   :description: Solves a bilevel Stackelberg model where a government sets tax and subsidy levels and companies respond optimally, using NLP to find simultaneous equilibrium policy and company decisions.
+   :description: Example project: the two-level decision problem from the aimms Optimization Modeling book, where a leader anticipates the followers' reaction.
+   :keywords: example project, two-level decision, bilevel, Optimization Modeling book, policy, NLP
 
 Direct download AIMMS Project :download:`Two Level Decision.zip <model/Two Level Decision.zip>`
 

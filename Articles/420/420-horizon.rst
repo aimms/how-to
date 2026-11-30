@@ -6,8 +6,8 @@ Horizon
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :keywords: Horizon, past interval, planning interval, beyond interval, lag operator, lead operator, LP model, Composite table
-   :description: Illustrates how AIMMS horizons are structured into past, planning, and beyond sub-intervals and how lag/lead operators behave across those intervals.
+   :description: Example project: how horizons work in aimms, with a past, a planning and a beyond interval whose lengths you can change on a page.
+   :keywords: example project, horizon, planning interval, time-based modeling, periods, calendar
 
 Direct download AIMMS Project :download:`Horizon.zip <model/Horizon.zip>`
 

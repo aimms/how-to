@@ -2,8 +2,8 @@ SENSAI Skill: Workflow Panel
 ============================
 
 .. meta::
-   :description: The SENSAI skill aimms-workflow-panel replaces the WinUI navigation of a converted AIMMS application by a WebUI workflow panel, built from the page tree.
-   :keywords: SENSAI skill, workflow panel, WorkflowSteps, WorkflowDefinitions, WinUI to WebUI, navigation buttons
+   :description: Use the SENSAI skill aimms-workflow-panel to replace page navigation buttons with a WebUI workflow panel built from your page tree.
+   :keywords: SENSAI, skill, workflow panel, WinUI to WebUI, navigation, WebUI
 
 Introduction
 ------------

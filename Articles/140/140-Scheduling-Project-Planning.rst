@@ -2,8 +2,8 @@
 ========================================
 
 .. meta::
-   :description: Illustrates how to model a bridge construction project in AIMMS using Activity and Resource identifiers from the constraint programming component to minimize makespan.
-   :keywords: scheduling, Activity identifier, Resource identifier, CP Optimizer, constraint programming, makespan, sequential resource, parallel resource, EndBeforeBegin
+   :description: Model a bridge construction project with the aimms activity and resource identifiers, and minimize its makespan with constraint programming.
+   :keywords: project scheduling, activity, resource, makespan, constraint programming, scheduling
 
 
 

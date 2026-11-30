@@ -4,6 +4,6 @@ AIMMS Launcher
 ==================================================
 
 .. meta::
-   :description: Provides a placeholder page for the AIMMS Launcher topic, used as a reference anchor within the AIMMS how-to documentation structure.
-   :keywords: AIMMS Launcher, orphan, placeholder
+   :description: The aimms Launcher opens each aimms project with the aimms version it needs, and lets you manage the versions installed on your computer.
+   :keywords: aimms Launcher, aimms versions, open project, install aimms, version management, desktop
 

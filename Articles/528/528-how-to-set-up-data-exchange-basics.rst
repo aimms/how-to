@@ -1,6 +1,6 @@
 .. meta::
-   :description: Explains how to configure the Data Exchange Library to read JSON data into AIMMS identifiers using auto-generated mapping files and the dex::ReadFromFile function.
-   :keywords: Data Exchange Library, DEX, JSON, mapping file, dex::AddMapping, dex::ReadFromFile, dex::GenerateDatasetMappings, annotations, JSON mapping
+   :description: Connect JSON, XML, CSV or Excel data to your aimms model with the Data Exchange Library (DEX) and a mapping file, step by step.
+   :keywords: Data Exchange Library, DEX, mapping file, JSON, XML, CSV, data exchange
 
 How to Integrate the Data Exchange Library
 ============================================

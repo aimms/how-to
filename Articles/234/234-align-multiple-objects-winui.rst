@@ -7,8 +7,8 @@ Align Objects in WinUI
 ========================
 
 .. meta::
-   :description: Explains how to align, resize, and evenly space multiple page objects in a WinUI AIMMS application using the context menu alignment tools.
-   :keywords: WinUI, alignment, page objects, UI layout, align top, make same width, spread horizontally, developer mode, user interface design
+   :description: Align, size and space objects on a WinUI page evenly with the alignment tools of the page editor, instead of placing them pixel by pixel.
+   :keywords: WinUI, align objects, page objects, layout, buttons, page design
 
 When creating a WinUI page for your AIMMS project you typically want to nicely align the page objects.
 

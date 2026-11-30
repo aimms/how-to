@@ -1,6 +1,10 @@
 Hello World of SENSAI Apps
 ===========================
 
+.. meta::
+   :description: A first session with SENSAI Apps in aimms Developer: connect to SENSAI, open the chat, create and apply a skill and review the changes.
+   :keywords: SENSAI, SENSAI Apps, AI assistant, aimms Developer, skills, getting started
+
 SENSAI Apps brings AI assistance directly into AIMMS Developer, built on top
 of AIMMS's established Operations Research platform. This article walks
 through a first hands-on session: connecting AIMMS Developer to SENSAI,

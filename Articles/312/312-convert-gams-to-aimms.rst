@@ -1,8 +1,8 @@
 Convert a GAMS Model or AIMMS 3 Model to an AIMMS 4 Model
 ==============================================================
 .. meta::
-   :description: Explains how to convert a GAMS model or AIMMS 3 project to a modern AIMMS 4 project using intermediate AIMMS version installers.
-   :keywords: GAMS, AIMMS 3, AIMMS 4, conversion, GMS file, AIM file, AMB file, model migration, data management
+   :description: Convert a GAMS model or an old aimms 3 project into a current aimms project, with aimms 3.14 as the step in between the two formats.
+   :keywords: GAMS, convert model, aimms 3, migration, upgrade project, import model
 
 You can convert GAMS files using an older version of AIMMS.
 

@@ -2,10 +2,9 @@ Log CDM
 ===============
 
 .. meta::
-   :description: Explains how to enable and configure CDM logging for both the client and the server using log configuration files.
-   :keywords: CDM, logging, log4j, CDMLogConfig, CDMService, client logging, server logging, troubleshooting
- 
-   
+   :description: Turn on logging for Collaborative Data Management in the client and in the CDM service, to find out what goes wrong when data is shared.
+   :keywords: CDM, logging, Collaborative Data Management, log4j, CDM service, debugging
+
 CDM logging can be turned on for both the client and the service.
 
 CDM Logging in the Client

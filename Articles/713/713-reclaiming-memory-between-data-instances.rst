@@ -2,8 +2,8 @@ Reclaim Memory Between Data Instances
 =====================================
 
 .. meta::
-   :description: Empty, Cleanup, CleanDependents and Rebuild each do something precise and different; this explains which does what and gives the pattern for clearing all model data between scenarios while leaving the interface state intact.
-   :keywords: Empty, Cleanup, CleanDependents, Rebuild, GarbageCollectStrings, AllIdentifiers, inactive element, element space, memory management, scenario loop, MemoryInUse, IdentifierMemory, memory leak
+   :description: Release the memory of one data instance before loading the next, and the difference between empty, cleandependents and the other statements.
+   :keywords: memory, empty statement, CleanDependents, data instances, scenarios, performance
 
 An application that loads and discards large data instances in sequence - running many scenarios in one session -
 needs to release the memory of one before reading the next. Four statements do related but distinctly different

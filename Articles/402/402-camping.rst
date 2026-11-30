@@ -6,8 +6,8 @@ Camping
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Maximizes tent placement on a grid campsite with tree obstacles using constraint programming CP functions and a new-incumbent callback for live visualization.
-   :keywords: constraint programming, CPOptimizer, cp::Count, cp::Sequence, element variable, callback function, incumbent callback, tent placement
+   :description: Example project: constraint programming with element variables, cp::Count, cp::Sequence and if-then constructs, solved with CP Optimizer.
+   :keywords: example project, constraint programming, element variables, cp::Count, cp::Sequence, CP Optimizer
 
 Direct download AIMMS Project :download:`Camping.zip <model/Camping.zip>`
 

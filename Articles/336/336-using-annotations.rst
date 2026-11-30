@@ -2,8 +2,8 @@ Using Table Background Annotation
 ======================================
 
 .. meta::
-   :description: Illustrates how to use the WebUI annotation feature with CSS to apply conditional background colors to table widget cells in an AIMMS application.
-   :keywords: WebUI, annotations, CSS, background color, table widget, AnnotationsIdentifier, data-dependent styling, string parameter
+   :description: Color the background of single cells in a WebUI table with annotations and CSS, shown on the Contract Allocation example.
+   :keywords: WebUI, annotations, table widget, CSS, cell color, styling
 
 
 As you already know, you can customize the appearance of widgets in AIMMS WebUI using CSS and `annotations <https://documentation.aimms.com/webui/css-styling.html#data-dependent-styling>`_ . Annotations can be used almost on all widgets in different CSS classes.

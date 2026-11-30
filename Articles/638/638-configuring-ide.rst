@@ -2,8 +2,8 @@ Configuring AIMMS IDE
 ==============================================================
 
 .. meta::
-   :description: Explains how to enable line numbers, navigate to specific lines with Ctrl+G, and customize syntax highlighting colors for identifiers and keywords in the AIMMS IDE Editor.
-   :keywords: IDE Editor, line numbers, syntax highlighting, Editor Settings, LineNumberMargin, Goto Line, style type, XML export, customization
+   :description: Show line numbers and change the syntax colors in the aimms IDE editor, so your model code is easier to read and to navigate.
+   :keywords: aimms IDE, line numbers, syntax highlighting, editor settings, colors, configuration
 
 The AIMMS IDE Editor offers options for displaying line numbers and customizing syntax highlighting, 
 which can enhance code readability and ease of navigation. 

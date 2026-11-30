@@ -27,7 +27,7 @@ Lobo, M.S., L. Vandenberghe, S. Boyd, H. Lebret, Applications of Second-order
 Cone Programming, Linear Algebra and its Applications 284(1-3) 1998, pp. 193-228
 
 .. meta::
-   :description: Designs a minimax dB linear phase low-pass FIR filter by transforming the frequency variable into discrete values, yielding a Second-Order Cone Programming problem solved by CPLEX or Gurobi.
-   :keywords: FIR, conic programming, second-order cone, SOCP, filter design, CPLEX, Gurobi, telecommunications
+   :description: Example project (older technology): design a digital filter for telecommunication as a small second order cone program (SOCP).
+   :keywords: example project, filter design, SOCP, second order cone, telecommunication, signal processing
 
 

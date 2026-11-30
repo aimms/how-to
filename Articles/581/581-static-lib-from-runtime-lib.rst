@@ -2,8 +2,8 @@ Create a Static AIMMS Library from a Runtime Library
 =====================================================
 
 .. meta::
-   :description: Demonstrates how to query a SQLite database schema, generate a runtime library using model editing functions, and persist it as a reusable static AIMMS library.
-   :keywords: runtime library, static library, model editing, SQLNumberOfTables, SQLColumnData, me::ExportNode, database schema, DEX, UUID, put statement
+   :description: Save a runtime library that is generated again and again as a static aimms library, and regenerate it only when its input changes.
+   :keywords: runtime library, static library, Model Edit Functions, generate code, performance, library
 
 As you may know, runtime libraries offer enormous flexibility.
 However, there are situations whereby the same runtime library is generated over and over again.

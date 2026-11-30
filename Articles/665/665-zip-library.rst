@@ -4,8 +4,8 @@ Zip Library
 .. See also git: https://gitlab.aimms.com/aimms/customer-support/toolkit/zip-library
 
 .. meta::
-   :description: Introduces the AIMMS Zip toolkit library with pr_zipFolderToFile and pr_unzipFileToFolder procedures for compressing and extracting folders on Windows and Linux including AIMMS Cloud.
-   :keywords: zip, unzip, compress, archive, pr_zipFolderToFile, pr_unzipFileToFolder, toolkit library, Linux, AIMMS Cloud, file management
+   :description: Compress folders into zip files and extract them again from your aimms project with the Zip Library: add it and use its main procedures.
+   :keywords: Zip Library, zip, unzip, compression, toolkit, library
 
 .. image:: https://img.shields.io/badge/Zip-white?style=for-the-badge&logo=github&labelColor=000081&color=1847c9
    :target: https://github.com/aimms/zip-library/releases/latest/download/zip-library.zip

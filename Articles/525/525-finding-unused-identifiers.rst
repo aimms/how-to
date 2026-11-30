@@ -6,8 +6,8 @@ Finding Unused Identifiers
 ============================
 
 .. meta::
-   :description: Presents a library that identifies obsolete AIMMS identifiers by checking their usage across the model, WinUI pages, and WebUI using ReferencedIdentifiers and text search.
-   :keywords: unused identifiers, ReferencedIdentifiers, PageGetUsedIdentifiers, WinUI, WebUI, model cleanup, AllIdentifiers, refIds library
+   :description: Find the sets, parameters, variables and procedures your application no longer uses, so you can clean up an aimms model safely.
+   :keywords: unused identifiers, clean up model, refactoring, Model Query, maintenance, identifiers
 
 Applications that are around for a while clearly have value to the organization.
 However, some identifiers such as sets, parameters, variables, and procedures in that application may no longer be used, because:

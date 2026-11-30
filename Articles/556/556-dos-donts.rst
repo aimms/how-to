@@ -2,8 +2,8 @@ Dos and Don'ts
 ===============
 
 .. meta::
-   :description: Provides WebUI writing and navigation guidelines covering button text casing, action-oriented labels, menu organization, and page naming conventions.
-   :keywords: WebUI, UX writing, button text, sentence case, menu organization, page naming, wording, UI conventions
+   :description: Dos and don'ts for text and buttons in WebUI apps: sentence case, short labels and other conventions that make apps easy to use.
+   :keywords: WebUI, dos and don'ts, button text, sentence case, app design, writing
 
 Button Text
 ---------------

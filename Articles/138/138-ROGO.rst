@@ -2,8 +2,8 @@
 =================================================
 
 .. meta::
-   :description: Demonstrates how to solve ROGO path puzzles in AIMMS using constraint programming with table constraints, AllDifferent, and symmetry-breaking rules.
-   :keywords: ROGO puzzle, constraint programming, CP Optimizer, AllDifferent, table constraint, DFA, symmetry breaking, circular lag operator
+   :description: Solve ROGO path puzzles with constraint programming in aimms, using table constraints, AllDifferent and other global constraints.
+   :keywords: ROGO puzzle, constraint programming, table constraint, AllDifferent, puzzle, CP Optimizer
 
 .. figure:: images/ROGO.logo_.png
     :align: center

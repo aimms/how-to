@@ -6,8 +6,8 @@ Gantt Chart
    It is not recommended to use this information as a primary source for current projects or documentation. Please refer to the latest documentation for up-to-date information.
 
 .. meta::
-   :description: Demonstrates Gantt chart task declarations, reference-date interpretation, vertical task movement via duplicated row indices, overlapping bar offsets, and composite table tooltips.
-   :keywords: Gantt chart, overlapping bars, vertical task movement, reference date, composite table, tooltips, row index, scheduling visualization
+   :description: Example project: show data in a WinUI Gantt chart, with the identifier declarations it needs and times relative to a reference date.
+   :keywords: example project, Gantt chart, WinUI, scheduling, reference date, charts
 
 Direct download AIMMS Project :download:`Gantt Chart.zip <model/Gantt Chart.zip>`
 

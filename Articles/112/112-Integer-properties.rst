@@ -2,8 +2,8 @@
 ====================================================
 
 .. meta::
-   :description: Explains how AIMMS resolves ambiguity between numeric and label behavior for subsets of integers using the Elements are Numeric and Elements are Labels properties.
-   :keywords: integer subset, element parameter, Elements are Numeric, Elements are Labels, lead operator, Val function, AIMMS compiler, language reference
+   :description: How aimms treats subsets of integers as numbers or as labels, the ElementsAreNumerical property and what changes in existing models.
+   :keywords: integer set, subset of integers, ElementsAreNumerical, numerical elements, set operators, aimms language
 
 .. .. note::
 

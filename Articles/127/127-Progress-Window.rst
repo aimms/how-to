@@ -2,8 +2,8 @@
 =========================================
 
 .. meta::
-   :description: Explains how to configure the AIMMS progress window update frequency using time-based intervals instead of iteration counts for more consistent solver feedback.
-   :keywords: progress window, solver progress, Progress Time Interval, MIP, iteration count, IIS, BARON, CP Optimizer, AIMMS options
+   :description: Make the aimms progress window update every few seconds instead of every few iterations, so long solves report steadily.
+   :keywords: progress window, progress updates, solver progress, iterations, options, MIP solve
 
 .. image:: images/pw1.png
     :align: right

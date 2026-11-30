@@ -1,8 +1,7 @@
 
 .. meta::
-   :description: Demonstrates how to create containers, upload files, and download files on Azure Data Lake Storage Gen2 from an AIMMS Cloud application using DEX-specific functions.
-   :keywords: Azure Data Lake Storage, ADLS, Data Exchange Library, DEX, dex::dls::UploadFile, dex::dls::DownloadFile, dex::dls::CreateFileSystem, AIMMS Cloud, data integration, parquet
-   
+   :description: Import and export data between your app and the Azure Data Lake Storage of aimms Cloud with the Data Exchange Library (DEX).
+   :keywords: Azure Data Lake, ADLS, aimms Cloud, Data Exchange Library, DEX, data integration
 
 Data Integration with AIMMS Cloud Azure Data Lake Storage
 ===================================================================

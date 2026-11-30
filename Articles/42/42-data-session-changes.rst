@@ -5,8 +5,8 @@ Communicate Data Changes in WebUI
 ====================================
 
 .. meta::
-   :description: Explains how to send data from a WebUI data session to a running solver session using pro::DelegateToServer with the PROMFLAG_PRIORITY flag.
-   :keywords: WebUI, pro::DelegateToServer, PROMFLAG_PRIORITY, solver session, data session, AIMMS Cloud, Flowshop
+   :description: Send data from the WebUI data session to a solver session that is still running, for example to change its settings, shown on a flow shop.
+   :keywords: data session, solver session, WebUI, communication, aimms Cloud, running solve
 
 Introduction
 ------------

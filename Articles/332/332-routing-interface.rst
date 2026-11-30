@@ -6,8 +6,8 @@ Capacitated Vehicle Routing Problem Library
 ===========================================
 
 .. meta::
-   :description: Explains how to use the AIMMS CVRP library to solve Capacitated Vehicle Routing Problems using four available subtour elimination formulations.
-   :keywords: CVRP library, vehicle routing, Dantzig-Fulkerson-Johnson, Miller-Tucker-Zemlin, time windows, AIMMS library, integer programming, depot
+   :description: Solve capacitated vehicle routing problems (CVRP) in your own aimms model with the CVRP library, and choose one of its four formulations.
+   :keywords: CVRP, vehicle routing, routing library, capacitated vehicle routing, library, MIP
 
 There is a library in AIMMS that solves a **Capacitated Vehicle Routing Problem** (**CVRP**). This article explains how to use that library in your own model. There are different ways to formulate a CVRP. In the CVRP library there are four options to choose from, which will be mentioned in this article. 
 

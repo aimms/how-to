@@ -2,8 +2,8 @@ Waiting for sub jobs to complete
 =================================
 
 .. meta::
-   :description: Shows how a control solver job submits multiple sub jobs using delegationOverride, waits for their completion via pro::messaging::WaitForMessages, and aggregates results before returning to the client.
-   :keywords: AIMMS PRO, solver session, sub jobs, DelegateToServer, delegationOverride, WaitForMessages, completion callback, nested jobs, parallelization
+   :description: Split a large job into sub jobs managed by one control job on aimms Cloud, and show the results in the client session when all are done.
+   :keywords: sub jobs, solver sessions, parallel jobs, aimms Cloud, control job, PRO library
 
 Introduction
 --------------

@@ -2,8 +2,8 @@ Sharing AIMMS Project Files
 ===========================
 
 .. meta::
-   :keywords: project folder structure, .aimms file, .ams file, Project.xml, version control, project sharing, AIMMS Launcher, AIMMS libraries, Library Manager, collaborative development
-   :description: Explains the structure of an AIMMS project folder, the roles of .aimms, .ams, and Project.xml files, how to package and share the project as a ZIP archive, and why libraries are the best way to share model code between developers and projects.
+   :description: How an aimms project folder is built up, and how to share the project files with other developers or with aimms User Support.
+   :keywords: project folder, share project, aimms project files, support, project structure, zip
 
 This article explains the structure of an AIMMS project folder and provides instructions for sharing your project files with others, such as developers or the AIMMS Support Team.
 

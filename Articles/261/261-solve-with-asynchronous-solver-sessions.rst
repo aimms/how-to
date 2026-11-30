@@ -2,8 +2,8 @@ Solve in Parallel with Asynchronous Solver Sessions
 ==================================================================
 
 .. meta::
-   :description: Explains how to solve multiple mathematical programs simultaneously in AIMMS using asynchronous solver sessions for improved CPU utilization.
-   :keywords: asynchronous solver session, GMP, AsynchronousExecute, WaitForSingleCompletion, parallel solving, multi-core, CPLEX, Gurobi, GMP library
+   :description: Solve several math programs at the same time, each on its own CPU core, with asynchronous solver sessions from the GMP library in aimms.
+   :keywords: parallel solve, asynchronous solver sessions, GMP, multiple cores, solver session, performance
 
 
 In this article, we explain how to use the asynchronous solver sessions in AIMMS to solve multiple mathematical programs simultaneously, each using its own CPU core. 

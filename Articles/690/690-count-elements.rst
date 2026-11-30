@@ -3,8 +3,8 @@ Counting Elements in a Set using AIMMS
 ================================================
 
 .. meta::
-   :keywords: count operator, sum operator, Card function, cardinality, set elements, data validation, conditional filter, AIMMS language, mathematical modeling
-   :description: Compares the sum, count, and Card operators for tallying AIMMS set elements, showing conditional filtering syntax and guidelines for choosing the most readable approach.
+   :description: Count the elements of a set in aimms with the sum and count operators, with or without conditions, and when to use which.
+   :keywords: count elements, Card, sum operator, count operator, sets, aimms language
 
 In AIMMS, counting elements within a set is a fundamental operation used for data validation, 
 calculating averages, or defining constraints. While there are multiple ways to achieve this, 

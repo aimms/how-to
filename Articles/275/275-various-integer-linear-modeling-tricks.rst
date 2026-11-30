@@ -2,8 +2,8 @@ Various (Integer) Linear Modeling Tricks
 ===========================================
 
 .. meta::
-   :description: Provides references to resources on integer and linear programming modeling tricks including formulettes and AIMMS optimization modeling guides.
-   :keywords: integer programming, linear programming, modeling tricks, formulettes, MIP, LP, optimization modeling, binary variables, Big M, reformulation
+   :description: A collection of tricks to write logical conditions, products and other structures as (integer) linear constraints, with aimms examples.
+   :keywords: modeling tricks, integer programming, linearization, MIP, formulettes, big-M, logical constraints
 
 
 Modeling problems with an (integer) linear program sometimes requires some experience to recognize certain structures 
