@@ -148,6 +148,9 @@ Create a scenario
   direct children (the menu on the left shows the deeper levels). The hidden toctree in
   `index.rst` also has `:titlesonly:`. Entries are file names without `.rst`, lowercase with
   hyphens, no spaces. Every page is in exactly one toctree.
+- **PDFs:** to show a PDF inside a page use `.. aimms-pdf:: <url>` (options `:title:` and
+  `:height:`); it adds "Open in a new tab" and "Download PDF". For a plain link use
+  `:download:` or a normal link.
 - **Tables:** `.. list-table::` for anything with more than plain text in the cells.
 - **No other raw HTML** and no inline styles: the theme does the look.
 - **Do not add** "Help & feedback" blocks, Previous/Next links, support menus or "Last
