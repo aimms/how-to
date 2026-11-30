@@ -9,6 +9,9 @@ AIMMS has no built-in function to send email. This article shows how to send an 
 application with the **Python-Bridge**: the model fills a few string parameters, and a small Python
 function sends the email with ``smtplib`` from the Python standard library.
 
+This article assumes that the application runs on your own computer, for example in AIMMS Developer.
+Running it on AIMMS Cloud is not covered.
+
 .. note::
 
     The Email Client Library (``EmailClient``, prefix ``email::``) is no longer supported since AIMMS 24.
@@ -24,9 +27,9 @@ Prerequisites
   Several of these services have a free plan for a limited number of emails per day.
 * The user name and password for that SMTP server. With Mailjet, these are your API key and secret key,
   and the server is ``in-v3.mailjet.com`` on port 587.
+  Most email services also require you to verify the sender address before you can send.
 
 The example in this article was developed and tested with Mailjet, using its free plan.
-  Most email services also require you to verify the sender address before you can send.
 
 ``smtplib`` and ``email`` are part of the Python standard library, so you don't need to add a dependency
 to ``pyproject.toml``.
