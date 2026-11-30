@@ -29,6 +29,10 @@ Prerequisites
 ``smtplib`` and ``email`` are part of the Python standard library, so you don't need to add a dependency
 to ``pyproject.toml``.
 
+To follow along, download the example project (AIMMS 26.8): :download:`413_sending_email.zip <model/413_sending_email.zip>`.
+Before you run it, set the SMTP environment variables described below, and replace the example sender and
+recipient addresses with your own.
+
 Storing the SMTP Credentials
 ----------------------------
 
@@ -48,6 +52,10 @@ SMTP settings from environment variables:
      - Your API key, or your mail account
    * - ``SMTP_PASSWORD``
      - Your secret key, or your mail password
+
+On Windows, you can set them as user environment variables in :menuselection:`Settings > System > About >
+Advanced system settings > Environment Variables`. A program only sees environment variables that existed when
+it started, so close AIMMS completely and start it again after you set or change them.
 
 Steps in the AIMMS Project
 --------------------------
@@ -109,6 +117,10 @@ Place ``send_email.py`` in the ``PythonScripts`` subfolder, next to ``pyaimms_br
     def send_email():
         """Sends the email described by the sp_mail* string parameters in AIMMS."""
         try:
+            missing = [v for v in ("SMTP_HOST", "SMTP_USER", "SMTP_PASSWORD") if v not in os.environ]
+            if missing:
+                raise RuntimeError("Environment variable(s) not set: " + ", ".join(missing))
+
             msg = EmailMessage()
             msg["From"] = aimms_model.sp_mailFrom.data()
             msg["To"] = aimms_model.sp_mailTo.data()
@@ -135,10 +147,11 @@ Place ``send_email.py`` in the ``PythonScripts`` subfolder, next to ``pyaimms_br
 
 Remarks:
 
-* Lines 17-19: the email has an HTML body, plus a plain-text fallback for email clients that cannot show HTML.
-* Lines 21-25: the attachment is optional. Its path is relative to the AIMMS project folder.
-* Lines 27-30: ``starttls`` encrypts the connection before the password is sent.
-* Lines 33-34: any error, such as a wrong password or an unknown host, is passed back to AIMMS in ``sp_mailStatus``.
+* Lines 12-14: stop with a clear message when the SMTP settings are missing.
+* Lines 21-23: the email has an HTML body, plus a plain-text fallback for email clients that cannot show HTML.
+* Lines 25-29: the attachment is optional. Its path is relative to the AIMMS project folder.
+* Lines 31-34: ``starttls`` encrypts the connection before the password is sent.
+* Lines 37-38: any error, such as a wrong password or an unknown host, is passed back to AIMMS in ``sp_mailStatus``.
 
 Sending Email from AIMMS Cloud
 ------------------------------
