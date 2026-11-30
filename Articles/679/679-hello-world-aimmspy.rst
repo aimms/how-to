@@ -187,7 +187,7 @@ allowing you to incorporate powerful optimization solvers into your broader Pyth
 .. tip::
 
     As a next step, you may want to check out: 
-    `Orchestrating Contract Allocation AIMMS App from Python <https://how-to.aimms.com/Articles/680/680-running-aimms-app.html#>`_.
+    `Orchestrating Contract Allocation AIMMS App from Python <https://how-to.aimms.com/articles/680/680-running-aimms-app.html#>`_.
 
 .. seealso::
 

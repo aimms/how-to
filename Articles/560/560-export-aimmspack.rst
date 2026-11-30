@@ -6,7 +6,7 @@ Exporting aimmspack for WinUI or WebUI
    :keywords: aimmspack, export, WinUI, WebUI, publish app, deployment
 
 This article has the goal of explaining how to differentiate the *aimmspack* creation for a WinUI and a WebUI application. 
-If you seek further understanding for the process itself, please check `this <https://how-to.aimms.com/Articles/33/33-pro-deploy-app.html#creating-an-aimmspack>`_ article out.
+If you seek further understanding for the process itself, please check `this <https://how-to.aimms.com/articles/33/33-pro-deploy-app.html#creating-an-aimmspack>`_ article out.
 
 
 Until the selection of files and folders, the process to create an *aimmspack* with any UI is the same.

@@ -9,13 +9,13 @@ Vehicle Routing
    :maxdepth: 1
    :titlesonly:
 
-   /Articles/332/332-Comparing-Formulations
-   /Articles/332/332-Explicit-Dantzig-Fulkerson-Johnson-formulation
-   /Articles/332/332-Formulation-CVRP
-   /Articles/332/332-Implicit-Dantzig-Fulkerson-Johnson
-   /Articles/332/332-Miller-Tucker-Zemlin-formulation
-   /Articles/332/332-routing-interface
-   /Articles/332/332-Time-Windows
+   /articles/332/332-Comparing-Formulations
+   /articles/332/332-Explicit-Dantzig-Fulkerson-Johnson-formulation
+   /articles/332/332-Formulation-CVRP
+   /articles/332/332-Implicit-Dantzig-Fulkerson-Johnson
+   /articles/332/332-Miller-Tucker-Zemlin-formulation
+   /articles/332/332-routing-interface
+   /articles/332/332-Time-Windows
 
 
 

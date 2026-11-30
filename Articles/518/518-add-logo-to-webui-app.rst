@@ -6,7 +6,7 @@ Adding a Logo to an AIMMS WebUI App
    :keywords: WebUI, logo, branding, top bar, application settings, CSS
 
 This article illustrates adding a logo to an AIMMS WebUI application, using AIMMS 4.85 and newer. 
-Please use the `Employee Scheduling <https://how-to.aimms.com/Articles/387/387-employee-scheduling.html>`_ example to experiment with this feature.
+Please use the `Employee Scheduling <https://how-to.aimms.com/articles/387/387-employee-scheduling.html>`_ example to experiment with this feature.
 
 Example
 --------

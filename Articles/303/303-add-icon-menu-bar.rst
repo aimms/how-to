@@ -6,7 +6,7 @@ Adding an Icon on your Menu Bar
    :keywords: WebUI, menu bar, icons, CSS, custom styling, menu
 
 This article illustrates how to add an icon on the menu bar of your project while using an AIMMS WebUI application. 
-Please use the `Demand Forecasting <https://how-to.aimms.com/Articles/550/550-demand-forecasting.html>`_ example to experiment with this feature.
+Please use the `Demand Forecasting <https://how-to.aimms.com/articles/550/550-demand-forecasting.html>`_ example to experiment with this feature.
 
 Example
 --------

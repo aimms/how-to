@@ -6,7 +6,7 @@
 How to use the Data Exchange Library for extracting files and data 
 ====================================================================
 
-In `this how-to <https://how-to.aimms.com/Articles/528/528-how-to-set-up-data-exchange-basics.html>`__ we've learned how to set up the Data Exchange Library (DEX) so we can integrate data from a JSON-file into identifiers based on a predefined mapping file. Now, let's pretend this JSON-file is available somewhere on the internet and we want to retrieve its data for processing using the DEX. In `this how-to <https://how-to.aimms.com/Articles/294/294-Online-XML-HTTP-library.html>`__, we've done the same thing with the HTTP Library. We will describe the differences between the two methods as we will go through the steps.
+In `this how-to <https://how-to.aimms.com/articles/528/528-how-to-set-up-data-exchange-basics.html>`__ we've learned how to set up the Data Exchange Library (DEX) so we can integrate data from a JSON-file into identifiers based on a predefined mapping file. Now, let's pretend this JSON-file is available somewhere on the internet and we want to retrieve its data for processing using the DEX. In `this how-to <https://how-to.aimms.com/articles/294/294-Online-XML-HTTP-library.html>`__, we've done the same thing with the HTTP Library. We will describe the differences between the two methods as we will go through the steps.
 
 
 Prerequisites
@@ -14,7 +14,7 @@ Prerequisites
 
 #. Make sure you have the Data Exchange Library installed and that it is updated to the most recent version. Visit `this article <https://documentation.aimms.com/general-library/getting-started.html>`__ for instructions on how to do this.
 
-#. If you want the full procedure to work, make sure you have the mapping file ready and placed in your project and correctly implemented in the procedure. See `this how-to <https://how-to.aimms.com/Articles/528/528-how-to-set-up-data-exchange-basics.html>`__ for more instructions.  
+#. If you want the full procedure to work, make sure you have the mapping file ready and placed in your project and correctly implemented in the procedure. See `this how-to <https://how-to.aimms.com/articles/528/528-how-to-set-up-data-exchange-basics.html>`__ for more instructions.  
 
 #. Just as a reminder, the `data file <https://how-to.aimms.com/_static/simplemaps-worldcities-basic.json>`__ that we will implement has JSON-formatted data that looks like this:
 
@@ -53,7 +53,7 @@ Prerequisites
 Difference HTTP / DEX
 --------------------------
 
-Let's look at the setup to retrieve a file using the HTTP Library. This block of code comes from the HttpFoodIntegrated example as can be found in `this how-to <https://how-to.aimms.com/Articles/294/294-Online-XML-HTTP-library.html>`__, in which we retrieve a publicly available XML-file:
+Let's look at the setup to retrieve a file using the HTTP Library. This block of code comes from the HttpFoodIntegrated example as can be found in `this how-to <https://how-to.aimms.com/articles/294/294-Online-XML-HTTP-library.html>`__, in which we retrieve a publicly available XML-file:
 
 .. code-block:: aimms
     :linenos:
@@ -119,7 +119,7 @@ Running the procedure 'Mapping_Import' will now give the same result as the prev
 Retrieving & processing JSON
 ------------------------------
 
-Now that we've seen how to retrieve a file, let's try to retrieve and process the JSON-file with the cities in it in the project that we've also used for `this how-to <https://how-to.aimms.com/Articles/528/528-how-to-set-up-data-exchange-basics.html>`__. Here we see the procedure, where we read the JSON-file from a folder called 'data' within the project folder:
+Now that we've seen how to retrieve a file, let's try to retrieve and process the JSON-file with the cities in it in the project that we've also used for `this how-to <https://how-to.aimms.com/articles/528/528-how-to-set-up-data-exchange-basics.html>`__. Here we see the procedure, where we read the JSON-file from a folder called 'data' within the project folder:
 
 .. code-block:: aimms
     :linenos:

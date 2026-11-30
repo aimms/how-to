@@ -16,16 +16,16 @@ Here, you can find documentation about it:
 .. toctree::
    :maxdepth: 1
 
-   /Articles/306/306-http-client-library-overview
-   /Articles/293/293-extracting-data-from-XML
-   /Articles/294/294-Online-XML-HTTP-library
-   /Articles/296/296-obtaining-geographic-data-through-the-google-api
-   /Articles/302/302-get-google-maps-coordinates
-   /Articles/298/298-use-flickr-api
-   /Articles/300/300-ibm-api-speech-to-text
-   /Articles/301/301-Image-Recognition
-   /Articles/494/494-overview-aimms-ds-models
-   /Articles/487/487-aimms-with-python
-   /Articles/498/498-aimms-with-r
+   /articles/306/306-http-client-library-overview
+   /articles/293/293-extracting-data-from-XML
+   /articles/294/294-Online-XML-HTTP-library
+   /articles/296/296-obtaining-geographic-data-through-the-google-api
+   /articles/302/302-get-google-maps-coordinates
+   /articles/298/298-use-flickr-api
+   /articles/300/300-ibm-api-speech-to-text
+   /articles/301/301-Image-Recognition
+   /articles/494/494-overview-aimms-ds-models
+   /articles/487/487-aimms-with-python
+   /articles/498/498-aimms-with-r
 
    

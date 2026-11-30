@@ -11,24 +11,24 @@ AIMMS Optimization Tooling has evolved over time, to match arising user needs an
 .. toctree::
    :maxdepth: 1
 
-   /Articles/46/46-change-aimms-version
-   /Articles/109/109-deprecate-compound-sets-overview
-   /Articles/109/109-convert-compound-sets
-   /Articles/672/672-support-for-defining-procedure
-   /Articles/129/129-MSACCESS-32bit-64bit
-   /Articles/295/295-convert-page-actions
-   /Articles/295/295-convert-maps
-   /Articles/312/312-convert-gams-to-aimms
-   /Articles/314/314-from-dat-to-data
-   /Articles/318/318-aimms-and-aimms-pro
-   /Articles/319/319-character-set-evolution-aimms
-   /Articles/333/333-update-webui-version
-   /Articles/496/496-tls-connection-version
-   /Articles/520/520-evolution-of-transport-layer-security
-   /Articles/547/547-unsupported-browser
-   /Articles/593/593-dollar-or-pipe
-   /Articles/659/659-empty-webui-after-upgrade
-   /Articles/127/127-Progress-Window
+   /articles/46/46-change-aimms-version
+   /articles/109/109-deprecate-compound-sets-overview
+   /articles/109/109-convert-compound-sets
+   /articles/672/672-support-for-defining-procedure
+   /articles/129/129-MSACCESS-32bit-64bit
+   /articles/295/295-convert-page-actions
+   /articles/295/295-convert-maps
+   /articles/312/312-convert-gams-to-aimms
+   /articles/314/314-from-dat-to-data
+   /articles/318/318-aimms-and-aimms-pro
+   /articles/319/319-character-set-evolution-aimms
+   /articles/333/333-update-webui-version
+   /articles/496/496-tls-connection-version
+   /articles/520/520-evolution-of-transport-layer-security
+   /articles/547/547-unsupported-browser
+   /articles/593/593-dollar-or-pipe
+   /articles/659/659-empty-webui-after-upgrade
+   /articles/127/127-Progress-Window
    winui-to-webui/index
    winui/index
 

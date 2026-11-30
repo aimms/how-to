@@ -24,7 +24,7 @@ For those statements that have a large execution time you should try to decrease
 Adding domain restrictions may reduce execution time in two ways. First, less tuples need to be calculated, and second, less tuples need to be generated in a math program. 
 For more information about decreasing execution times, read :doc:`sparse-execution/index`. 
 
-When solving a MIP problem causes the long execution time, please take a look at the knowledge base article :doc:`../../Articles/611/611-speed-up-mip-solve`.
+When solving a MIP problem causes the long execution time, please take a look at the knowledge base article :doc:`../../articles/611/611-speed-up-mip-solve`.
 
 Change/Upgrade Solver
 ---------------------

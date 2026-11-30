@@ -66,6 +66,6 @@ You will need to set Gurobi as the solver to use before creating the *aimmspack*
 
 .. seealso::
 
-   * :doc:`/Articles/178/178-change-default-solver`
-   * :doc:`/Articles/208/208-setting-options`
+   * :doc:`/articles/178/178-change-default-solver`
+   * :doc:`/articles/208/208-setting-options`
    * `Gurobi Support on AIMMS Cloud <https://documentation.aimms.com/cloud/gurobi-support.html>`_

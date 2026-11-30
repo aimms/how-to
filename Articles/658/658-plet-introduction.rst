@@ -120,8 +120,8 @@ Index
 .. toctree::
    :maxdepth: 1
 
-   /Articles/658/658-pletR-application
-   /Articles/658/658-plet-library
+   /articles/658/658-pletR-application
+   /articles/658/658-plet-library
 
 .. spelling:word-list::
 

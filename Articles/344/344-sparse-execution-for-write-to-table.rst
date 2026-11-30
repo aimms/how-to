@@ -218,4 +218,4 @@ Apparently, SQLite appends the new element to the end.
 .. seealso::
 
     * :doc:`../343/343-use-metadata-in-write-to-table`
-    * `Employee Scheduling Example <https://how-to.aimms.com/Articles/387/387-employee-scheduling.html>`_
+    * `Employee Scheduling Example <https://how-to.aimms.com/articles/387/387-employee-scheduling.html>`_

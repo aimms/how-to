@@ -6,7 +6,7 @@ Using Scalar Border Annotation
    :keywords: WebUI, scalar widget, annotations, border, CSS, styling
 
 This article illustrates how to use the border annotation on a scalar widget while using an AIMMS WebUI application. This can be done to any scalar format: compact, multiline or simple/basic form.
-Please use the `Employee Scheduling <https://how-to.aimms.com/Articles/387/387-employee-scheduling.html>`_ example to experiment with this feature.
+Please use the `Employee Scheduling <https://how-to.aimms.com/articles/387/387-employee-scheduling.html>`_ example to experiment with this feature.
 
 Example
 --------

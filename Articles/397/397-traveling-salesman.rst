@@ -307,13 +307,13 @@ This is precise up to 1 second. Below, there is the procedure used to schedule e
             code 'Schedule-at-procedure' ;
    endif;
 
-.. seealso:: On this `article <https://how-to.aimms.com/Articles/572/572-progress-webui.html>`_ you will find how to create an iterative graph using :aimms:procedure:`ScheduleAt`.
+.. seealso:: On this `article <https://how-to.aimms.com/articles/572/572-progress-webui.html>`_ you will find how to create an iterative graph using :aimms:procedure:`ScheduleAt`.
 
 Stopwatch Library
 ^^^^^^^^^^^^^^^^^^
 
 To compare the execution time for each solve, Stopwatch Library was used, 
-for more documentation click `here <https://how-to.aimms.com/Articles/574/574-stopwatch-library.html>`_. 
+for more documentation click `here <https://how-to.aimms.com/articles/574/574-stopwatch-library.html>`_. 
 
 WebUI Features
 --------------
@@ -429,7 +429,7 @@ To receive an free API key to test, please sign up to the `free plan <https://po
 
    #.  Generalization of TSP to `Vehicle Routing Problem <https://how-to.aimms.com/C_Developer/Sub_Mathematical_Modeling/Sub_VRP/index.html>`_
 
-   #.  `Solve with Lazy Constraints <https://how-to.aimms.com/Articles/126/126-TSP-Lazy-Constraints.html#solve-with-lazy-constraints>`_ - Marcel Hunting. 
+   #.  `Solve with Lazy Constraints <https://how-to.aimms.com/articles/126/126-TSP-Lazy-Constraints.html#solve-with-lazy-constraints>`_ - Marcel Hunting. 
 
    #.  Applegate, D.L., R. E. Bixby, V. Chvátal, and W. J. Cook, The Traveling Salesman Problem: A Computational Study, Princeton University Press, Princeton, 2007
 

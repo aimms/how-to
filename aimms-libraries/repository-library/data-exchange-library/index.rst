@@ -18,11 +18,11 @@ Here, you can find documentation about it:
    :maxdepth: 1
    :titlesonly:
 
-   /Articles/528/528-how-to-set-up-data-exchange-basics
-   /Articles/533/533-how-to-retrieve-file-data-with-data-exchange
-   /Articles/534/534-dealing-with-the-different-data-types
-   /Articles/536/536-name-binds-to
-   /Articles/575/575-external-binding
+   /articles/528/528-how-to-set-up-data-exchange-basics
+   /articles/533/533-how-to-retrieve-file-data-with-data-exchange
+   /articles/534/534-dealing-with-the-different-data-types
+   /articles/536/536-name-binds-to
+   /articles/575/575-external-binding
 
 .. spelling:word-list::
    

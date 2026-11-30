@@ -200,7 +200,7 @@ More about unit tests can be found at:
 
 #.  `Unit Test Library <https://documentation.aimms.com/unit-test/index.html>`_
 
-#.  `Test Driven Development using the AIMMSUnitTest Library <https://how-to.aimms.com/Articles/216/216-effective-use-unit-test-library.html>`_
+#.  `Test Driven Development using the AIMMSUnitTest Library <https://how-to.aimms.com/articles/216/216-effective-use-unit-test-library.html>`_
 
 Facilitating Tests with Client Apps
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

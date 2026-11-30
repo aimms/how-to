@@ -130,7 +130,7 @@ Integration in your own Application
 -----------------------------------
 
 The code explained and demoed above is contained in a separate section named: ``Download server session log`` of download offered above.
-See the article `"Export Code to Another Project" <https://how-to.aimms.com/Articles/145/145-import-export-section.html>`_ for copying the code to your project.
+See the article `"Export Code to Another Project" <https://how-to.aimms.com/articles/145/145-import-export-section.html>`_ for copying the code to your project.
 Once you've copied the code, you need to add the following widgets:
 
 #.  button to obtain the session id, 

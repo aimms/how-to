@@ -37,7 +37,7 @@ Inside the project you want to analyze performance, follow these steps.
 
 **Step 1:** Add `ProfilerStart <https://documentation.aimms.com/functionreference/development-support/profiler-and-debugger/profilerstart.html#ProfilerStart>`_ to the beginning of ``MainInitialization``.
 
-**Step 2:** Add section `downloadProfilerResults <https://github.com/aimms/profiler-run-compare/blob/main/Auxiliar/downloadProfilerResults.ams>`_ to the application using `import section <https://how-to.aimms.com/Articles/145/145-import-export-section.html>`_. 
+**Step 2:** Add section `downloadProfilerResults <https://github.com/aimms/profiler-run-compare/blob/main/Auxiliar/downloadProfilerResults.ams>`_ to the application using `import section <https://how-to.aimms.com/articles/145/145-import-export-section.html>`_. 
 You can download this file by downloading the full repository available on github. 
 
 **Step 3:** Add a `download button <https://documentation.aimms.com/webui/download-widget.html>`_ on one of your WebUI pages.  

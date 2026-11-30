@@ -21,10 +21,10 @@ Here you will find articles related to AIMMS IDE usage and setup:
    :maxdepth: 1
    :titlesonly:
 
-   /Articles/350/350-install-AIMMS-elsewhere
-   /Articles/638/638-configuring-ide
-   /Articles/186/186-keyboard-shortcuts-for-aimms
-   /Articles/45/45-share-project-files
-   /Articles/145/145-import-export-section 
-   /Articles/669/669-troubleshooting-ide
+   /articles/350/350-install-AIMMS-elsewhere
+   /articles/638/638-configuring-ide
+   /articles/186/186-keyboard-shortcuts-for-aimms
+   /articles/45/45-share-project-files
+   /articles/145/145-import-export-section 
+   /articles/669/669-troubleshooting-ide
     

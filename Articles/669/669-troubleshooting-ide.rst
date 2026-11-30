@@ -50,9 +50,9 @@ However, when transferring projects between different machines, this initial dow
 
     The best way to make sure that the problem is related to validation of our Library Repository certificate is to inspect the logs while you are opening your project.
     You can enable logging for your AIMMS project, using the techniques described 
-    in `this article <https://how-to.aimms.com/Articles/329/329-more-logging.html#for-logging-in-aimms-developer>`_.
+    in `this article <https://how-to.aimms.com/articles/329/329-more-logging.html#for-logging-in-aimms-developer>`_.
     By default the logfile should be in the ``log`` folder of your project, with a name ``aimms-log.txt``, 
-    unless you have modified the default settings in the ``LoggerConfig`` file, as described `here <https://how-to.aimms.com/Articles/329/329-more-logging.html#control-of-the-logging>`_.
+    unless you have modified the default settings in the ``LoggerConfig`` file, as described `here <https://how-to.aimms.com/articles/329/329-more-logging.html#control-of-the-logging>`_.
     When reviewing the log lines, look for lines containing the following:
 
     .. code-block:: text
@@ -82,7 +82,7 @@ To activate and apply this, you can follow `these steps <https://support.microso
 Opening `Library Repository <https://library-repository.aimms.com>`_ like this, the local certificate will get downloaded automatically and then you should be able to open your AIMMS project.
 
 3. Transfer a certificate from a machine where you know that the project can be opened.
-Alternatively, you can transfer a certificate from a machine when you know that you still are able to reach the repository library from AIMMS. To make sure that this is the case, you can open AIMMS and just try andding any library, following `these guidelines <https://how-to.aimms.com/Articles/84/84-using-libraries.html#to-add-a-new-library>`_.
+Alternatively, you can transfer a certificate from a machine when you know that you still are able to reach the repository library from AIMMS. To make sure that this is the case, you can open AIMMS and just try andding any library, following `these guidelines <https://how-to.aimms.com/articles/84/84-using-libraries.html#to-add-a-new-library>`_.
 If you succeed, this means that the relevant machine possesses the correct local certificate. 
 To figure out which certificate you need from that machine, you can go back to the log file and look for details on the certificate that can not be validated. For example in the screenshot below you will see the following certificate details: 
 

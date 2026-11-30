@@ -17,7 +17,7 @@ Here, you can find documentation about it:
 .. toctree::
    :maxdepth: 1
 
-   /Articles/106/106-install-network-license
-   /Articles/106/106-install-network-license-client
-   /Articles/105/105-adding-named-user-licenses
-   /Articles/304/304-transfer-license-server
+   /articles/106/106-install-network-license
+   /articles/106/106-install-network-license-client
+   /articles/105/105-adding-named-user-licenses
+   /articles/304/304-transfer-license-server

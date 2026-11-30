@@ -33,7 +33,7 @@ Adding the Library
 ~~~~~~~~~~~~~~~~~~~~~~
 
 To add and use this library to your project, first download the code and after, 
-follow these steps on `how to add an existing library to a project <https://how-to.aimms.com/Articles/84/84-using-libraries.html#add-aimms-libraries>`_.
+follow these steps on `how to add an existing library to a project <https://how-to.aimms.com/articles/84/84-using-libraries.html#add-aimms-libraries>`_.
 
 Main Procedures 
 ~~~~~~~~~~~~~~~~

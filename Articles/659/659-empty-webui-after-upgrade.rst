@@ -28,9 +28,9 @@ In the article on the :doc:`evolution of the WebUI<../333/333-update-webui-versi
 
 .. seealso::
     
-    * `Switch to Map V2 <https://how-to.aimms.com/Articles/333/333-update-webui-version.html#aimms-4-61-map-v2>`_
-    * `Filtering and new UX Theme <https://how-to.aimms.com/Articles/333/333-update-webui-version.html#aimms-4-66-widget-filtering>`_
-    * `Serialize WebUI specification with a single file <https://how-to.aimms.com/Articles/333/333-update-webui-version.html#aimms-4-67-serialize-webui-specification-with-a-single-file>`_
+    * `Switch to Map V2 <https://how-to.aimms.com/articles/333/333-update-webui-version.html#aimms-4-61-map-v2>`_
+    * `Filtering and new UX Theme <https://how-to.aimms.com/articles/333/333-update-webui-version.html#aimms-4-66-widget-filtering>`_
+    * `Serialize WebUI specification with a single file <https://how-to.aimms.com/articles/333/333-update-webui-version.html#aimms-4-67-serialize-webui-specification-with-a-single-file>`_
 
 
 

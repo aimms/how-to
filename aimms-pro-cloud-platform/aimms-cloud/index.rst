@@ -8,8 +8,8 @@ AIMMS Cloud
 .. toctree::
    :maxdepth: 1
 
-   /Articles/120/120-pro-user-groups
-   /Articles/683/683-vpn-troubleshooting
+   /articles/120/120-pro-user-groups
+   /articles/683/683-vpn-troubleshooting
 
    
    

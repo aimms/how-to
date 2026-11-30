@@ -13,9 +13,9 @@ Here, you can find documentation about it:
 .. toctree::
    :maxdepth: 1
 
-   /Articles/375/375-library-function-procedure
-   /Articles/146/146-value-dynamic-identifier
-   /Articles/132/132-Repetive-Patterns-Model-Edit 
-   /Articles/131/131-Formulas-as-Data
-   /Articles/517/517-runtime-functions-with-arguments
-   /Articles/581/581-static-lib-from-runtime-lib 
+   /articles/375/375-library-function-procedure
+   /articles/146/146-value-dynamic-identifier
+   /articles/132/132-Repetive-Patterns-Model-Edit 
+   /articles/131/131-Formulas-as-Data
+   /articles/517/517-runtime-functions-with-arguments
+   /articles/581/581-static-lib-from-runtime-lib 

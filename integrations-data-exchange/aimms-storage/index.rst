@@ -8,9 +8,9 @@ AIMMS Storage
    :maxdepth: 1
    :titlesonly:
 
-   /Articles/117/117-Uploading-and-Downloading-files
-   /Articles/115/115-Securing-File-Access
-   /Articles/323/323-pro-storage-folder
+   /articles/117/117-Uploading-and-Downloading-files
+   /articles/115/115-Securing-File-Access
+   /articles/323/323-pro-storage-folder
     
     
     

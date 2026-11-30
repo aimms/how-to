@@ -170,5 +170,5 @@ How to integrate
 -----------------
 
 The code explained and demoed above is contained in a separate section named: ``Logging``.
-See `Export code to another project <https://how-to.aimms.com/Articles/145/145-import-export-section.html>`_ for copying the code to your project.
+See `Export code to another project <https://how-to.aimms.com/articles/145/145-import-export-section.html>`_ for copying the code to your project.
 

@@ -9,11 +9,11 @@ Future AIMMS releases will no longer support WinUI. These articles help you conv
 .. toctree::
    :maxdepth: 1
 
-   /Articles/711/711-winui-to-webui
-   /Articles/711/711-operating-winui-to-webui-converter
-   /Articles/711/711-tips-and-tricks-winui-to-webui
-   /Articles/711/711-skill-aimms-workflow-panel
-   /Articles/711/711-skill-buttons-to-secondary-action
+   /articles/711/711-winui-to-webui
+   /articles/711/711-operating-winui-to-webui-converter
+   /articles/711/711-tips-and-tricks-winui-to-webui
+   /articles/711/711-skill-aimms-workflow-panel
+   /articles/711/711-skill-buttons-to-secondary-action
 
 .. spelling:word-list::
 

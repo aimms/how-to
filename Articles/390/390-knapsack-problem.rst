@@ -124,7 +124,7 @@ In order to make the example more playful in therms of feature functionality, yo
       p_itemBound(i_item) := ceil(uniform(0,10));
 
 .. seealso::
-   In `this article <https://how-to.aimms.com/Articles/12/12-generate-random-numbers.html#generate-random-numbers>`_ you will find more details about how to randomize your data. 
+   In `this article <https://how-to.aimms.com/articles/12/12-generate-random-numbers.html#generate-random-numbers>`_ you will find more details about how to randomize your data. 
 
 Integration
 ~~~~~~~~~~~~~~

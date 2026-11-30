@@ -9,8 +9,8 @@ Integrations and Data Exchange
    :maxdepth: 1
    :titlesonly:
 
-   /Articles/159/159-exchange-data-with-cloud
-   /Articles/616/616-call-to-from-aimms
+   /articles/159/159-exchange-data-with-cloud
+   /articles/616/616-call-to-from-aimms
    aimms-cloud-adls/index
    aimms-storage/index
    databases/index

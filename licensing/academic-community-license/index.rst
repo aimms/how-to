@@ -22,6 +22,6 @@ Here, you can find documentation about them:
 .. toctree::
    :maxdepth: 1
 
-   /Articles/639/639-academic-community-license-troubleshooting
+   /articles/639/639-academic-community-license-troubleshooting
 
 

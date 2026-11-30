@@ -21,4 +21,4 @@ through:
    :maxdepth: 1
    :titlesonly:
 
-   /Articles/714/714-hello-world-sensai-apps
+   /articles/714/714-hello-world-sensai-apps

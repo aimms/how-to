@@ -19,7 +19,7 @@ Introduction
 This toolkit library is used to facilitate measuring specific blocks of code by using two procedures, 
 one to start the timer, and one to retrieve the execution time. 
 
-.. seealso:: In this `article <https://how-to.aimms.com/Articles/144/144-Stopwatch.html>`_ deeper explanations about how to measure execution time with and without this library can be found. 
+.. seealso:: In this `article <https://how-to.aimms.com/articles/144/144-Stopwatch.html>`_ deeper explanations about how to measure execution time with and without this library can be found. 
 
 
 Instructions
@@ -36,7 +36,7 @@ Adding the Library
 ~~~~~~~~~~~~~~~~~~~~~~~
 
 To add and use this library to your project, first download the code and after, 
-follow these steps on `how to add an existing library to a project <https://how-to.aimms.com/Articles/84/84-using-libraries.html#add-aimms-libraries>`_.
+follow these steps on `how to add an existing library to a project <https://how-to.aimms.com/articles/84/84-using-libraries.html#add-aimms-libraries>`_.
 
 Main Procedures 
 ~~~~~~~~~~~~~~~~

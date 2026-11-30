@@ -11,8 +11,8 @@ Using the Azure Data Lake Storage Gen2
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Every AIMMS Cloud account is by default equipped with an Azure Data Lage Storage Gen2. It can be utilized for data integration by using the Azure API's. 
-An article describing this functionality in depth `can be found here <https://how-to.aimms.com/Articles/594/594-adls-data-integration.html>`_.
-You can find an article about `how to use it for data integration from an external source here <https://how-to.aimms.com/Articles/595/595-accessing-the-azure-datalake-externally.html>`_.
+An article describing this functionality in depth `can be found here <https://how-to.aimms.com/articles/594/594-adls-data-integration.html>`_.
+You can find an article about `how to use it for data integration from an external source here <https://how-to.aimms.com/articles/595/595-accessing-the-azure-datalake-externally.html>`_.
 
 
 Via an AIMMS Cloud Application Database 
@@ -20,7 +20,7 @@ Via an AIMMS Cloud Application Database
 
 Notify AIMMS that you would like to use the Application Database into your AIMMS Cloud, we will take the first steps to create the database. 
 With the database ready to use, your IT team then needs to complete the parametrization and VPN tunnel set-up, as described `in detail here <https://documentation.aimms.com/cloud/db-config.html>`__. 
-You can now put in place the writes and reads to and from the application database from your information systems. Feel free to `read more in depth  here <https://how-to.aimms.com/Articles/596/596-mysql-db-cloud.html>`_.
+You can now put in place the writes and reads to and from the application database from your information systems. Feel free to `read more in depth  here <https://how-to.aimms.com/articles/596/596-mysql-db-cloud.html>`_.
 
 .. _figure-01-159:
 
@@ -75,7 +75,7 @@ running on the AIMMS Cloud, the on-premise custom application
 will need to upload the appropriate file(s) to the appropriate folder in
 the AIMMS PRO Storage. The developer of the AIMMS app will then use
 AIMMS functions to read these data files into the app.
-Read more on AIMMS PRO Storage `here <https://how-to.aimms.com/Articles/117/117-Uploading-and-Downloading-files.html>`__. 
+Read more on AIMMS PRO Storage `here <https://how-to.aimms.com/articles/117/117-Uploading-and-Downloading-files.html>`__. 
 Programs can be created for writing and reading files to and from AIMMS PRO Storage using Java, C++ or C#. 
 Documentation for the PRO API can be found `here <https://documentation.aimms.com/pro/api.html>`__. 
 

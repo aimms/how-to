@@ -166,7 +166,7 @@ Icons of this site now:
 
 | Page | Icon |
 |---|---|
-| `Articles/363/363-getting-started-aimms` | `start` |
+| `articles/363/363-getting-started-aimms` | `start` |
 | `licensing/index` | `key` |
 | `aimms-ide/index` | `ide` |
 | `aimms-language/index` | `code` |
@@ -177,8 +177,8 @@ Icons of this site now:
 | `integrations-data-exchange/index` | `exchange` |
 | `webui/index` | `webui` |
 | `software-evolution/index` | `history` |
-| `C_Examples/index` | `box` |
-| `C_Toolkit/index` | `toolbox` |
+| `examples/index` | `box` |
+| `toolkit/index` | `toolbox` |
 
 **A new big section:** pick the icon that fits from the list below and add one line to
 `section_icons`. Use an icon only once per site when you can.
@@ -263,9 +263,9 @@ uv run sphinx-build -W --keep-going -b linkcheck . _build/linkcheck
 - **One folder per article:** `Articles/<number>/<number>-<slug>.rst`, with its images in
   `Articles/<number>/images/` and any downloadable model in `Articles/<number>/model/`.
   Use the next free number; related articles and projects share the number (`711-...`).
-- **Add a new article** to the toctree of its topic (`<topic>/index.rst`) and at the top of
-  `Recently_added.rst`. The home page shows the newest ones from that list.
-  `Recently_added.rst` is not in the menu (it is `:orphan:`): keep it out of the toctree.
+- **Add a new article** to the toctree of its topic (`<topic>/index.rst`). The home page
+  lists the newest articles by itself (the date the file was added to git), with their meta
+  description, so a new article needs a good meta block and nothing else.
 - **Downloads and repositories** are shields.io badges right after the meta block. The theme
   turns them into buttons in the page header and lists the files in the Downloads card:
 

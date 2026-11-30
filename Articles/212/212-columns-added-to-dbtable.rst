@@ -151,4 +151,4 @@ And the data is read and aggregated as follows:
     * :doc:`../539/539-which-odbc-drivers`
     * :doc:`../554/554-direct-sql-example`
     * `Databases and Data Connection free e-learning course <https://elearning.aimms.com/course/databases-data-connection>`_
-    * `Employee Scheduling Example <https://how-to.aimms.com/Articles/387/387-employee-scheduling.html>`_
+    * `Employee Scheduling Example <https://how-to.aimms.com/articles/387/387-employee-scheduling.html>`_

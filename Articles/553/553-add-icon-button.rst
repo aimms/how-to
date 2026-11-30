@@ -6,7 +6,7 @@ Adding an Icon on your Button
    :keywords: WebUI, button widget, icons, CSS, styling, buttons
 
 This article illustrates how to add an icon on a button widget while using an AIMMS WebUI application. This can be done to all buttons, or for an specific button widget. 
-Please use the `Demand Forecasting <https://how-to.aimms.com/Articles/550/550-demand-forecasting.html>`_ example to experiment with this feature.
+Please use the `Demand Forecasting <https://how-to.aimms.com/articles/550/550-demand-forecasting.html>`_ example to experiment with this feature.
 
 Example
 --------

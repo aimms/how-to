@@ -65,7 +65,7 @@ The buttons have the following actions:
 	.. hlist::
 		:columns: 2
 
-		* :doc:`Run executable files <../../Articles/114/114-execute>`
+		* :doc:`Run executable files <../../articles/114/114-execute>`
 		* `Upload widget <https://documentation.aimms.com/webui/upload-widget.html>`_ 
 		* `Download widget <https://documentation.aimms.com/webui/download-widget.html>`_
 		* `dex::dls::DownloadFile <https://documentation.aimms.com/dataexchange/api.html#dex-dls-DownloadFile>`_ 

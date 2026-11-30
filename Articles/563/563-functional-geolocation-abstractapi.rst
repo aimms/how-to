@@ -60,7 +60,7 @@ You will be asked for an API key first. Then the IP address provided will be Geo
 Using the API
 ~~~~~~~~~~~~~
 
-While using REST APIs, you will need to **Prepare**, **Call the API** and **Handle the Response**. All three steps are detailed `here <https://how-to.aimms.com/Articles/562/562-geolocation-abstractapi.html>`_.  
+While using REST APIs, you will need to **Prepare**, **Call the API** and **Handle the Response**. All three steps are detailed `here <https://how-to.aimms.com/articles/562/562-geolocation-abstractapi.html>`_.  
 
 WebUI Features
 ---------------

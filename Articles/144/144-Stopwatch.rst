@@ -26,14 +26,14 @@ minor disadvantages when measuring execution time:
     or the measuring of a piece of code executed when some condition is true.
 
 When fine control of measured execution time is needed, the `time functions of AIMMS can be used <https://documentation.aimms.com/functionreference/elementary-computational-operations/time-functions/>`_. 
-Based on those functions a `Stopwatch Library <https://how-to.aimms.com/Articles/574/574-stopwatch-library.html>`_ was created. 
+Based on those functions a `Stopwatch Library <https://how-to.aimms.com/articles/574/574-stopwatch-library.html>`_ was created. 
 
 Example
 -------
 
-The `Stopwatch Library <https://how-to.aimms.com/Articles/574/574-stopwatch-library.html>`_ is used on `Traveling Salesman <https://how-to.aimms.com/Articles/397/397-traveling-salesman.html>`_ 
+The `Stopwatch Library <https://how-to.aimms.com/articles/574/574-stopwatch-library.html>`_ is used on `Traveling Salesman <https://how-to.aimms.com/articles/397/397-traveling-salesman.html>`_ 
 to measure the execution time of each type of solve. 
-The `Traveling Salesman <https://how-to.aimms.com/Articles/397/397-traveling-salesman.html>`_ procedures that use stopwatch functions are:
+The `Traveling Salesman <https://how-to.aimms.com/articles/397/397-traveling-salesman.html>`_ procedures that use stopwatch functions are:
 
 * ``pr_findInitialTour``
 

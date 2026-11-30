@@ -9,14 +9,14 @@ How-To
     :class-container: aimms-home-paths
 
     .. grid-item-card:: Getting started
-        :link: Articles/363/363-getting-started-aimms
+        :link: articles/363/363-getting-started-aimms
         :link-type: doc
         :class-card: aimms-path aimms-path-lime
 
         New to aimms? Install, build your first model and run it.
 
     .. grid-item-card:: Example apps
-        :link: C_Examples/index
+        :link: examples/index
         :link-type: doc
         :class-card: aimms-path aimms-path-beige
 
@@ -73,7 +73,7 @@ Browse by topic
         :link-type: doc
 
     .. grid-item-card:: Toolkit
-        :link: C_Toolkit/index
+        :link: toolkit/index
         :link-type: doc
 
 Example apps
@@ -83,18 +83,18 @@ Example apps
     :gutter: 3
 
     .. grid-item-card:: Contract Allocation
-        :img-top: Articles/383/images/project-960-high.gif
-        :link: Articles/383/383-contract-allocation
+        :img-top: articles/383/images/project-960-high.gif
+        :link: articles/383/383-contract-allocation
         :link-type: doc
 
     .. grid-item-card:: Employee Scheduling
-        :img-top: Articles/387/images/project-960-high.gif
-        :link: Articles/387/387-employee-scheduling
+        :img-top: articles/387/images/project-960-high.gif
+        :link: articles/387/387-employee-scheduling
         :link-type: doc
 
     .. grid-item-card:: Knapsack
-        :img-top: Articles/390/images/project-960-high.gif
-        :link: Articles/390/390-knapsack-problem
+        :img-top: articles/390/images/project-960-high.gif
+        :link: articles/390/390-knapsack-problem
         :link-type: doc
 
 Learn and download
@@ -129,7 +129,7 @@ Recently added
 
 .. aimms-recent::
     :limit: 6
-    :include: Articles/*
+    :include: articles/*
 
 
 .. toctree::
@@ -137,7 +137,7 @@ Recently added
     :titlesonly:
     :hidden:
 
-    /Articles/363/363-getting-started-aimms
+    /articles/363/363-getting-started-aimms
     licensing/index
     aimms-ide/index
     aimms-language/index
@@ -148,8 +148,8 @@ Recently added
     integrations-data-exchange/index
     webui/index
     software-evolution/index
-    C_Examples/index
-    C_Toolkit/index
+    examples/index
+    toolkit/index
 
 .. spelling:word-list::
     

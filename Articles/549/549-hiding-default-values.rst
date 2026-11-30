@@ -6,7 +6,7 @@ Hiding Default Values
    :keywords: WebUI, default values, CSS, hide zeros, table widget, styling
 
 This article illustrates how to hide the default value using ``css``.
-Please use the `Contract Allocation <https://how-to.aimms.com/Articles/383/383-contract-allocation.html>`_ example to experiment with this feature.
+Please use the `Contract Allocation <https://how-to.aimms.com/articles/383/383-contract-allocation.html>`_ example to experiment with this feature.
 
 Example
 --------

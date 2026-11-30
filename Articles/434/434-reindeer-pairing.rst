@@ -129,7 +129,7 @@ Language
 DirectSQL
 ~~~~~~~~~~
 This example illustrates how to use :aimms:procedure:`DirectSQL` to export data. 
-Read more about `how to generage a DirectSQL procedure <https://how-to.aimms.com/Articles/554/554-direct-sql-example.html>`_. Access this feature per "All Solutions" table. 
+Read more about `how to generage a DirectSQL procedure <https://how-to.aimms.com/articles/554/554-direct-sql-example.html>`_. Access this feature per "All Solutions" table. 
 
 .. image:: images/directSQL.png
     :align: center
@@ -261,7 +261,7 @@ Below there are the ``css`` files you will find with comments on what they chang
 Minimal Requirements
 --------------------   
 
-`AIMMS Community license <https://www.aimms.com/platform/aimms-community-edition/>`_ is sufficient and `ODBC instalation <https://how-to.aimms.com/Articles/118/118-Connect-SQLite.html>`_ is necessary for working with this example.
+`AIMMS Community license <https://www.aimms.com/platform/aimms-community-edition/>`_ is sufficient and `ODBC instalation <https://how-to.aimms.com/articles/118/118-Connect-SQLite.html>`_ is necessary for working with this example.
 
 Release Notes
 --------------------   

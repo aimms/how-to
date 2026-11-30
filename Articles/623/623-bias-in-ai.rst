@@ -91,7 +91,7 @@ For the Machine Learning core it uses `scikit-learn <https://scikit-learn.org/st
 How these utilities work in detail is outside the scope of this article.
 
 .. seealso::
-    Here you can find specific explanations about how to `create and connect a Python Service using AIMMS <https://how-to.aimms.com/Articles/599/599-Integrating-Python-with-AIMMS.html>`_. 
+    Here you can find specific explanations about how to `create and connect a Python Service using AIMMS <https://how-to.aimms.com/articles/599/599-Integrating-Python-with-AIMMS.html>`_. 
 
 WebUI Features
 ---------------

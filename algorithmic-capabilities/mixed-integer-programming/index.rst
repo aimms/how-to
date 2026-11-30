@@ -15,9 +15,9 @@ Here, you can find documentation about it:
    :maxdepth: 1
    :titlesonly:
 
-   /Articles/126/126-TSP-Lazy-Constraints
-   /Articles/615/615-mip-initial-solution
-   /Articles/611/611-speed-up-mip-solve
-   /Articles/177/177-alternative-mip-solutions-with-cplex
+   /articles/126/126-TSP-Lazy-Constraints
+   /articles/615/615-mip-initial-solution
+   /articles/611/611-speed-up-mip-solve
+   /articles/177/177-alternative-mip-solutions-with-cplex
     
     

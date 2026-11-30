@@ -14,8 +14,8 @@ but you would like to use it, please `contact us <mailto:support@aimms.com>`__.
 After you have established a successful connection we recommend using the `Data Exchange Library <https://documentation.aimms.com/dataexchange/sqldb.html>`_ to map 
 the data correctly onto your AIMMS model.
 You can also use AIMMS database functions to interact with the data in the database - examples of their usage can be 
-found `here <https://how-to.aimms.com/Articles/344/344-sparse-execution-for-write-to-table.html#write-data-to-a-table>`_ 
-and `another one here <https://how-to.aimms.com/Articles/554/554-direct-sql-example.html>`_.
+found `here <https://how-to.aimms.com/articles/344/344-sparse-execution-for-write-to-table.html#write-data-to-a-table>`_ 
+and `another one here <https://how-to.aimms.com/articles/554/554-direct-sql-example.html>`_.
 
 Option 1: Use ``SQLCreateConnectionString``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -36,7 +36,7 @@ When you want to connect to the AIMMS Cloud database from an AIMMS application t
 
 Remarks:
 
-There are multiple ODBC drivers available on the cloud that you can use for the 'driver' argument. With `this app <https://how-to.aimms.com/Articles/539/539-which-odbc-drivers.html#which-odbc-drivers>`_ you can get an overview of the available drivers. 
+There are multiple ODBC drivers available on the cloud that you can use for the 'driver' argument. With `this app <https://how-to.aimms.com/articles/539/539-which-odbc-drivers.html#which-odbc-drivers>`_ you can get an overview of the available drivers. 
 
     - If uploaded into the AIMMS Cloud, you will see an overview of available drivers of your Cloud. 
     - If used locally, you will see an overview of available drivers on your machine. If you are testing locally (e.g. with the DB Tunnel app open: see **Option 2**), make sure to update the DriverName argument to match the driver of your local machine.

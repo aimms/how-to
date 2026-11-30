@@ -6,7 +6,7 @@ How to Use Direct SQL Queries
    :keywords: DirectSQL, SQL, ODBC, database, insert, data exchange
 
 Not all operations on ODBC databases can be done using the ``read from table`` and ``write to table`` statements.
-More flexibility is offered using the intrinsic procedure :aimms:procedure:`DirectSQL`. Please use the `Reindeer Pairing <https://how-to.aimms.com/Articles/434/434-reindeer-pairing.html>`_ example to experiment with this feature.
+More flexibility is offered using the intrinsic procedure :aimms:procedure:`DirectSQL`. Please use the `Reindeer Pairing <https://how-to.aimms.com/articles/434/434-reindeer-pairing.html>`_ example to experiment with this feature.
  
 With that, the procedure below illustrates an alternative for ``write to table ... in insert mode``:
 
@@ -49,4 +49,4 @@ Remarks:
 
 .. seealso::
     
-    * Do not know which driver is available? Check `this article <https://how-to.aimms.com/Articles/539/539-which-odbc-drivers.html#which-odbc-drivers>`_.
+    * Do not know which driver is available? Check `this article <https://how-to.aimms.com/articles/539/539-which-odbc-drivers.html#which-odbc-drivers>`_.

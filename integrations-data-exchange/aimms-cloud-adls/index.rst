@@ -9,8 +9,8 @@ AIMMS Cloud ADLS
    :maxdepth: 1
    :titlesonly:
 
-   /Articles/594/594-adls-data-integration
-   /Articles/595/595-accessing-the-azure-datalake-externally
+   /articles/594/594-adls-data-integration
+   /articles/595/595-accessing-the-azure-datalake-externally
 
 
     

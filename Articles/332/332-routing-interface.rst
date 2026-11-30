@@ -25,7 +25,7 @@ A **CVRP** deals with the following problem: a set is given with a depot and mul
 How to Use the Library
 ----------------------
 
-#.  You should add the library to your model, see more `here <https://how-to.aimms.com/Articles/84/84-using-libraries.html>`_.
+#.  You should add the library to your model, see more `here <https://how-to.aimms.com/articles/84/84-using-libraries.html>`_.
 
 #.  One of the required input arguments is ``s_Formulations``. You should make this set a subset of ``cvrpl::PossibleFormulations``. Which is a set inside the library with all possible formulations.
 

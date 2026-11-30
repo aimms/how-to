@@ -8,7 +8,7 @@ Using Table Background Annotation
 
 As you already know, you can customize the appearance of widgets in AIMMS WebUI using CSS and `annotations <https://documentation.aimms.com/webui/css-styling.html#data-dependent-styling>`_ . Annotations can be used almost on all widgets in different CSS classes.
 This article illustrates how to use annotation feature to change the background color of a cell in the table widget. 
-Please use the `Contract Allocation <https://how-to.aimms.com/Articles/383/383-contract-allocation.html>`_ example to experiment with this feature.
+Please use the `Contract Allocation <https://how-to.aimms.com/articles/383/383-contract-allocation.html>`_ example to experiment with this feature.
 
 Example
 --------

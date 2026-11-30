@@ -5,7 +5,7 @@ Hiding Widget Header
    :description: Hide the header of a WebUI widget, for one widget or a type of widget, with a few lines of CSS, shown on the Employee Scheduling example.
    :keywords: WebUI, widget header, hide header, CSS, styling, widgets
 
-This article illustrates how to hide the widget header using ``css``. Please use the `Employee Scheduling <https://how-to.aimms.com/Articles/387/387-employee-scheduling.html>`_ example to experiment with this feature.
+This article illustrates how to hide the widget header using ``css``. Please use the `Employee Scheduling <https://how-to.aimms.com/articles/387/387-employee-scheduling.html>`_ example to experiment with this feature.
 
 Example
 --------
@@ -47,7 +47,7 @@ Remarks:
 
 * ``gnt_shiftGantt`` is the name of the widget. 
 
-On `Employee Scheduling <https://how-to.aimms.com/Articles/387/387-employee-scheduling.html>`_ example you will find this ``css`` file under ``./MainProject/WebUI/resources/stylesheets`` named as ``custom.css``. 
+On `Employee Scheduling <https://how-to.aimms.com/articles/387/387-employee-scheduling.html>`_ example you will find this ``css`` file under ``./MainProject/WebUI/resources/stylesheets`` named as ``custom.css``. 
 This code snippet can be used to hide the widget header per widget, however, note that while the ``css`` file is in place, 
 the settings button of your widget will also disappear. 
 To edit the widget, comment the ``css`` lines and refresh your page. 

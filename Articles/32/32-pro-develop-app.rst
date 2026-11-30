@@ -56,7 +56,7 @@ Example
 
 Most examples you will find here use the codes above or similar, below two examples:
 
-`Employee Scheduling <https://how-to.aimms.com/Articles/387/387-employee-scheduling.html>`_ 
+`Employee Scheduling <https://how-to.aimms.com/articles/387/387-employee-scheduling.html>`_ 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 This example uses a combination of both procedures mentioned. 
@@ -75,7 +75,7 @@ This example uses a combination of both procedures mentioned.
 
    solve mp_minimizeCost;
 
-`Contract Allocation <https://how-to.aimms.com/Articles/383/383-contract-allocation.html>`_ 
+`Contract Allocation <https://how-to.aimms.com/articles/383/383-contract-allocation.html>`_ 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Here is another way to delegate solves to the AIMMS Cloud. 

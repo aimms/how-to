@@ -40,7 +40,7 @@ In a TSP with 50 cities usually at most 100 SECs will be "active" which is only 
 Lazy constraints are supported by CPLEX and Gurobi.
 
 The new AIMMS example `TSP <https://raw.githubusercontent.com/aimms/examples/master/Practical%20Examples/Routing/TSP/MainProject/TSP.ams>`_, 
-which can be found in :doc:`examples <../../C_Examples/index>`, uses the above formulation. The SECs are added as lazy constraints inside a callback. 
+which can be found in :doc:`examples <../../examples/index>`, uses the above formulation. The SECs are added as lazy constraints inside a callback. 
 This callback is called whenever the solver finds a new candidate incumbent solution, i.e., a solution that satisfies formulation (1) 
 plus the SECs that have been added before as lazy constraints. The callback procedure checks whether the candidate solution forms one tour. 
 If it does, the solver found a true solution for the TSP and the solution is accepted; otherwise a SEC is added for each subtour. 

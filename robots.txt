@@ -2,28 +2,28 @@ User-agent: *
 
 Sitemap: https://how-to.aimms.com/sitemap.xml
 
-Disallow: https://how-to.aimms.com/How to use this, man.html
-Disallow: https://how-to.aimms.com/Articles/122/122-AXLL-Library.html
-Disallow: https://how-to.aimms.com/Articles/123/123-WebUI-FORMS-older-aimms.html
-Disallow: https://how-to.aimms.com/Articles/160/160-super-slicing.html
-Disallow: https://how-to.aimms.com/Articles/166/166-shared-user-files.html
-Disallow: https://how-to.aimms.com/Articles/180/180-use-side-panel-with-old-menu.html
-Disallow: https://how-to.aimms.com/Articles/200/200-Measuring-Page-Loadtime.html
-Disallow: https://how-to.aimms.com/Articles/223/223-animation-with-colors-in-aimms.html
-Disallow: https://how-to.aimms.com/Articles/229/229-determine-number-of-available-processors-in-aimms.html
-Disallow: https://how-to.aimms.com/Articles/230/230-determine-the-calling-procedure.html
-Disallow: https://how-to.aimms.com/Articles/231/231-determine-where-each-identifier-is-used-in-your-model.html
-Disallow: https://how-to.aimms.com/Articles/233/233-display-multiple-identifiers-in-a-2d-chart.html
-Disallow: https://how-to.aimms.com/Articles/285/285-DatabaseConnection.html
-Disallow: https://how-to.aimms.com/Articles/286/286-mysql-odbc-driver-select.html
-Disallow: https://how-to.aimms.com/Articles/323/323-pro-storage-auth.html
-Disallow: https://how-to.aimms.com/Articles/329/329-vintage-more-logging.html
-Disallow: https://how-to.aimms.com/Articles/336/webui-annotations.html
-Disallow: https://how-to.aimms.com/Articles/368/368-attempting-connect.html
-Disallow: https://how-to.aimms.com/Articles/499/499-mysql-duplicate-records.html
-Disallow: https://how-to.aimms.com/Articles/283/283-convert-json-to-xml.html
-Disallow: https://how-to.aimms.com/Articles/283/283-convert-json-to-xml-original.html
-Disallow: https://how-to.aimms.com/Articles/320/320-aimms-pro-usage-statistics.html
+Disallow: /How to use this, man.html
+Disallow: /articles/122/122-AXLL-Library.html
+Disallow: /articles/123/123-WebUI-FORMS-older-aimms.html
+Disallow: /articles/160/160-super-slicing.html
+Disallow: /articles/166/166-shared-user-files.html
+Disallow: /articles/180/180-use-side-panel-with-old-menu.html
+Disallow: /articles/200/200-Measuring-Page-Loadtime.html
+Disallow: /articles/223/223-animation-with-colors-in-aimms.html
+Disallow: /articles/229/229-determine-number-of-available-processors-in-aimms.html
+Disallow: /articles/230/230-determine-the-calling-procedure.html
+Disallow: /articles/231/231-determine-where-each-identifier-is-used-in-your-model.html
+Disallow: /articles/233/233-display-multiple-identifiers-in-a-2d-chart.html
+Disallow: /articles/285/285-DatabaseConnection.html
+Disallow: /articles/286/286-mysql-odbc-driver-select.html
+Disallow: /articles/323/323-pro-storage-auth.html
+Disallow: /articles/329/329-vintage-more-logging.html
+Disallow: /articles/336/webui-annotations.html
+Disallow: /articles/368/368-attempting-connect.html
+Disallow: /articles/499/499-mysql-duplicate-records.html
+Disallow: /articles/283/283-convert-json-to-xml.html
+Disallow: /articles/283/283-convert-json-to-xml-original.html
+Disallow: /articles/320/320-aimms-pro-usage-statistics.html
 Disallow: /staging/
 
 

@@ -48,7 +48,7 @@ There are several reasons why you should use GMP-AOA instead of the legacy AOA:
 
 #. The GMP-AOA algorithm offers more possibilities to customize the algorithm to your needs, for example by using functions from the GMP library.
 #. The GMP version can be used in combination with the nonlinear presolver which may reduce the size of the model and tighten the variable bounds which likely help the AOA algorithm to find a better solution or improve its performance. GMP-AOA starts by default by calling the nonlinear presolver.
-#. For non-convex problems AOA might sometimes have difficulties in finding a good feasible solution. In that case it might help to combine the AOA with the multi-start algorithm. This is possible with how the GMP-AOA is implemented and has been explained in :doc:`this white paper <../../Articles/366/366-aoa-for-minlp>`. The legacy version of AOA cannot be combined with the nonlinear presolver nor the multi-start algorithm.
+#. For non-convex problems AOA might sometimes have difficulties in finding a good feasible solution. In that case it might help to combine the AOA with the multi-start algorithm. This is possible with how the GMP-AOA is implemented and has been explained in :doc:`this white paper <../../articles/366/366-aoa-for-minlp>`. The legacy version of AOA cannot be combined with the nonlinear presolver nor the multi-start algorithm.
 
 .. note::
     

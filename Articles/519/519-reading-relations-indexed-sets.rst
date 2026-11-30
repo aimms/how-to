@@ -68,7 +68,7 @@ Remarks:
 .. seealso::
 
     * :doc:`../554/554-direct-sql-example`
-    * `Employee Scheduling Example <https://how-to.aimms.com/Articles/387/387-employee-scheduling.html>`_
+    * `Employee Scheduling Example <https://how-to.aimms.com/articles/387/387-employee-scheduling.html>`_
 
 
 

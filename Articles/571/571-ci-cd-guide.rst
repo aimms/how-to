@@ -64,7 +64,7 @@ In order to publish an application to the AIMMS Cloud, you must first generate a
     and you include files that are not in the project folder via the IncludeFile element, for instance files in repository libraries or system libraries:
     ``<IncludedFile>AimmsPROLibrary\AimmsPRO-%AIMMSVERSION%.aim</IncludedFile>``
     The IncludeFile element is rarely used lately.
-    You can also find more information in this `command line export how-to <https://how-to.aimms.com/Articles/128/128-Intellectual-Property.html#command-line-export>`_ .
+    You can also find more information in this `command line export how-to <https://how-to.aimms.com/articles/128/128-Intellectual-Property.html#command-line-export>`_ .
 
 
 .. note::
@@ -94,14 +94,14 @@ Linux example:
     AimmsCmd "PROJECTPATH/PROJECTNAME.aimms" --run-only proc_unitTests
 
 
-You can find more information on using the AIMMS unit test library can be found in this guide on `effective use of the unit test library <https://how-to.aimms.com/Articles/216/216-effective-use-unit-test-library.html#test-driven-development-using-the-aimmsunittest-library>`_ and `in our documentation <https://documentation.aimms.com/unit-test/index.html#unit-test-library>`_ .
+You can find more information on using the AIMMS unit test library can be found in this guide on `effective use of the unit test library <https://how-to.aimms.com/articles/216/216-effective-use-unit-test-library.html#test-driven-development-using-the-aimmsunittest-library>`_ and `in our documentation <https://documentation.aimms.com/unit-test/index.html#unit-test-library>`_ .
 
 Your pipeline can verify the log folder within the project to seek information from the generated xml log file regarding errors or warnings and deciding whether to continue with the deployment or not.
 
 .. note::
 
     Unit testing can be an integral part of your development process. This can be achieved by simply running the unit tests when opening and/or closing the application in an development environment using the PostMainInitialization or PreMainTermination. More information on these topics can be found `in this document <https://documentation.aimms.com/language-reference/data-communication-components/data-initialization-verification-and-control/model-initialization-and-termination.html>`_ .
-    You can compare the execution steps that AIMMS takes in each case with this `how to article on initialization and termination <https://how-to.aimms.com/Articles/351/351-app-initialization-termination-with-libraries.html>`_ .
+    You can compare the execution steps that AIMMS takes in each case with this `how to article on initialization and termination <https://how-to.aimms.com/articles/351/351-app-initialization-termination-with-libraries.html>`_ .
 
 
 CI - Acceptance Testing
@@ -151,7 +151,7 @@ The general steps required to achieve this is
 
 * Control which users can access this version via the Rest API
 
-* Run specific tests using the AIMMS Rest API based on predefined tasks within your project. You will start the task via the Rest API during the pipeline. Here is the `documentation <https://documentation.aimms.com/cloud/tasks.html#running-tasks>`_ and a `general overview <https://how-to.aimms.com/Articles/561/561-openapi-overview.html>`_ .
+* Run specific tests using the AIMMS Rest API based on predefined tasks within your project. You will start the task via the Rest API during the pipeline. Here is the `documentation <https://documentation.aimms.com/cloud/tasks.html#running-tasks>`_ and a `general overview <https://how-to.aimms.com/articles/561/561-openapi-overview.html>`_ .
 
 We recommend that you do not make the test versions of your application accessible to end-users until they have been validated in the acceptance tests. Hence you may want to delete versions used in tests like the above.
 

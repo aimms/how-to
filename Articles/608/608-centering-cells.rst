@@ -5,7 +5,7 @@ Centering Cells in Table Widget
    :description: Center the cells of a WebUI table widget, for string parameters and numbers, with a few lines of CSS on the Employee Scheduling example.
    :keywords: WebUI, table widget, center cells, CSS, alignment, styling
 
-This article illustrates how to center cells in Table Widget using ``css``. Please use the `Employee Scheduling <https://how-to.aimms.com/Articles/387/387-employee-scheduling.html>`_ example to experiment with this feature.
+This article illustrates how to center cells in Table Widget using ``css``. Please use the `Employee Scheduling <https://how-to.aimms.com/articles/387/387-employee-scheduling.html>`_ example to experiment with this feature.
 
 Centering String Parameters
 ----------------------------
@@ -108,7 +108,7 @@ To combine all ``css`` classes mentioned above and center all type of cells, you
     }
 
 
-On `Employee Scheduling <https://how-to.aimms.com/Articles/387/387-employee-scheduling.html>`_ example you will find this ``css`` file under ``./MainProject/WebUI/resources/stylesheets`` named as ``custom.css``. 
+On `Employee Scheduling <https://how-to.aimms.com/articles/387/387-employee-scheduling.html>`_ example you will find this ``css`` file under ``./MainProject/WebUI/resources/stylesheets`` named as ``custom.css``. 
 
 
 .. spelling:word-list::

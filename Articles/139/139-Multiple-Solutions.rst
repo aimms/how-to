@@ -69,7 +69,7 @@ Note that with solvers that don't directly support a solution pool, but do suppo
 
 .. seealso::
 
-   * :doc:`/Articles/177/177-alternative-mip-solutions-with-cplex` 
+   * :doc:`/articles/177/177-alternative-mip-solutions-with-cplex` 
 
 
 .. below are spelling exceptions only for this document

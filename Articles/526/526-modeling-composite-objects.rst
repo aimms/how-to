@@ -306,17 +306,17 @@ This how to article is the first in a group of small articles. Other articles ar
 
 #.  To illustrate that the concepts presented are an extension of existing practices, 
     we illustrate that the relation between the mathematical programming modeling techniques and existing database design practices.
-    See :doc:`/Articles/526/526-composite-exchange-database`.
+    See :doc:`/articles/526/526-composite-exchange-database`.
     
-#.  To illustrate that the concepts presented are also applicable in the creation of an end user interface, see :doc:`/Articles/526/526-reporting-data-over-composite-objects`.
+#.  To illustrate that the concepts presented are also applicable in the creation of an end user interface, see :doc:`/articles/526/526-reporting-data-over-composite-objects`.
 
 #.  To illustrate that the reference element based approach can be used throughout the modeling language, 
     including the use of element parameters, ordered sets, and indexed sets
-    see :doc:`/Articles/526/526-language-leverages-composite-objects`
+    see :doc:`/articles/526/526-language-leverages-composite-objects`
 
-#.  An important advantage of the reference element based approach is that it can be used hierarchically, see :doc:`/Articles/526/526-hierarchical-composite-objects`.
+#.  An important advantage of the reference element based approach is that it can be used hierarchically, see :doc:`/articles/526/526-hierarchical-composite-objects`.
 
-#.  As the last article in this group, :doc:`/Articles/526/526-reference-element-style`, compares different styles implementing the reference element based approach for clarity and flexibility.  In addition, the execution efficiency of the reference element based approach is compared to execution efficiency of the component approach; with results that might surprise you.
+#.  As the last article in this group, :doc:`/articles/526/526-reference-element-style`, compares different styles implementing the reference element based approach for clarity and flexibility.  In addition, the execution efficiency of the reference element based approach is compared to execution efficiency of the component approach; with results that might surprise you.
 
 #.  As an aside, check `the difference between composite and compound <https://wikidiff.com/composite/compound>`_
 

@@ -9,7 +9,7 @@ An API with an OpenAPI 3.0 spec can be used to generate an AIMMS Library.
 This AIMMS Library can subsequently be used to ease interfacing the corresponding service significantly.
 
 This article illustrates interfacing a service with an OpenAPI 3.0 specification. 
-As you `know <https://how-to.aimms.com/Articles/561/561-openapi-overview.html>`_ the following architecture is provided:
+As you `know <https://how-to.aimms.com/articles/561/561-openapi-overview.html>`_ the following architecture is provided:
 
 .. image:: images/client-server-openapi-lib.png
     :align: center
@@ -27,7 +27,7 @@ The purpose of this article is to illustrate:
 
 #.  handle a response from such a library (arrow 4).
 
-However, to make this concrete, an example is used, which is presented `here <https://how-to.aimms.com/Articles/563/563-functional-geolocation-abstractapi.html>`_. This example illustrates a IP Locator. Note that to work with this example you will need an API key, from `abstractapi <https://app.abstractapi.com/api/ip-geolocation/tester>`_.
+However, to make this concrete, an example is used, which is presented `here <https://how-to.aimms.com/articles/563/563-functional-geolocation-abstractapi.html>`_. This example illustrates a IP Locator. Note that to work with this example you will need an API key, from `abstractapi <https://app.abstractapi.com/api/ip-geolocation/tester>`_.
 
 .. image:: images/tokyo.png
     :align: center

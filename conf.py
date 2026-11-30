@@ -313,7 +313,7 @@ numfig = True
 # Icons for the big sections: next to the page title and on the home page cards.
 # The names are the icons in sphinx-aimms-theme (sphinx_aimms_theme/icons).
 html_theme_options['section_icons'] = {
-    'Articles/363/363-getting-started-aimms': 'start',
+    'articles/363/363-getting-started-aimms': 'start',
     'licensing/index':                        'key',
     'aimms-ide/index':                        'ide',
     'aimms-language/index':                   'code',
@@ -324,8 +324,8 @@ html_theme_options['section_icons'] = {
     'integrations-data-exchange/index':       'exchange',
     'webui/index':                            'webui',
     'software-evolution/index':               'history',
-    'C_Examples/index':                       'box',
-    'C_Toolkit/index':                        'toolbox',
+    'examples/index':                       'box',
+    'toolkit/index':                        'toolbox',
 }
 
 # The Learn and download cards on the home page
@@ -335,3 +335,45 @@ html_theme_options['section_icons'].update({
     'https://www.aimms.com/support/downloads/#aimms-dev-download': 'download',
     'https://www.aimms.com/support/downloads/#aimms-other-download': 'box',
 })
+
+# --- Old URLs keep working ---------------------------------------------------------------
+# The folders Articles, C_Examples and C_Toolkit were renamed to articles, examples and
+# toolkit (lowercase URLs). After each build, every page under those folders also gets a
+# small page at its old URL that sends the reader on (keeping any #anchor), so links from
+# search engines, the community, GitHub READMEs and the other help sites still work.
+OLD_FOLDERS = {'articles/': 'Articles/', 'examples/': 'C_Examples/', 'toolkit/': 'C_Toolkit/'}
+
+_REDIRECT = """<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>This page has moved</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{canonical}">
+<meta http-equiv="refresh" content="0; url={rel}">
+<script>location.replace("{rel}" + location.hash);</script>
+</head><body><p>This page has moved to <a href="{rel}">{canonical}</a>.</p></body></html>
+"""
+
+
+def _write_old_urls(app, exception):
+    if exception or app.builder.format != 'html':
+        return
+    import os
+    base = html_baseurl.rstrip('/') + '/'
+    for doc in app.env.found_docs:
+        for new, old in OLD_FOLDERS.items():
+            if doc.startswith(new):
+                target = app.builder.get_target_uri(doc)
+                path = os.path.join(app.outdir, old + target[len(new):])
+                page = os.path.join(app.outdir, target)
+                # Windows: Articles and articles are the same folder; never overwrite the page
+                if os.path.exists(path) and os.path.samefile(path, page):
+                    continue
+                os.makedirs(os.path.dirname(path), exist_ok=True)
+                with open(path, 'w', encoding='utf-8') as f:
+                    # relative, so it also works on staging and in a local build
+                    rel = '../' * (old + target[len(new):]).count('/') + target
+                    f.write(_REDIRECT.format(rel=rel, canonical=base + target))
+
+
+def setup(app):
+    app.connect('build-finished', _write_old_urls)

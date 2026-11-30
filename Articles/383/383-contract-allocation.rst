@@ -153,7 +153,7 @@ For exporting the results Excel, we do something similar:
 
 .. aimms:procedure:: pr_requestResults
 
-   This procedure will generate all the possible mappings in DEX based on current identifier DEX annotations. Details on how to setup annotations can be found `here <https://how-to.aimms.com/Articles/528/528-how-to-set-up-data-exchange-basics.html#generate-mapping-file>`_. 
+   This procedure will generate all the possible mappings in DEX based on current identifier DEX annotations. Details on how to setup annotations can be found `here <https://how-to.aimms.com/articles/528/528-how-to-set-up-data-exchange-basics.html#generate-mapping-file>`_. 
    We will then make a copy of an empty Excel file to write our information. Then, using ``webui::RequestFileDownload`` to export.
 
    .. code-block:: aimms

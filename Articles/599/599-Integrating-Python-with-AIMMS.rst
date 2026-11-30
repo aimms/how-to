@@ -25,7 +25,7 @@ The remainder of this article is organized as follows:
 Example 
 ----------------
 
-This article illustrate procedures used in `Bias in AI example <https://how-to.aimms.com/Articles/623/623-bias-in-ai.html>`_, please download it and test the following explanations. 
+This article illustrate procedures used in `Bias in AI example <https://how-to.aimms.com/articles/623/623-bias-in-ai.html>`_, please download it and test the following explanations. 
 
 Creating the Python Service
 -----------------------------

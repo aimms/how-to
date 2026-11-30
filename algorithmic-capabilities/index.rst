@@ -9,13 +9,13 @@ Algorithmic Capabilities
    :maxdepth: 1
    :titlesonly:
    
-   /Articles/559/559-adding-solver
-   /Articles/609/609-link-solvers
-   /Articles/277/277-aimms-with-gurobi
-   /Articles/208/208-setting-options
-   /Articles/274/274-using-project-local-solver-configuration
-   /Articles/13/13-Solver-Logging-PRO
-   /Articles/13/13-Solver-Logging-IDE
+   /articles/559/559-adding-solver
+   /articles/609/609-link-solvers
+   /articles/277/277-aimms-with-gurobi
+   /articles/208/208-setting-options
+   /articles/274/274-using-project-local-solver-configuration
+   /articles/13/13-Solver-Logging-PRO
+   /articles/13/13-Solver-Logging-IDE
    constraint-programming/index
    gmp/index
    mixed-integer-programming/index
