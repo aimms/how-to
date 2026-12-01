@@ -1,11 +1,11 @@
-C_Language/104-using-email-client-library.rst	articles/104/104-using-email-client-library.rst
-C_Other/104-using-email-client-library.rst	articles/104/104-using-email-client-library.rst
+C_Language/104-using-email-client-library.rst	articles/413/413-sending-email-from-aimms.rst
+C_Other/104-using-email-client-library.rst	articles/413/413-sending-email-from-aimms.rst
 C_Licensing/105-adding-named-user-licenses.rst	articles/105/105-adding-named-user-licenses.rst
 C_Licensing/106-install-network-license.rst	articles/106/106-install-network-license.rst
 C_Language/109-convert-compound-sets.rst	articles/109/109-convert-compound-sets.rst
 C_Language/109-deprecate-compound-sets-overview.rst	articles/109/109-deprecate-compound-sets-overview.rst
-C_Language/104-creating-email-templates.rst	articles/111/111-creating-email-templates.rst
-C_Other/104-creating-email-templates.rst	articles/111/111-creating-email-templates.rst
+C_Language/104-creating-email-templates.rst	articles/413/413-sending-email-from-aimms.rst
+C_Other/104-creating-email-templates.rst	articles/413/413-sending-email-from-aimms.rst
 C_Language/112-Integer-properties.rst	articles/112/112-Integer-properties.rst
 C_UI/113-diff-WinUI-WebUI.rst	articles/113/113-diff-WinUI-WebUI.rst
 C_Deployment/114-execute.rst	articles/114/114-execute.rst
@@ -120,3 +120,6 @@ articles/711/711-skill-aimms-workflow-panel.rst	articles/718/718-winui-to-webui.
 articles/711/711-skill-buttons-to-secondary-action.rst	articles/718/718-winui-to-webui.rst
 software-evolution/winui-to-webui/index.rst	articles/718/718-winui-to-webui.rst
 articles/413/413-e-mail-and-sound-support.rst	articles/413/413-sending-email-from-aimms.rst
+articles/104/104-using-email-client-library.rst	articles/413/413-sending-email-from-aimms.rst
+articles/111/111-creating-email-templates.rst	articles/413/413-sending-email-from-aimms.rst
+aimms-libraries/repository-library/email-client-library/index.rst	articles/413/413-sending-email-from-aimms.rst
