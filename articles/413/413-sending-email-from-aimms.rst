@@ -20,7 +20,7 @@ Running it on AIMMS Cloud is not covered.
 Prerequisites
 -------------
 
-* AIMMS 25.4 or later, with the Python-Bridge set up as described in :doc:`../689/689-nice-to-meet-you-pyaimms`:
+* AIMMS 26.8 or later, with the Python-Bridge set up as described in :doc:`../689/689-nice-to-meet-you-pyaimms`:
   a ``pyproject.toml`` file, the ``pyaimms`` repository library, and the ``pyaimms_bridge.py`` connection module.
 * An SMTP server that you are allowed to send email through. This can be your company mail server,
   or an email service that offers an SMTP relay, such as `Mailjet <https://www.mailjet.com/>`_, Brevo or SMTP2GO.
