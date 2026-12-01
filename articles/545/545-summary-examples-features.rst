@@ -180,10 +180,6 @@ This page has a summary of the examples versus AIMMS features used in them.
     
     Nothing yet!
 
-.. dropdown:: Email Client Library
-    
-    Nothing yet!
-
 .. dropdown:: Forecasting Library
     
     * :doc:`../550/550-demand-forecasting`       

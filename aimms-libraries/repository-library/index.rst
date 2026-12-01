@@ -18,7 +18,6 @@ Here, you can find documentation about it:
    aimmsxllibrary/index
    cmd-library/index
    data-exchange-library/index
-   email-client-library/index
    http_client_library/index
    unit-test-library/index
    webui-library/index
