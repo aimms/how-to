@@ -113,8 +113,10 @@ Create a scenario
   ```
 
   In an existing page, keep the markers that page already uses.
-- **File names:** lowercase with hyphens (`create-scenario.rst`). File names are case
-  sensitive on Linux (the pipeline) even when Windows builds pass.
+- **File names:** lowercase with hyphens (`create-scenario.rst`), never spaces, for pages,
+  images and downloads alike. File names are case sensitive on Linux (the pipeline) even
+  when Windows builds pass. A space inside a path in a directive (`images/page diff.png`)
+  is dropped by Sphinx, so the reference quietly points to another file name.
 - **Links:** `:doc:` to pages in this repo, `:ref:` to labels (survives title changes), the
   intersphinx roles or full URLs for the other aimms sites, and aimms functions with
   `:aimms:func:` (other aimms objects with their `:aimms:...:` role or `:any:`). Names that
@@ -147,7 +149,9 @@ Create a scenario
 - **Toctrees:** every `.. toctree::` has `:maxdepth: 1`, so a section page lists only its
   direct children (the menu on the left shows the deeper levels). The hidden toctree in
   `index.rst` also has `:titlesonly:`. Entries are file names without `.rst`, lowercase with
-  hyphens, no spaces. Every page is in exactly one toctree.
+  hyphens, no spaces. Options and entries use the same indentation, with a blank line
+  between them: an entry indented deeper than `:maxdepth:` is read with a leading space
+  and the page is not found. Every page is in exactly one toctree.
 - **PDFs:** to show a PDF inside a page use `.. aimms-pdf:: <url>` (options `:title:` and
   `:height:`); it adds "Open in a new tab" and "Download PDF". For a plain link use
   `:download:` or a normal link.
