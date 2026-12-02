@@ -1,201 +1,102 @@
-Schedule Regular Jobs
-======================
+Schedule Regular Jobs with AIMMS Cloud Tasks
+=============================================
 
 .. meta::
-   :description: Solve a model at regular times, like every night or every ten minutes, with Tasks v2 on aimms Cloud or with jobs that reschedule themselves.
-   :keywords: schedule jobs, recurring jobs, Tasks, aimms Cloud, automation, PRO library
+   :description: Run an aimms procedure at regular times, like every night or every hour, by scheduling a recurring task on aimms Cloud.
+   :keywords: schedule jobs, recurring jobs, scheduled tasks, Tasks, aimms Cloud, DEX, REST service
 
-.. https://gitlab.aimms.com/Chris/aimms-how-to/issues/80
-.. Nirvana project 0006
+Some applications need to solve a model at regular times, for example every night or every hour.
+On AIMMS Cloud you do this with a *recurring task*: you expose a procedure in your app as a service,
+and AIMMS Cloud runs that service at the times you set.
 
+Prerequisites
+-------------
 
-Some applications involve solving a mathematical program regularly, for instance every night or every ten minutes. 
+* Your app runs on AIMMS Cloud and uses the Data Exchange (DEX) library.
+* Tasks are enabled for your AIMMS Cloud account. Tasks need a special "REST" license profile;
+  contact AIMMS Customer Support to enable it.
 
-There are two mechanisms available to achieve this:
+Expose the procedure as a service
+---------------------------------
 
-#.  `Tasks v2 on AIMMS Cloud <https://documentation.aimms.com/cloud/tasks.html#schedule-task-s>`_ 
-    explains clearly how to achieve regular execution easily.
-
-#.  AIMMS Cloud jobs that reschedule themselves. This may be a bit tricky and warrants a detailed example.
-
-In the remainder of this article, we'll discuss how an AIMMS job can reschedule itself, as depicted in the next picture.
-
-.. image:: images/DelegationLevel.png
-    :align: center
-
-|
-
-Effectively, this realizes that the job at hand is solved regularly. As you can see from this image:
-
-* The WebUI session you start via AIMMS Cloud has an associated AIMMS data session. This data session has a ``pro::CurrentDelegationLevel()`` of 0; there is no delegation of work yet.
-
-* The AIMMS solver session started from this AIMMS Data Session has a ``pro::CurrentDelegationLevel()`` of 1; it is the consequence of one delegation.
-
-* The AIMMS solver session started from the above AIMMS solver session has a ``pro::CurrentDelegationLevel()`` of 1 higher than its predecessor.
-
-.. Note: The WebUI session can be closed as soon as the sequence is started; each server job schedules the next before doing its actual work. The WebUI session is only used to start the sequence.
-
-To start this sequence, the following code is used.
-
-.. code-block:: aimms 
-    :linenos:
-
-    Procedure pr_OnButtonStartServerSessions {
-        Body: {
-            ep_PayloadProcedure := StringToElement( AllProcedures, "pr_Friesian", create: 0 );
-            pr_IterativeJobScheduling(
-                maxDelegateLevel   :  4,
-                timeIncrement      :  2[second], 
-                epPayloadProcedure :  ep_PayloadProcedure);
-        }
-    }
-
-Each line is explained as follows:
-
-#. Determine the payload procedure that should be executed by each solver session.  Here it is the ``pr_Friesian``, as Friesian horses are excellent workhorses.
-
-#. A call to the procedure that actually starts each solver session.
-
-#. The number of server sessions started is controlled by ``maxDelegateLevel``
-
-#. The argument ``timeIncrement``, is the time between sessions measured in seconds. 
-
-#. The procedure to be executed regularly passed via the arguments.
-
-The center piece of the project is the procedure ``pr_IterativeJobScheduling``:
+Give the procedure that does the work the ``dex::ServiceName`` attribute.
+The service name is what you select when you schedule the task.
 
 .. code-block:: aimms
     :linenos:
-    
-    Procedure pr_IterativeJobScheduling {
-        Arguments: (maxDelegateLevel,timeIncrement,epPayloadProcedure);
+    :emphasize-lines: 9
+
+    Procedure pr_NightlyRun {
         Body: {
-            if pro::CurrentDelegationLevel() < maxDelegateLevel then
-                if pro::DelegateToServer(
-                        requestDescription :  
-                            formatString("The %i'th iteration of %e",  
-                                pro::CurrentDelegationLevel()+1, 
-                                epPayloadProcedure),
-                        waitForCompletion  :  0,
-                        completionCallback :  'pro::session::EmptyCallback',
-                        delegationOverride :  pro::CurrentDelegationLevel() + 1,
-                        scheduledAt        :  
-                            if pro::CurrentDelegationLevel() then 
-                                MomentToString( sp_LocalTimeFormat, [second], 
-                                    CurrentToString(sp_ReferenceTimeformat), 
-                                    timeIncrement ) 
-                            else "" endif
-                    ) then
-                    return 1 ;
-                endif ;
-            endif ;
-            
-            Apply( epPayloadProcedure );  
+            ! Read the input data, solve, and store the results.
+            pr_ReadInput();
+            solve mp_Planning;
+            pr_StoreResults();
+            return 1;
         }
-        Parameter maxDelegateLevel {
-            Property: Input;
-        }
-        Parameter timeIncrement {
-            Unit: second;
-            Property: Input;
-        }
-        ElementParameter epPayloadProcedure {
-            Range: AllProcedures;
-            Default: 'MainExecution';
-            Property: Input;
-        }
+        dex::ServiceName: nightlyRun;
     }
 
-    
-Each portion of the procedure code is explained below:
+A task runs without a user interface, so the procedure must read its own input and store its own results,
+for example in a database or in AIMMS Cloud storage.
+For a complete service, including reading the request data and writing a response,
+see :doc:`../567/567-aimms-service`.
 
-#.  Line 4: Limit the number of recurring jobs.
-    When your application does not have a fixed number of jobs, 
-    you can remove this line and the argument ``maxDelegateLevel``.
+Then publish the app on AIMMS Cloud.
 
-#.  Line 6: ``requestDescription``: to properly identify each job in job overviews and in the session logs.
+Schedule the task in the AIMMS Portal
+-------------------------------------
 
-#.  Line 9: ``delegationOverride``: necessary to submit jobs from within server sessions.
+#.  In the AIMMS Portal, open the **Tasks** page and click **+ New task**.
 
-#.  Line 10: ``scheduleAt``: Construct the next time the job is to be executed.   
-    By using the Local timezone, ambiguities regarding daylight saving time are avoided.
-    Here ``sp_LocalTimFmt = "%c%y-%m-%d %H:%M:%S%TZ('Local')"``.
+#.  Select the **App name** and **App version**, and enter the **Service name**, here ``nightlyRun``.
 
-#.  Line 16: This will execute the payload for each of the server sessions started.
-    The `APPLY <https://documentation.aimms.com/language-reference/procedural-language-components/procedures-and-functions/calls-to-procedures-and-functions.html#the-apply-operator>`_ operator is used here.
+#.  Set when the task runs:
 
-To operate, the example that can be downloaded :download:`here <downloads/JobRepetition.zip>`.
+    * **Schedule for**: the first run, for example tonight at 01:00.
+    * **Schedule interval**: how often it repeats, for example ``1 day``.
 
-#.  Create an .aimmspack, publish on your AIMMS Cloud.
+#.  Under **Request data**, upload the input file for the task.
 
-#.  Launch it and press the only button
+#.  Create the task.
 
-#.  Close the app. Yes, once the sequence of server sessions is started, the WebUI of the enclosed example is no longer of use - it can be closed.
+The **Tasks** page then shows the task with its **Scheduled for** time and **Schedule interval**.
 
-#.  Go to job tab in the AIMMS Portal and watch new jobs being created, queued, running, and finished.
+For details on each field, see
+`Tasks <https://documentation.aimms.com/cloud/newportal-tasks.html>`_ in the AIMMS Cloud documentation.
 
-.. image:: images/PROJobs.png
-    :align: center
+Schedule the task through the REST API
+--------------------------------------
 
-|
+To schedule a task from a script or another system, use the AIMMS Cloud Tasks REST API.
+The create-task endpoint (``POST /pro-api/v2/tasks/{appName}/{serviceName}``) accepts these query parameters:
 
-.. note::
+* ``scheduleFor``: the time after which the task runs, in the format ``YYYY-MM-DD hh:mm:ss +HH:MM``.
+  Without a time zone offset, the time is in UTC.
+* ``scheduleIn``: a delay before the task runs, for example ``2 hours`` or ``PT2H``.
+* ``scheduleInterval``: the repeat interval, for example ``1 day``.
 
-    * When you check the ``session.log`` files, you may encounter a line like:
+The API key you use needs the "Task" scope.
+See `Schedule Task(s) <https://documentation.aimms.com/cloud/managing-tasks.html#schedule-task-s>`_
+in the AIMMS Cloud documentation.
 
-        .. code-block:: none
+Stop a recurring task
+---------------------
 
-            12:10:46,186 0x7f6389d90700 [INFO] {PRO.Client.Library} pr_Friesian(): At 2018-09-04 12:10:46 (UTC) delegation level is 3
+All runs of a recurring task form a group. To stop the repetition, delete the last scheduled task of the group.
+Through the REST API, call the delete-task endpoint without ``groupIndex``; it then deletes the last task in the group.
 
-        That is because the procedure ``pr_Friesian`` uses the procedure call ``pro::management::LocalLogInfo(...);`` to log some information about current solver session.
+Things to keep in mind
+----------------------
 
-    * When you want to interrupt a sequence of server jobs, please terminate the scheduled session before terminating the running session.
-
-.. note::
-
-    The reference time format is initialized as follows:
-    
-    .. code-block:: aimms
-        :linenos:
-
-        Procedure PostMainInitialization {
-            Body: {
-                if pro::GetPROEndPoint() then 
-                     pro::Initialize();
-                endif ;
-                
-                block ! Determine the reference time format to be used in MomentToString.
-                    p_getOPG := OptionGetValue(
-                        OptionName :  "use_UTC_forCaseAndStartEndDate", 
-                        Lower      :  p_lower, 
-                        Current    :  p_current, 
-                        Default    :  p_default, 
-                        Upper      :  p_upper);
-                    if p_getOPG > 0 then
-                        if p_current > 0 then
-                            sp_ReferenceTimeformat := sp_UTCTimeFormat ;
-                        else
-                            sp_ReferenceTimeformat := sp_LocalTimeFormat ;
-                        endif ;
-                    else
-                        ! option not defined.  Assume local time format.
-                        sp_ReferenceTimeformat := sp_LocalTimeFormat ;
-                    endif ;
-                endblock ;
-            }
-            Comment: {
-                "Add initialization statements here that require that the libraries are already initialized properly,
-                or add statements that require the Data Management module to be initialized."
-            }
-            Parameter p_getOPG;
-            Parameter p_lower;
-            Parameter p_current;
-            Parameter p_default;
-            Parameter p_upper;
-        }
+* A scheduled task joins the task queue at its scheduled time. When all task slots of your account are in use,
+  it waits until a slot is free, so it may start later than scheduled.
+* A run may reuse an idle session of the same app. Initialize the data your procedure needs at the start of each run,
+  instead of relying on what a previous run left behind.
 
 .. seealso::
-    * :doc:`80-receive-messages`
-    * `Tasks v2 on AIMMS Cloud <https://documentation.aimms.com/cloud/tasks.html#schedule-task-s>`_ 
-    * `APPLY <https://documentation.aimms.com/language-reference/procedural-language-components/procedures-and-functions/calls-to-procedures-and-functions.html#the-apply-operator>`_
 
+    * :doc:`../567/567-aimms-service`
+    * :doc:`../681/681-vessel-scheduling-services`
+    * `Tasks page in the AIMMS Portal <https://documentation.aimms.com/cloud/newportal-tasks.html>`_
+    * `Managing Tasks (REST API) <https://documentation.aimms.com/cloud/managing-tasks.html>`_
