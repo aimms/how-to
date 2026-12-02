@@ -1,4 +1,4 @@
-Schedule Regular Jobs with AIMMS Cloud Tasks
+Schedule Regular Jobs with aimms Cloud Tasks
 =============================================
 
 .. meta::
@@ -6,15 +6,19 @@ Schedule Regular Jobs with AIMMS Cloud Tasks
    :keywords: schedule jobs, recurring jobs, scheduled tasks, Tasks, aimms Cloud, DEX, REST service
 
 Some applications need to solve a model at regular times, for example every night or every hour.
-On AIMMS Cloud you do this with a *recurring task*: you expose a procedure in your app as a service,
-and AIMMS Cloud runs that service at the times you set.
+On aimms Cloud you do this with a *recurring task*: you expose a procedure in your app as a service,
+and aimms Cloud runs that service at the times you set.
+
+.. note::
+
+    For apps on aimms PRO On-Premise, see :doc:`80-regularly-scheduling-jobs-on-prem`.
 
 Prerequisites
 -------------
 
-* Your app runs on AIMMS Cloud and uses the Data Exchange (DEX) library.
-* Tasks are enabled for your AIMMS Cloud account. Tasks need a special "REST" license profile;
-  contact AIMMS Customer Support to enable it.
+* Your app runs on aimms Cloud and uses the Data Exchange (DEX) library.
+* Tasks are enabled for your aimms Cloud account. Tasks need a special "REST" license profile;
+  contact aimms Customer Support to enable it.
 
 Expose the procedure as a service
 ---------------------------------
@@ -38,16 +42,16 @@ The service name is what you select when you schedule the task.
     }
 
 A task runs without a user interface, so the procedure must read its own input and store its own results,
-for example in a database or in AIMMS Cloud storage.
+for example in a database or in aimms Cloud storage.
 For a complete service, including reading the request data and writing a response,
 see :doc:`../567/567-aimms-service`.
 
-Then publish the app on AIMMS Cloud.
+Then publish the app on aimms Cloud.
 
-Schedule the task in the AIMMS Portal
+Schedule the task in the aimms Portal
 -------------------------------------
 
-#.  In the AIMMS Portal, open the **Tasks** page and click **+ New task**.
+#.  In the aimms Portal, open the **Tasks** page and click **+ New task**.
 
 #.  Select the **App name** and **App version**, and enter the **Service name**, here ``nightlyRun``.
 
@@ -63,12 +67,12 @@ Schedule the task in the AIMMS Portal
 The **Tasks** page then shows the task with its **Scheduled for** time and **Schedule interval**.
 
 For details on each field, see
-`Tasks <https://documentation.aimms.com/cloud/newportal-tasks.html>`_ in the AIMMS Cloud documentation.
+`Tasks <https://documentation.aimms.com/cloud/newportal-tasks.html>`_ in the aimms Cloud documentation.
 
 Schedule the task through the REST API
 --------------------------------------
 
-To schedule a task from a script or another system, use the AIMMS Cloud Tasks REST API.
+To schedule a task from a script or another system, use the aimms Cloud Tasks REST API.
 The create-task endpoint (``POST /pro-api/v2/tasks/{appName}/{serviceName}``) accepts these query parameters:
 
 * ``scheduleFor``: the time after which the task runs, in the format ``YYYY-MM-DD hh:mm:ss +HH:MM``.
@@ -78,7 +82,7 @@ The create-task endpoint (``POST /pro-api/v2/tasks/{appName}/{serviceName}``) ac
 
 The API key you use needs the "Task" scope.
 See `Schedule Task(s) <https://documentation.aimms.com/cloud/managing-tasks.html#schedule-task-s>`_
-in the AIMMS Cloud documentation.
+in the aimms Cloud documentation.
 
 Stop a recurring task
 ---------------------
@@ -98,5 +102,5 @@ Things to keep in mind
 
     * :doc:`../567/567-aimms-service`
     * :doc:`../681/681-vessel-scheduling-services`
-    * `Tasks page in the AIMMS Portal <https://documentation.aimms.com/cloud/newportal-tasks.html>`_
+    * `Tasks page in the aimms Portal <https://documentation.aimms.com/cloud/newportal-tasks.html>`_
     * `Managing Tasks (REST API) <https://documentation.aimms.com/cloud/managing-tasks.html>`_
