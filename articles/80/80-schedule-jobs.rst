@@ -11,7 +11,7 @@ and aimms Cloud runs that service at the times you set.
 
 .. note::
 
-    For apps on aimms PRO On-Premise, see :doc:`80-regularly-scheduling-jobs-on-prem`.
+    For apps on aimms PRO On-Premise, see :doc:`../720/720-regularly-scheduling-jobs-on-prem`.
 
 Prerequisites
 -------------

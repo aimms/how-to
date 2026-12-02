@@ -9,4 +9,4 @@ Here you can find articles about techniques for apps that run on aimms PRO On-Pr
 .. toctree::
    :maxdepth: 1
 
-   /articles/80/80-regularly-scheduling-jobs-on-prem
+   /articles/720/720-regularly-scheduling-jobs-on-prem
