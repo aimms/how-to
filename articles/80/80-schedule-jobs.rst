@@ -60,7 +60,8 @@ Schedule the task in the aimms Portal
     * **Schedule for**: the first run, for example tonight at 01:00.
     * **Schedule interval**: how often it repeats, for example ``1 day``.
 
-#.  Under **Request data**, upload the input file for the task.
+#.  If your service reads input, upload the input file under **Request data**.
+    A service without input needs no request data.
 
 #.  Create the task.
 
@@ -73,14 +74,31 @@ Schedule the task through the REST API
 --------------------------------------
 
 To schedule a task from a script or another system, use the aimms Cloud Tasks REST API.
-The create-task endpoint (``POST /pro-api/v2/tasks/{appName}/{serviceName}``) accepts these query parameters:
+Send a ``POST`` request to the create-task endpoint:
+
+* ``https://[account-name].aimms.cloud/pro-api/v2/tasks/{appName}/{appVersion}/{serviceName}``
+  runs the service in a specific app version.
+* ``https://[account-name].aimms.cloud/pro-api/v2/tasks/{appName}/{serviceName}``
+  runs it in the app version tagged as latest.
+
+These query parameters set when the task runs:
 
 * ``scheduleFor``: the time after which the task runs, in the format ``YYYY-MM-DD hh:mm:ss +HH:MM``.
   Without a time zone offset, the time is in UTC.
 * ``scheduleIn``: a delay before the task runs, for example ``2 hours`` or ``PT2H``.
-* ``scheduleInterval``: the repeat interval, for example ``1 day``.
+* ``scheduleInterval``: the repeat interval, for example ``1 day`` or ``10 minutes``.
 
-The API key you use needs the "Task" scope.
+For example, this request runs the service ``nightlyRun`` of version 1.0 of the app ``Planning``
+every day, starting tonight at 01:00 Amsterdam time:
+
+.. code-block:: none
+
+    POST https://[account-name].aimms.cloud/pro-api/v2/tasks/Planning/1.0/nightlyRun?scheduleFor=2026-12-04 01:00 +01:00&scheduleInterval=1 day
+    apiKey: <your-api-key>
+
+Pass your API key in the ``apiKey`` header. The key needs the "Task" scope.
+The request body is the service's input; a service without input accepts an empty body.
+Tools like Postman encode the spaces in the query parameters for you.
 See `Schedule Task(s) <https://documentation.aimms.com/cloud/managing-tasks.html#schedule-task-s>`_
 in the aimms Cloud documentation.
 
@@ -88,7 +106,9 @@ Stop a recurring task
 ---------------------
 
 All runs of a recurring task form a group. To stop the repetition, delete the last scheduled task of the group.
-Through the REST API, call the delete-task endpoint without ``groupIndex``; it then deletes the last task in the group.
+You can do this on the **Tasks** page of the aimms Portal, or through the REST API:
+send ``DELETE https://[account-name].aimms.cloud/pro-api/v2/tasks/{id}`` without the ``groupIndex`` query parameter,
+and it deletes the last task in the group.
 
 Things to keep in mind
 ----------------------
