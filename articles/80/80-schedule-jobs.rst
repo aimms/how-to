@@ -26,21 +26,22 @@ Expose the procedure as a service
 Give the procedure that does the work the ``dex::ServiceName`` attribute.
 The service name is what you select when you schedule the task.
 
+In the example app ``RepetitiveJob``, the procedure ``pr_FriesianTask`` is exposed as the service ``doFriesian``:
+
 .. code-block:: aimms
     :linenos:
-    :emphasize-lines: 9
+    :emphasize-lines: 6
 
-    Procedure pr_NightlyRun {
+    Procedure pr_FriesianTask {
         Body: {
-            ! Read the input data, solve, and store the results.
-            pr_ReadInput();
-            solve mp_Planning;
-            pr_StoreResults();
+            pr_Friesian();
             return 1;
         }
-        dex::ServiceName: nightlyRun;
+        dex::ServiceName: doFriesian;
     }
 
+Here ``pr_Friesian`` does the actual work; in the example it only writes a line to the log.
+In your own app, this is the procedure that reads the input data, solves, and stores the results.
 A task runs without a user interface, so the procedure must read its own input and store its own results,
 for example in a database or in aimms Cloud storage.
 For a complete service, including reading the request data and writing a response,
@@ -53,14 +54,14 @@ Schedule the task in the aimms Portal
 
 #.  In the aimms Portal, open the **Tasks** page and click **+ Create task**.
 
-#.  Select the **App name** and **App version**, and enter the **Service name**, here ``nightlyRun``.
+#.  Select the **App name** and **App version**, and enter the **Service name**, here ``doFriesian``.
 
 #.  Set when the task runs:
 
     * **Schedule for**: the first run, for example tonight at 01:00.
       Alternatively, use **Schedule in** for a delay from now, for example ``2 hours``.
       With neither, the first run starts right away.
-    * **Schedule interval**: how often it repeats, for example ``1 day``.
+    * **Schedule interval**: how often it repeats, for example ``1 day`` or, as in the example, ``10 minutes``.
 
 #.  If your service reads input, upload the input file under **Request data**.
     A service without input needs no request data.
@@ -100,24 +101,27 @@ These query parameters set when the task runs:
 * ``scheduleIn``: a delay before the task runs, for example ``2 hours`` or ``PT2H``.
 * ``scheduleInterval``: the repeat interval, for example ``1 day`` or ``10 minutes``.
 
-For example, this request runs the service ``nightlyRun`` of version 1.0 of the app ``Planning``
-every day, starting tonight at 01:00 Amsterdam time:
+For example, this request runs the service ``doFriesian`` of version 1.0.0.00 of the app ``RepetitiveJob``
+every 10 minutes, starting right away:
 
 .. code-block:: none
 
-    POST https://[account-name].aimms.cloud/pro-api/v2/tasks/Planning/1.0/nightlyRun?scheduleFor=2026-12-04 01:00 +01:00&scheduleInterval=1 day
+    POST https://[account-name].aimms.cloud/pro-api/v2/tasks/RepetitiveJob/1.0.0.00/doFriesian?scheduleInterval=10 minutes
     apiKey: <your-api-key>
+
+To start the first run tonight at 01:00 Amsterdam time instead, add ``&scheduleFor=2026-12-04 01:00 +01:00``.
 
 Pass your API key in the ``apiKey`` header. The key needs the "Task" scope.
 The request body is the service's input; a service without input accepts an empty body.
 Without ``scheduleFor`` or ``scheduleIn``, the first run starts right away.
+Tools like Postman encode the spaces in the query parameters for you.
 The response describes the created task; keep its ``id``, because you need it to stop the task.
 
 .. figure:: images/postman-create-task.png
     :align: center
 
-    Creating the same recurring task in Postman, with the API key in the ``apiKey`` header.
-Tools like Postman encode the spaces in the query parameters for you.
+    The same request in Postman, with the API key in the ``apiKey`` header.
+
 See `Schedule Task(s) <https://documentation.aimms.com/cloud/managing-tasks.html#schedule-task-s>`_
 in the aimms Cloud documentation.
 
