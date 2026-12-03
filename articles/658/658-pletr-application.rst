@@ -1,5 +1,5 @@
-The AIMMS application pletR
-============================
+The aimms application pletR
+===========================
 
 .. meta::
    :description: Install, report on and follow the plet MySQL database on your aimms Cloud with the pletR application, to watch long running tasks.
@@ -7,14 +7,15 @@ The AIMMS application pletR
 
 :download:`AIMMS 24.5 project download <model/pletR.zip>`
 
-The AIMMS 24.5 application pletR administers, reports on, and follows the MySQL database **plet**.
+The aimms 24.5 application pletR administers, reports on, and follows the MySQL database **plet**.
 
 .. image:: images/cactus-cowboy-road-roller.png
+    :alt: A road roller, the picture behind the name pletR
     :align: center
 
 
-Install **plet** database.
-^^^^^^^^^^^^^^^^^^^^^^^^^^
+Install the ``plet`` database
+-----------------------------
 
 When the ``plet`` action is greyed, this means that the database was installed previously.
 Otherwise, install the ``plet`` MySQL database on the cloud at hand by invoking the ``install`` action. 
@@ -27,17 +28,18 @@ task.  The diagnostic will be green when it successfully logged start, finish an
  
 
 Overview of tasks
-^^^^^^^^^^^^^^^^^^
+------------------
 
 The page "Overview" provides an overview of the tasks ran, and the tasks are sorted by start time.
 
 .. image:: images/task-overview.png
+    :alt: The Overview page of pletR with the tasks sorted by start time
     :align: center
 
 Note that the last entry misses the stop time; indicating that this task is still running.
 
 Follow of a task
-^^^^^^^^^^^^^^^^^^^^^^
+----------------------
 
 The page "Follow" offers you the chance of following a running task: showing the five last log lines of that 
 running task and refreshing that window every five seconds.
@@ -45,22 +47,24 @@ running task and refreshing that window every five seconds.
 After selecting that running task, the window may look as follows:
 
 .. image:: images/follow-task.png
+    :alt: Following a running task in pletR
     :align: center
 
 Providing both the administrative details of the task, and the last few log lines.
 
 Details of a task
-^^^^^^^^^^^^^^^^^^^^
+--------------------
 
 The page "Details" provides the details of a task.  
-The task just executed did not encounter any errors, 
+The most recent task did not encounter any errors, 
 therefor the corresponding tables remain empty:
 
 .. image:: images/follow-task.png
+    :alt: The empty error tables of a task that ran without errors
     :align: center
 
 Provides services
-^^^^^^^^^^^^^^^^^^^^
+--------------------
 
 Currently, pletR provides two services: ``taskTail``, and  ``taskLog``. 
  
@@ -108,7 +112,7 @@ The response of this service provides the last few log lines. For instance:
 
 
 The second service ``taskLog`` only needs the task id.
-It will generate a similar log file, just all lines, for instance:
+It will generate a similar log file, with all lines, for instance:
 
 .. code-block:: json 
     :linenos:

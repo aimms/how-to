@@ -1,9 +1,0 @@
-{# Import the theme's layout. #} {% extends "!layout.html" %} 
-
-
-{% block document %} {{ super() }} {% if (("index" in pagename) or ("ContentIndex" in pagename) or ("search" in pagename)) %} {# Do nothing :) I don't know how to do the negation properly in
-Jinja #} {% else %} {% if Display_3rd_Party_Extensions %}
-
-{% endif %} {% endif %}
-
-{% endblock %}

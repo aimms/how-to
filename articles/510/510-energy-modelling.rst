@@ -46,15 +46,21 @@ A graphical representation of the various timescales of different power systems 
 
 .. note:: For a more expansive formulation of the power system optimum operations planning problems we suggest reviewing the `MATPOWER - MOST User's Manual <https://matpower.org/docs/MOST-manual.pdf>`__
 
+.. toctree::
+   :maxdepth: 1
+   :hidden:
+
+   510-opf
+   510-unit-commitment
+
 Tutorials
 -----------
 
 We have included two AIMMS tutorials for formulating and solving the above power system planning problems (UC and OPF). You can navigate the pages below to find the required tutorials:
 
 
-.. toctree::
-  510-opf
-  510-unit-commitment
+* :doc:`510-opf`
+* :doc:`510-unit-commitment`
 
 
 .. note:: The UC tutorial is currently under construction but you can still use the page above to get an idea of the standard formulation of the UC problem which you can implement in AIMMS. 
