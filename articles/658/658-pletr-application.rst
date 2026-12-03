@@ -14,8 +14,8 @@ The aimms 24.5 application pletR administers, reports on, and follows the MySQL 
     :align: center
 
 
-Install the plet database
--------------------------
+Install the ``plet`` database
+-----------------------------
 
 When the ``plet`` action is greyed, this means that the database was installed previously.
 Otherwise, install the ``plet`` MySQL database on the cloud at hand by invoking the ``install`` action. 
