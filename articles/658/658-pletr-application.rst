@@ -14,8 +14,8 @@ The aimms 24.5 application pletR administers, reports on, and follows the MySQL 
     :align: center
 
 
-Install **plet** database.
-^^^^^^^^^^^^^^^^^^^^^^^^^^
+Install the plet database
+-------------------------
 
 When the ``plet`` action is greyed, this means that the database was installed previously.
 Otherwise, install the ``plet`` MySQL database on the cloud at hand by invoking the ``install`` action. 
@@ -28,7 +28,7 @@ task.  The diagnostic will be green when it successfully logged start, finish an
  
 
 Overview of tasks
-^^^^^^^^^^^^^^^^^^
+------------------
 
 The page "Overview" provides an overview of the tasks ran, and the tasks are sorted by start time.
 
@@ -39,7 +39,7 @@ The page "Overview" provides an overview of the tasks ran, and the tasks are sor
 Note that the last entry misses the stop time; indicating that this task is still running.
 
 Follow of a task
-^^^^^^^^^^^^^^^^^^^^^^
+----------------------
 
 The page "Follow" offers you the chance of following a running task: showing the five last log lines of that 
 running task and refreshing that window every five seconds.
@@ -53,10 +53,10 @@ After selecting that running task, the window may look as follows:
 Providing both the administrative details of the task, and the last few log lines.
 
 Details of a task
-^^^^^^^^^^^^^^^^^^^^
+--------------------
 
 The page "Details" provides the details of a task.  
-The task just executed did not encounter any errors, 
+The most recent task did not encounter any errors, 
 therefor the corresponding tables remain empty:
 
 .. image:: images/follow-task.png
@@ -64,7 +64,7 @@ therefor the corresponding tables remain empty:
     :align: center
 
 Provides services
-^^^^^^^^^^^^^^^^^^^^
+--------------------
 
 Currently, pletR provides two services: ``taskTail``, and  ``taskLog``. 
  
@@ -112,7 +112,7 @@ The response of this service provides the last few log lines. For instance:
 
 
 The second service ``taskLog`` only needs the task id.
-It will generate a similar log file, just all lines, for instance:
+It will generate a similar log file, with all lines, for instance:
 
 .. code-block:: json 
     :linenos:
