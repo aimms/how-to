@@ -25,8 +25,8 @@ where the two differ, the rules for this site win. `CLAUDE.md` points here.
 - Do not commit, push or open a merge request unless asked. Leave changes for review.
 - Do not change `conf.py`, `pyproject.toml`, `.gitlab-ci.yml` or the home page (`index.rst`)
   unless asked.
-- Build before you say you are done (see Build). The pipeline builds with `-W`: a warning
-  fails it.
+- Run the lint and build before you say you are done (see What the pipeline checks, and
+  Build). The pipeline builds with `-W`: a warning fails it.
 - Document what the reader sees and does, never implementation details (source files,
   function names, internal events). Option names, menu items and messages must match the
   software exactly: never invent them. When the ticket or request is unclear about
@@ -88,8 +88,7 @@ Create a scenario
 - **keywords:** 5 to 10 comma-separated terms (never more than 10) people would search for: the main topic, its
   synonyms, the aimms names of the things involved, and the words a customer would use.
 - New pages always get both. When you edit a page that has no meta block, add one.
-- To list the pages that miss one, from the theme repo:
-  `python scripts\check-meta.py ..\<this repo>`.
+- To list the pages that miss one: `uv run python -m sphinx_aimms_theme.lint --report`.
 
 ## RST formatting
 
@@ -113,8 +112,10 @@ Create a scenario
   ```
 
   In an existing page, keep the markers that page already uses.
-- **File names:** lowercase with hyphens (`create-scenario.rst`). File names are case
-  sensitive on Linux (the pipeline) even when Windows builds pass.
+- **File names:** lowercase with hyphens (`create-scenario.rst`), never spaces, for pages,
+  images and downloads alike. File names are case sensitive on Linux (the pipeline) even
+  when Windows builds pass. A space inside a path in a directive (`images/page diff.png`)
+  is dropped by Sphinx, so the reference quietly points to another file name.
 - **Links:** `:doc:` to pages in this repo, `:ref:` to labels (survives title changes), the
   intersphinx roles or full URLs for the other aimms sites, and aimms functions with
   `:aimms:func:` (other aimms objects with their `:aimms:...:` role or `:any:`). Names that
@@ -130,6 +131,8 @@ Create a scenario
   to the page, named `<page-slug>-<what>.<png|gif>` in lowercase with hyphens. Screenshots
   of the product as it looks now. When a picture is still to be made, add the directive
   with the planned file name and tell the person you work for what to capture.
+  A purely decorative image (a logo next to a title that names the same thing) gets an
+  empty `:alt:`, so screen readers skip it; without `:alt:` they read the file path.
 - **Videos:** the only place for raw HTML. Use the build path `_images/`:
 
   ```rst
@@ -147,7 +150,12 @@ Create a scenario
 - **Toctrees:** every `.. toctree::` has `:maxdepth: 1`, so a section page lists only its
   direct children (the menu on the left shows the deeper levels). The hidden toctree in
   `index.rst` also has `:titlesonly:`. Entries are file names without `.rst`, lowercase with
-  hyphens, no spaces. Every page is in exactly one toctree.
+  hyphens, no spaces. Options and entries use the same indentation, with a blank line
+  between them: an entry indented deeper than `:maxdepth:` is read with a leading space
+  and the page is not found. Every page is in exactly one toctree.
+- **A toctree goes before the first section heading** of the page. The menu leaves out the
+  sub pages of a toctree inside a section. If a section should list the pages, give the
+  toctree `:hidden:` at the top and link the pages in the section with `:doc:`.
 - **PDFs:** to show a PDF inside a page use `.. aimms-pdf:: <url>` (options `:title:` and
   `:height:`); it adds "Open in a new tab" and "Download PDF". For a plain link use
   `:download:` or a normal link.
@@ -161,7 +169,7 @@ Create a scenario
 - `index.rst` follows the home page pattern of the theme
   (`sphinx-aimms-theme/docs/home-page-example.rst`): three colored path cards, topic cards,
   and the hidden toctree that is the site menu.
-- The quick searches under the home search are `home_search_suggestions` in `conf.py`.
+- The quick searches under the home search are `home_search_suggestions` in `site_config(...)` in `conf.py`.
   Now: WinUI to WebUI, SENSAI, WebUI, AIMMS Cloud, Licensing, Data Exchange. They should be what people look for most; change them only when
   asked.
 
@@ -169,12 +177,13 @@ Create a scenario
 
 The big sections have an icon next to their title and on their home page card. The icons are
 part of the theme (black and lime on light backgrounds, white on the blue header); this repo
-only says which icon goes with which page, at the end of `conf.py`:
+only says which icon goes with which page, in `section_icons` of `site_config(...)` in
+`conf.py`:
 
 ```python
-html_theme_options['section_icons'] = {
-    'cloud/index': 'cloud',      # docname (or the full URL of a card that links to another site): icon
-}
+    section_icons={
+        'cloud/index': 'cloud',      # docname (or the full URL of a card that links to another site): icon
+    },
 ```
 
 Icons of this site now:
@@ -194,6 +203,10 @@ Icons of this site now:
 | `software-evolution/index` | `history` |
 | `examples/index` | `box` |
 | `toolkit/index` | `toolbox` |
+| `https://documentation.aimms.com/` | `book` |
+| `https://elearning.aimms.com/` | `cap` |
+| `https://www.aimms.com/support/downloads/#aimms-dev-download` | `download` |
+| `https://www.aimms.com/support/downloads/#aimms-other-download` | `box` |
 
 **A new big section:** pick the icon that fits from the list below and add one line to
 `section_icons`. Use an icon only once per site when you can.
@@ -255,6 +268,33 @@ All icons in the theme:
 | `tree` | tree of blocks (model tree, model handling) |
 | `webui` | browser with widgets (WebUI, app development) |
 
+## What the pipeline checks
+
+The `docs_lint` job runs the rules of this file that a machine can check, and fails the MR on
+problems in what the branch changed. Run it yourself before you push:
+
+```
+uv run python -m sphinx_aimms_theme.lint --base origin/master --fix
+```
+
+(`origin/main` or `origin/develop` where that is the target branch.)
+
+- **A new file** must pass every rule: name, meta, title, heading order, images (alt text, in
+  `images/`, not too large, actually used), no em dash, lowercase aimms.
+- **A page you changed** must pass the page rules: meta block, title of 60 characters at most,
+  toctrees with `:maxdepth: 1`. If the page has no meta block, add one.
+- **A line you changed** must pass the line rules: image alt text and folder, no em dash, no
+  capital AIMMS in the text, no raw HTML (except videos), no HTML links to pages of the site.
+- **The shared setup** must never change here: `conf.py` holds only `site_config(...)`,
+  `pyproject.toml` lists only `sphinx-aimms-theme`, there is no `_templates/` or `_static/`,
+  `AGENTS.md` matches the theme and the docs jobs are in `.gitlab-ci.yml`. Anything that
+  should change for a site is changed in sphinx-aimms-theme, for all sites at once.
+- Old problems in lines and pages you did not touch are listed as debt and never block.
+- `--fix` repairs what is mechanical (toctrees). The problems also show on the lines of the MR
+  diff (Code Quality), each with the fix.
+- On MRs, Claude may add one comment with what the lint cannot check (clarity, structure,
+  tone). It is advice and never blocks; act on it where it is right.
+
 ## Build
 
 ```
@@ -269,8 +309,9 @@ uv run sphinx-build -W --keep-going -b linkcheck . _build/linkcheck
 - The theme builds the search index (Pagefind) at the end of the HTML build. Open
   `_build/html` through a local web server (`python -m http.server -d _build/html`) to try
   the search; it does not work from `file://`.
-- Warnings of type `aimms.config` come from the theme's check of `conf.py` (missing quick
-  searches, retired options, wrong Sphinx version). Fix the cause; do not silence them.
+- Warnings of type `aimms.config` come from the theme's check of `conf.py` (anything besides
+  `site_config(...)`, missing quick searches, wrong Sphinx version). Fix the cause; do not
+  silence them.
 - Never edit `_build/`.
 
 ## How-To specifics
