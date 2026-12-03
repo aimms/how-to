@@ -51,21 +51,33 @@ Then publish the app on aimms Cloud.
 Schedule the task in the aimms Portal
 -------------------------------------
 
-#.  In the aimms Portal, open the **Tasks** page and click **+ New task**.
+#.  In the aimms Portal, open the **Tasks** page and click **+ Create task**.
 
 #.  Select the **App name** and **App version**, and enter the **Service name**, here ``nightlyRun``.
 
 #.  Set when the task runs:
 
     * **Schedule for**: the first run, for example tonight at 01:00.
+      Alternatively, use **Schedule in** for a delay from now, for example ``2 hours``.
+      With neither, the first run starts right away.
     * **Schedule interval**: how often it repeats, for example ``1 day``.
 
 #.  If your service reads input, upload the input file under **Request data**.
     A service without input needs no request data.
 
-#.  Create the task.
+#.  Click **Create**.
 
-The **Tasks** page then shows the task with its **Scheduled for** time and **Schedule interval**.
+.. figure:: images/portal-create-task.png
+    :align: center
+
+    A task that runs the service ``doFriesian`` of the app ``RepetitiveJob`` every 10 minutes, starting right away.
+
+The **Tasks** page then lists each run of the task, with its state and its scheduled time.
+
+.. figure:: images/portal-tasks-list.png
+    :align: center
+
+    Four completed runs of the recurring task, 10 minutes apart.
 
 For details on each field, see
 `Tasks <https://documentation.aimms.com/cloud/newportal-tasks.html>`_ in the aimms Cloud documentation.
@@ -98,6 +110,13 @@ every day, starting tonight at 01:00 Amsterdam time:
 
 Pass your API key in the ``apiKey`` header. The key needs the "Task" scope.
 The request body is the service's input; a service without input accepts an empty body.
+Without ``scheduleFor`` or ``scheduleIn``, the first run starts right away.
+The response describes the created task; keep its ``id``, because you need it to stop the task.
+
+.. figure:: images/postman-create-task.png
+    :align: center
+
+    Creating the same recurring task in Postman, with the API key in the ``apiKey`` header.
 Tools like Postman encode the spaces in the query parameters for you.
 See `Schedule Task(s) <https://documentation.aimms.com/cloud/managing-tasks.html#schedule-task-s>`_
 in the aimms Cloud documentation.
