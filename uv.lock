@@ -641,7 +641,7 @@ wheels = [
 
 [[package]]
 name = "sphinx-aimms-theme"
-version = "1.5.0"
+version = "1.5.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aimms-pygments-style" },
@@ -654,9 +654,9 @@ dependencies = [
     { name = "sphinxcontrib-bibtex" },
     { name = "sphinxcontrib-spelling" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d1/1a/40a06199fba1ea915050cc7e058c1700fb75732d553661d78efd789c52c0/sphinx_aimms_theme-1.5.0.tar.gz", hash = "sha256:5671e25b72d1b76d14660b3bc7e2d7d3c5dc94d294a76e756ff2fa9648859102", size = 237733, upload-time = "2026-12-03T14:11:56.966Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/fd/73/8bc722503a54a9133adf5b3d46e51af7f2ab46aa99ef4bfdafe2db86c222/sphinx_aimms_theme-1.5.1.tar.gz", hash = "sha256:7cd1e16e4d08c8e513ff7a83820dad587b5a3fd1bbb4769d5e58f6ff7527bf2e", size = 238253, upload-time = "2026-12-03T18:34:17.903Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ee/ca/e942bc035993bbc809bfabc3ac56ee3753481796524bc8ade4766bb1d37a/sphinx_aimms_theme-1.5.0-py3-none-any.whl", hash = "sha256:0f3574d9a0f5c9aabba4b1d74fc11560c28023ef8c31aab4592cfaa92307bf41", size = 320147, upload-time = "2026-12-03T14:11:55.691Z" },
+    { url = "https://files.pythonhosted.org/packages/c6/51/114afd7650f23964d260120bb1b9ee98ff1de77a6090ca3307fa5d46cd60/sphinx_aimms_theme-1.5.1-py3-none-any.whl", hash = "sha256:705cfa11e00deb56a443f7eab3f9c119787fa449e40e77c873a14c667aa12a29", size = 320565, upload-time = "2026-12-03T18:34:16.297Z" },
 ]
 
 [[package]]
