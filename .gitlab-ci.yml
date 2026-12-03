@@ -33,15 +33,27 @@ linkcheck:
   script:
     - uv run sphinx-build -W --keep-going -b linkcheck . _build/linkcheck
 
-# AGENTS.md and CLAUDE.md are generated from sphinx-aimms-theme (the version in uv.lock).
-# Yellow when they are out of date: run `uv run python -m sphinx_aimms_theme.guidelines`
-# and commit the result. Does not block the pipeline.
-ai_guidelines:
+# The docs lint of sphinx-aimms-theme: the rules of AGENTS.md that a machine can check.
+# Fails the MR on problems in what it changed (new files, changed pages, changed lines) and
+# on any change to the shared setup (conf.py, pyproject.toml, AGENTS.md, these jobs). Old
+# problems elsewhere are listed but never block. The problems also show on the lines of the
+# MR diff (Code Quality). Locally: uv run python -m sphinx_aimms_theme.lint --base origin/master
+# Adapted from sphinx-aimms-theme/ci/docs-jobs.yml
+docs_lint:
   <<: *run_on_dockerhost
   stage: doc_test
   script:
-    - uv run python -m sphinx_aimms_theme.guidelines --check
-  allow_failure: true
+    - uv run python -m sphinx_aimms_theme.lint
+        --base "origin/${CI_MERGE_REQUEST_TARGET_BRANCH_NAME:-$CI_DEFAULT_BRANCH}"
+        --codequality gl-code-quality-report.json
+        --summary docs-debt.json
+  artifacts:
+    when: always
+    expire_in: 3 months
+    reports:
+      codequality: gl-code-quality-report.json
+    paths:
+      - docs-debt.json
 
 linkcheck_external:
   <<: *run_on_dockerhost
