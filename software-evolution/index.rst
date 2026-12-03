@@ -31,6 +31,7 @@ AIMMS Optimization Tooling has evolved over time, to match arising user needs an
    /articles/127/127-Progress-Window
    /articles/718/718-winui-to-webui
    winui/index
+   aimms-pro-on-prem/index
 
 
 
