@@ -1,5 +1,5 @@
-The AIMMS application pletR
-============================
+The aimms application pletR
+===========================
 
 .. meta::
    :description: Install, report on and follow the plet MySQL database on your aimms Cloud with the pletR application, to watch long running tasks.
@@ -7,9 +7,10 @@ The AIMMS application pletR
 
 :download:`AIMMS 24.5 project download <model/pletR.zip>`
 
-The AIMMS 24.5 application pletR administers, reports on, and follows the MySQL database **plet**.
+The aimms 24.5 application pletR administers, reports on, and follows the MySQL database **plet**.
 
 .. image:: images/cactus-cowboy-road-roller.png
+    :alt: A road roller, the picture behind the name pletR
     :align: center
 
 
@@ -32,6 +33,7 @@ Overview of tasks
 The page "Overview" provides an overview of the tasks ran, and the tasks are sorted by start time.
 
 .. image:: images/task-overview.png
+    :alt: The Overview page of pletR with the tasks sorted by start time
     :align: center
 
 Note that the last entry misses the stop time; indicating that this task is still running.
@@ -45,6 +47,7 @@ running task and refreshing that window every five seconds.
 After selecting that running task, the window may look as follows:
 
 .. image:: images/follow-task.png
+    :alt: Following a running task in pletR
     :align: center
 
 Providing both the administrative details of the task, and the last few log lines.
@@ -57,6 +60,7 @@ The task just executed did not encounter any errors,
 therefor the corresponding tables remain empty:
 
 .. image:: images/follow-task.png
+    :alt: The empty error tables of a task that ran without errors
     :align: center
 
 Provides services

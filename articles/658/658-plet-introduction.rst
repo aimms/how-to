@@ -17,7 +17,7 @@ Progress, Logging and Error Handling of Tasks
    :maxdepth: 1
    :hidden:
 
-   /articles/658/658-pletR-application
+   /articles/658/658-pletr-application
    /articles/658/658-plet-library
 
 Introduction
@@ -124,7 +124,7 @@ Additionally, the **pletR** application sets up
 Index
 ^^^^^^^^^^^^
 
-* :doc:`/articles/658/658-pletR-application`
+* :doc:`/articles/658/658-pletr-application`
 * :doc:`/articles/658/658-plet-library`
 
 .. spelling:word-list::
