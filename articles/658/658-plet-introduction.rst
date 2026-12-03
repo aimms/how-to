@@ -13,6 +13,13 @@ Progress, Logging and Error Handling of Tasks
 .. * Developers of that service know why a certain call took long or even failed, and
 .. * Users of that service know how far that call is
 
+.. toctree::
+   :maxdepth: 1
+   :hidden:
+
+   /articles/658/658-pletR-application
+   /articles/658/658-plet-library
+
 Introduction
 ^^^^^^^^^^^^^
 
@@ -117,11 +124,8 @@ Additionally, the **pletR** application sets up
 Index
 ^^^^^^^^^^^^
 
-.. toctree::
-   :maxdepth: 1
-
-   /articles/658/658-pletR-application
-   /articles/658/658-plet-library
+* :doc:`/articles/658/658-pletR-application`
+* :doc:`/articles/658/658-plet-library`
 
 .. spelling:word-list::
 
