@@ -1,26 +1,34 @@
-Sending Email from AIMMS
+Send an email from aimms
 ========================
 
-.. meta::
-   :description: Shows how to send an email from an AIMMS application with the Python-Bridge and the Python standard library smtplib, using an email service such as Mailjet as SMTP relay.
-   :keywords: email, e-mail, send email, SMTP, smtplib, Python-Bridge, pyaimms, aimmspy, Mailjet, attachment, Email Client Library, DEX, Microsoft Graph
+.. image:: https://img.shields.io/badge/Zip-white?style=for-the-badge&logo=github&labelColor=000081&color=1847c9
+   :target: https://github.com/aimms/413-sending-email/archive/refs/heads/main.zip
 
-AIMMS has no built-in function to send email. This article shows how to send an email from your AIMMS
+.. image:: https://img.shields.io/badge/Repository-white?style=for-the-badge&logo=github&labelColor=000081&color=1847c9
+   :target: https://github.com/aimms/413-sending-email
+
+.. image:: https://img.shields.io/badge/AIMMS-26.8-white?style=for-the-badge&labelColor=009B00&color=00D400
+
+.. meta::
+   :description: Send an email from an aimms application with the Python-Bridge and Python's smtplib, through an SMTP relay such as Mailjet, with an optional attachment.
+   :keywords: email, send email, SMTP, smtplib, Python-Bridge, pyaimms, Mailjet, attachment, Email Client Library, Microsoft Graph
+
+aimms has no built-in function to send email. This article shows how to send an email from your aimms
 application with the **Python-Bridge**: the model fills a few string parameters, and a small Python
 function sends the email with ``smtplib`` from the Python standard library.
 
-This article assumes that the application runs on your own computer, for example in AIMMS Developer.
-Running it on AIMMS Cloud is not covered.
+This article assumes that the application runs on your own computer, for example in aimms Developer.
+Running it on aimms Cloud is not covered.
 
 .. note::
 
-    The Email Client Library (``EmailClient``, prefix ``email::``) is no longer supported since AIMMS 24.
-    This article replaces it. See also `AIMMS Product Lifecycle <https://documentation.aimms.com/deprecation-table.html>`_.
+    The Email Client Library (``EmailClient``, prefix ``email::``) is no longer supported since aimms 24.
+    This article replaces it. See also `aimms Product Lifecycle <https://documentation.aimms.com/deprecation-table.html>`_.
 
 Prerequisites
 -------------
 
-* AIMMS 26.8 or later, with the Python-Bridge set up as described in :doc:`../689/689-nice-to-meet-you-pyaimms`:
+* aimms 26.8 or later, with the Python-Bridge set up as described in :doc:`../689/689-nice-to-meet-you-pyaimms`:
   a ``pyproject.toml`` file, the ``pyaimms`` repository library, and the ``pyaimms_bridge.py`` connection module.
 * An SMTP server that you are allowed to send email through. This can be your company mail server,
   or an email service that offers an SMTP relay, such as `Mailjet <https://www.mailjet.com/>`_, Brevo or SMTP2GO.
@@ -34,11 +42,11 @@ The example in this article was developed and tested with Mailjet, using its fre
 ``smtplib`` and ``email`` are part of the Python standard library, so you don't need to add a dependency
 to ``pyproject.toml``.
 
-To follow along, download the example project (AIMMS 26.8): :download:`413_sending_email.zip <model/413_sending_email.zip>`.
+To follow along, download the example project with the Zip button at the top of this page.
 Before you run it, set the SMTP environment variables described below, and replace the example sender and
 recipient addresses with your own.
 
-Storing the SMTP Credentials
+Storing the SMTP credentials
 ----------------------------
 
 Do not put the password in your model or in your Python file. In this example, the Python function reads the
@@ -60,9 +68,9 @@ SMTP settings from environment variables:
 
 On Windows, you can set them as user environment variables in :menuselection:`Settings > System > About >
 Advanced system settings > Environment Variables`. A program only sees environment variables that existed when
-it started, so close AIMMS completely and start it again after you set or change them.
+it started, so close aimms completely and start it again after you set or change them.
 
-Steps in the AIMMS Project
+Steps in the aimms project
 --------------------------
 
 Declare string parameters for the email and for the result:
@@ -103,7 +111,7 @@ To send an email, fill the string parameters and call the Python function:
 
 To send the email to more than one recipient, separate the addresses in ``sp_mailTo`` with commas.
 
-Steps in the Python File
+Steps in the Python file
 ------------------------
 
 Place ``send_email.py`` in the ``PythonScripts`` subfolder, next to ``pyaimms_bridge.py``:
@@ -154,17 +162,17 @@ Remarks:
 
 * Lines 12-14: stop with a clear message when the SMTP settings are missing.
 * Lines 21-23: the email has an HTML body, plus a plain-text fallback for email clients that cannot show HTML.
-* Lines 25-29: the attachment is optional. Its path is relative to the AIMMS project folder.
+* Lines 25-29: the attachment is optional. Its path is relative to the aimms project folder.
 * Lines 31-34: ``starttls`` encrypts the connection before the password is sent.
-* Lines 37-38: any error, such as a wrong password or an unknown host, is passed back to AIMMS in ``sp_mailStatus``.
+* Lines 37-38: any error, such as a wrong password or an unknown host, is passed back to aimms in ``sp_mailStatus``.
 
-Alternative: an Email API with the Data Exchange Library
+Alternative: an email API with the Data Exchange library
 --------------------------------------------------------
 
 Instead of SMTP, you can also call the REST API of an email service, such as Microsoft Graph (``sendMail``)
-for Microsoft 365, directly from AIMMS with the HTTP client of the Data Exchange library. You then write the email
+for Microsoft 365, directly from aimms with the HTTP client of the Data Exchange library. You then write the email
 as a JSON file and send it with a POST request (``dex::client::NewRequest`` with ``httpMethod: 'POST'``
-and a ``requestFile``). This keeps everything inside AIMMS, but building the JSON body and attachments takes more work.
+and a ``requestFile``). This keeps everything inside aimms, but building the JSON body and attachments takes more work.
 For the OAuth2 authorization that Microsoft Graph needs, see :doc:`../544/544-dex-and-oauth`.
 
 .. seealso::
