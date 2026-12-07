@@ -9,6 +9,10 @@ Send an email from aimms
 
 .. image:: https://img.shields.io/badge/AIMMS-26.8-white?style=for-the-badge&labelColor=009B00&color=00D400
 
+.. image:: https://img.shields.io/badge/WebUI-26.13.2.24-white?style=for-the-badge&labelColor=009B00&color=00D400
+
+.. image:: https://img.shields.io/badge/pyaimms-26.2.2.1-white?style=for-the-badge&labelColor=009B00&color=00D400
+
 .. meta::
    :description: Send an email from an aimms application with the Python-Bridge and Python's smtplib, through an SMTP relay such as Mailjet, with an optional attachment.
    :keywords: email, send email, SMTP, smtplib, Python-Bridge, pyaimms, Mailjet, attachment, Email Client Library, Microsoft Graph

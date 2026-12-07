@@ -7,7 +7,11 @@ Play a sound from aimms
 .. image:: https://img.shields.io/badge/Repository-white?style=for-the-badge&logo=github&labelColor=000081&color=1847c9
    :target: https://github.com/aimms/719-playing-a-sound
 
-.. image:: https://img.shields.io/badge/AIMMS-26.8-white?style=for-the-badge&labelColor=009B00&color=00D400
+.. image:: https://img.shields.io/badge/AIMMS-26.9-white?style=for-the-badge&labelColor=009B00&color=00D400
+
+.. image:: https://img.shields.io/badge/WebUI-26.13.2.24-white?style=for-the-badge&labelColor=009B00&color=00D400
+
+.. image:: https://img.shields.io/badge/pyaimms-26.2.2.1-white?style=for-the-badge&labelColor=009B00&color=00D400
 
 .. meta::
    :description: Play a WAV file from an aimms application on Windows with the Python-Bridge and winsound, and why WebUI users on aimms Cloud or PRO hear nothing.
