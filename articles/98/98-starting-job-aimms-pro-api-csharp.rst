@@ -9,7 +9,7 @@ Start a Job via AIMMS PRO API using C#
 
    The aimms PRO API for Java and C# is a legacy API, superseded by the
    `aimms PRO REST API <https://documentation.aimms.com/cloud/rest-api.html>`_.
-   For new apps, use the REST API; :doc:`/articles/80/80-schedule-jobs` shows an example.
+   For new apps, use the REST API; see :doc:`/integrations-data-exchange/rest-api/develop-service/index` for a step-by-step guide with Python and VBA clients.
 
 Prerequisites
 --------------

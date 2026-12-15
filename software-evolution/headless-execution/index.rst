@@ -7,7 +7,7 @@ Headless Execution
 Here you can find articles about starting aimms jobs from your own programs with the legacy aimms PRO API
 for Java and C#. This API has been superseded by the
 `aimms PRO REST API <https://documentation.aimms.com/cloud/rest-api.html>`_.
-For new apps, use the REST API instead; :doc:`/articles/80/80-schedule-jobs` shows an example.
+For new apps, use the REST API instead; see :doc:`/integrations-data-exchange/rest-api/develop-service/index` for a step-by-step guide with Python and VBA clients.
 
 .. toctree::
    :maxdepth: 1
