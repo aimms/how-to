@@ -2,7 +2,8 @@ Headless Applications
 ==============================
 
 .. meta::
-   :description: Help and support with building models and developing apps in AIMMS IDE.
+   :description: Run aimms models without a user interface: start solves from other programs, schedule jobs, and build services with the aimms REST API.
+   :keywords: headless, REST API, aimms Cloud, service, tasks, batch run, automation
 
 
 .. toctree::
