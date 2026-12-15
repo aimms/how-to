@@ -128,19 +128,19 @@ Output
 
         * Lines 1-3 are about making the connection.
 
-        * We first execute ``BasicScheduleJob`` which starts an AIMMS job after a delay of 60 seconds.  Note the absence of tracing statements in this procedure, so there isn't anything in our log.
+        * We first execute ``BasicScheduleJob`` which starts an aimms job after a delay of 60 seconds.  Note the absence of tracing statements in this procedure, so there isn't anything in our log.
 
-        * Lines 4-5 are about ``ListAllJobs``, there is currently one job  waiting, the job we've just started (because of its initial delay).
+        * Lines 4-5 are about ``ListAllJobs``, there is currently one job  waiting, the job we've started (because of its initial delay).
 
         * Lines 6-8 are about ``BasicScheduleJobAndCheck``; we see that the status this jobs moves through the states QUEUED, INITIALIZING, and FINISHED.
 
-        * Lines 9-18 are about ``ScheduleJobAndCheckResult``, the procedure ``notifyClientWithResults`` sends two times a result back from AIMMS.
+        * Lines 9-18 are about ``ScheduleJobAndCheckResult``, the procedure ``notifyClientWithResults`` sends two times a result back from aimms.
 
-        * Lines 19-20 show that the data for an AIMMS Parameter is prepared/passed to AIMMS.
+        * Lines 19-20 show that the data for an aimms Parameter is prepared/passed to aimms.
 
-        * Lines 21-30 show another procedure ``proc_AdvancedInteraction`` that acts on the interaction with AIMMS.
+        * Lines 21-30 show another procedure ``proc_AdvancedInteraction`` that acts on the interaction with aimms.
 
-        * Line 31 logs that via ``notifyClientWithProgress`` a ``stopExecution`` event is sent to AIMMS to stop the execution.
+        * Line 31 logs that via ``notifyClientWithProgress`` a ``stopExecution`` event is sent to aimms to stop the execution.
 
         * Lines 32-39 show how this abnormal termination is handled.
 

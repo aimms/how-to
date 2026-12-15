@@ -2,7 +2,8 @@ Headless Execution
 ==================
 
 .. meta::
-   :description: Legacy techniques to start aimms jobs from your own Java or C# programs with the aimms PRO API.
+   :description: Start aimms jobs from your own Java or C# programs with the legacy aimms PRO API, and find the aimms PRO REST API that replaces it for new apps.
+   :keywords: PRO API, Java, C#, legacy, headless, start job, aimms PRO, REST API
 
 Here you can find articles about starting aimms jobs from your own programs with the legacy aimms PRO API
 for Java and C#. This API has been superseded by the
