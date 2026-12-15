@@ -32,6 +32,7 @@ AIMMS Optimization Tooling has evolved over time, to match arising user needs an
    /articles/718/718-winui-to-webui
    winui/index
    aimms-pro-on-prem/index
+   headless-execution/index
 
 
 

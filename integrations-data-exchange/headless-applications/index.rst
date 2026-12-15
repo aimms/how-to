@@ -11,7 +11,5 @@ Headless Applications
 
    /articles/681/681-vessel-scheduling-headless-execution
    /articles/681/681-vessel-scheduling-services
-   /articles/98/98-starting-job-aimms-pro-api-java
-   /articles/98/98-starting-job-aimms-pro-api-csharp
     
     
