@@ -11,7 +11,7 @@ namespace ProAppExample
     class Program
     {
         // location of where the PRO server is
-        public static String PRO_ENDPOINT = "wss://aimms-sandbox.cloud.aimms.com";
+        public static String PRO_ENDPOINT = "wss://my.pro.com";
         // public static String PRO_ENDPOINT = "ws://my.pro.com";
         // public static String PRO_ENDPOINT = "ws://my.pro.com:8080";
 
@@ -21,8 +21,8 @@ namespace ProAppExample
 
         // some login information
         public static String PRO_ENVIRONMENT = "root";
-        public static String USERNAME = "theo";
-        public static String USER_PASSWORD = "l4VAvyI!!Axs";
+        public static String USERNAME = "admin";
+        public static String USER_PASSWORD = "admin";
 
 
         // the application name and version with which the API example was published
