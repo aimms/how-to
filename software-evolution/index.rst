@@ -3,7 +3,8 @@ Software Evolution
 .. _ref-evolution:
 
 .. meta::
-   :description: Help and support with adapting to changes in AIMMS IDE.
+   :description: Adapt your aimms apps to new versions and deprecated features, with upgrade guides, conversion steps, and articles on legacy technology still in use.
+   :keywords: upgrade, deprecation, migration, aimms version, legacy, conversion, WinUI, compatibility
 
 
 AIMMS Optimization Tooling has evolved over time, to match arising user needs and changes in the industry. As we make changes to available features, you may need guidance in upgrading software versions, or adapting your models. These topics help you prepare your apps for upgrades and deprecations.
