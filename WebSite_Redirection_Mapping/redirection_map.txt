@@ -123,3 +123,4 @@ articles/413/413-e-mail-and-sound-support.rst	articles/413/413-sending-email-fro
 articles/104/104-using-email-client-library.rst	articles/413/413-sending-email-from-aimms.rst
 articles/111/111-creating-email-templates.rst	articles/413/413-sending-email-from-aimms.rst
 aimms-libraries/repository-library/email-client-library/index.rst	articles/413/413-sending-email-from-aimms.rst
+articles/329/329-vintage-more-logging.rst	articles/329/329-more-logging.rst

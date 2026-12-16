@@ -5,7 +5,7 @@
 <log4j:configuration xmlns:log4j="http://jakarta.apache.org/log4j/">
 
     <!-- The use of this file in your AIMMS projects is explained in
-         https://how-to.aimms.com/Articles/329/329-more-logging.html 
+         https://how-to.aimms.com/articles/329/329-more-logging.html 
     -->
 
     <!-- Section 1: Appenders -->
