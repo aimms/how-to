@@ -12,7 +12,7 @@ Steering the HTTP Request
 
 To test the example apps, also on different systems, configuration of an HTTP request is arranged via a few files
 in the folder ``Config``. This folder should be located next to the project folder of the client application.
-The three example clients all use this config folder to steer the HTTP requests made. 
+The two example clients (Python and VBA) both use this config folder to steer the HTTP requests made.
 
 The parameters:
 
@@ -39,7 +39,7 @@ When using the service on ``localhost``, there is only one additional parameter 
 Using the Service on the AIMMS Cloud
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ 
 
-#.  ``cloud`` stored in ``cloud.txt``. This string parameter is a string which contains the name of an AIMMS Cloud, for instance ``chriskuip.aimms.cloud``.
+#.  ``cloud`` stored in ``cloud.txt``. This string parameter contains the name of your aimms Cloud, for instance ``mycloud.aimms.cloud``.
 
 #.  ``apiKey`` stored in ``apikey.txt``. This string parameter identifies and authorizes the user of the service.
     See `how to obtain an apiKey <https://documentation.aimms.com/cloud/rest-api.html#api-keys-and-scopes>`_.
