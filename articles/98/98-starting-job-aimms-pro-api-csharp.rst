@@ -5,6 +5,12 @@ Start a Job via AIMMS PRO API using C#
    :description: Start a job on aimms Cloud or aimms PRO from a C# program with the aimms PRO API, set up step by step in Microsoft Visual Studio.
    :keywords: PRO API, C#, Visual Studio, start job, aimms Cloud, aimms PRO
 
+.. note::
+
+   The aimms PRO API for Java and C# is a legacy API, superseded by the
+   `aimms PRO REST API <https://documentation.aimms.com/cloud/rest-api.html>`_.
+   For new apps, use the REST API; see :doc:`/integrations-data-exchange/rest-api/develop-service/index` for a step-by-step guide with Python and VBA clients.
+
 Prerequisites
 --------------
 

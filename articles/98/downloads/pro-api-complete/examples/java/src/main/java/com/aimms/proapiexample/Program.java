@@ -27,12 +27,12 @@ public class Program {
     // alternative you can use the endpoint below if the Java application
     // is running on the same machine on which the PRO services are hosted:
     // private static final String PRO_ENDPOINT = "tcp://localhost:19340";
-    private static final String DEFAULT_ENDPOINT = "wss://aimms-sandbox.cloud.aimms.com";
+    private static final String DEFAULT_ENDPOINT = "ws://localhost:8080";
 
     // some login information
     private static final String DEFAULT_ENVIRONMENT = "root";
-    private static final String DEFAULT_USERNAME = "theo";
-    private static final String DEFAULT_PASSWORD = "l4VAvyI!!Axs";
+    private static final String DEFAULT_USERNAME = "admin";
+    private static final String DEFAULT_PASSWORD = "admin";
 
     // the application name and version with which the API example was published
     private static final String DEFAULT_APPLICATION_NAME = "PROApiExampleApplication";
