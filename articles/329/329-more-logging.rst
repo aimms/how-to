@@ -142,8 +142,9 @@ Turn on logging for apps on aimms Cloud
 
 #.  Run the app and reproduce the issue.
 
-#.  The logs of aimms Cloud are only accessible to aimms staff. Ask aimms User Support for a copy, and tell them the
-    app, its version and when you reproduced the issue.
+#.  In the aimms Cloud Portal, open the **Sessions** page, right-click the session and choose **Session logs**, which
+    you can view and download. See also
+    `Managing individual sessions <https://documentation.aimms.com/cloud/newportal-sessions.html#managing-individual-sessions>`_.
 
 This works for WebUI sessions, solver sessions and REST sessions.
 
