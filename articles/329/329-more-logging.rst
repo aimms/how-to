@@ -164,8 +164,47 @@ Its community edition opens one log file at a time.
     :align: center
     :alt: Log4View showing an aimms XML log, with the context menu to show or hide the messages of a logger.
 
+Use cases
+---------
+
+Read what happened just before an error
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+An error message tells you what went wrong, but not always which steps led to it. The log shows the context:
+
+#.  Set ``AIMMS.Trace.Procedure`` to ``debug``: every procedure call is logged, also inside loops.
+
+#.  When you need the individual statements, set ``AIMMS.Trace.Statement`` to ``trace``. This fills up your disk
+    quickly: use it only for a short run.
+
+#.  Run the model until the error occurs, search the log for ``[ERROR]``, and read the lines before it.
+
+Get more information on a reproducible error
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+When you can reproduce an error, raise the level of the loggers of the component involved, reproduce the error,
+and read or send the log. For example, when communicating data:
+
+- With ODBC data sources: ``AIMMS.Database`` and its child loggers. ``info`` logs per model statement, ``debug``
+  per SQL statement and ``trace`` per field.
+
+- With HTTP requests: ``httpclient`` and ``net4cxx``.
+
+Size and time of case files between data session and solver session
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+A WebUI data session on aimms Cloud or aimms PRO sends its data to a solver session in a case file, and gets the
+results back the same way. When this takes long, these loggers show where the time goes:
+
+- ``AIMMS.caseIO.reading.Timings`` at ``trace`` reports the time to read each component of a case file.
+
+- ``AIMMS.caseIO.writing`` and ``AIMMS.caseIO.reading`` at ``trace`` log the file positions, so you can see which
+  identifiers take up most of the case file.
+
+Turn the logging on for both sessions, as described above for aimms Cloud or aimms PRO On-Premise.
+
 Find out which definitions take time
-------------------------------------
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 The :doc:`aimms profiler <creating-and-managing-a-model/debugging-and-profiling-an-aimms-model/the-aimms-profiler>` shows how much time statements and definitions take.
 When defined parameters use other defined parameters, it can be hard to see in the profiler which definition takes
