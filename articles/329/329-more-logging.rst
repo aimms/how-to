@@ -1,217 +1,162 @@
-Get More Log Information
-=========================
+Get more log information
+========================
 
 .. meta::
-   :description: Turn on more detailed aimms logging with the logger configuration, to analyze an issue before you report it to aimms User Support.
-   :keywords: logging, loggers, LoggerConfig, log file, troubleshooting, support, diagnostics
+   :description: Turn on detailed aimms logging with a LoggerConfig.xml file, to analyze an issue or a slow model before you report it to aimms User Support.
+   :keywords: logging, loggers, LoggerConfig, logcfg, log file, troubleshooting, support, performance, diagnostics
 
+aimms always writes :doc:`log files <../313/313-get-log-files>`. When you need more detail, for example to
+analyze an issue before you report it to `aimms User Support <https://www.aimms.com/support/>`_ or on the
+`aimms Community <https://community.aimms.com/>`_, you can turn on extra logging with a logger configuration file,
+``LoggerConfig.xml``.
 
-As a modeler, you can find :doc:`detailed logs <../313/313-get-log-files>` to analyze an issue before reporting it to `AIMMS User Support <https://www.aimms.com/support/>`_ or on the `AIMMS Community <https://community.aimms.com/>`_.
+:download:`Download the LoggerConfig.xml template <LoggerConfig.zip>`.
 
-When desired or needed, AIMMS can provide more logging information. For this purpose, AIMMS comes with loggers.
-This logging feature is somewhat similar to the `log4j <https://logging.apache.org/log4j/2.x/>`_ technology.
+This article covers:
 
-The hereby described logging feature includes adding a LoggerConfig.xml file to your project so that the logging in certain areas can be increased for analysis or troubleshooting purposes. 
-:download:`A zip file containing a logger config template can be downloaded here <LoggerConfig.zip>`.
-This zip file contains the ``LoggerConfig.xml`` file.
+- `How logging works`_: loggers, log levels and appenders.
+- `The LoggerConfig.xml file`_: the three sections of the template.
+- How to turn on the logging: `in aimms Developer <Turn on logging in aimms Developer_>`_,
+  `on aimms Cloud <Turn on logging for apps on aimms Cloud_>`_ and
+  `on aimms PRO On-Premise <Turn on logging on aimms PRO On-Premise_>`_.
+- `Read the log`_: as text, or as XML in a log viewer.
+- `Use cases`_:
 
-.. note:: 
+  - `Read what happened just before an error`_
+  - `Get more information on a reproducible error`_
+  - `Size and time of case files between data session and solver session`_
+  - `Find out which definitions take time`_
+  - `Add your own log lines to the session log`_
 
-    Security notice, see:  `Apache log4j vulnerability does not affect AIMMS Optimization Tooling <https://community.aimms.com/aimms-pro-cloud-platform-43/apache-log4j-vulnerability-does-not-affect-aimms-software-1123>`_
+How logging works
+-----------------
 
-This article will:
+Logger
+    A tracing facility built into a component of aimms. A logger is named after its component, and a sub-component
+    adds a part to the name: ``AIMMS.Trace`` and ``AIMMS.Trace.Procedure``.
 
-#.  introduce terminology regarding logging, 
+Log level
+    Every logger and every message has a level. A message is written when its level is equal to or higher than the
+    level of its logger. From low to high:
 
-#.  explain, how to control the logging,
+    - ``trace``: intermediate results and where execution is. Needs knowledge of the aimms internals.
+    - ``debug``: input echoes and computed results.
+    - ``info``: summaries, such as the size of a generated matrix.
+    - ``warn``: problems that aimms can continue from.
+    - ``error``: problems that the program, the modeler or the user must handle.
 
-#.  inform, how to start logging,
+Appender
+    Where the messages go: a text file, an XML file, the session logs of aimms PRO On-Premise, or the logs of
+    aimms Cloud.
 
-#.  share how the created logs can be inspected, and 
+.. warning::
 
-#.  provide some hints on further reading.
+    The levels ``trace`` and ``debug`` can slow down your app considerably and fill up your disk. Use them only for
+    the loggers you need, for a short run, or when aimms User Support asks you to.
 
+.. _control-of-the-logging:
 
-Terminology
--------------
+The LoggerConfig.xml file
+-------------------------
 
-#.  **Logger** A logger is a tracing facility built in a software component.
+The template has three sections:
 
-#.  **Logger naming** A logger is usually named after the component in which it is built. 
-    For sub-components, the logger is usually named ``<main component>.<sub component>`` and so on.
+#.  **Appenders** define where output can go:
 
-#.  **Log level** Both a logger and a message have a level associated with it. 
-    When the message level is equal to or greater than the level of the logger, it is written to file.
-    Here is the list of log levels used (from low to high):
+    - ``MyFileAppender``: text file ``log/aimms-log.txt``
+    - ``MyXMLFileAppender``: XML file ``log/aimms-log.xml``
+    - ``logfile``: session logs of aimms PRO On-Premise
+    - ``stdout``: logs of aimms Cloud
 
-    #.  *Trace* Typically intermediate results, and indications of where execution is.
-        This output typically requires detailed knowledge of the AIMMS implementation to make sense.
+    Leave these as they are, unless aimms User Support asks otherwise.
 
-    #.  *Debug* Typically input echoing and computed results
+#.  **Loggers** set the level per logger. The template lists the most useful loggers, each with a comment on what
+    it reports. Change only the loggers that relate to your issue.
 
-    #.  *Info* Summaries of what is computed, such as a matrix size overview.
+#.  **Final configuration** (``<root>``) selects the appenders in use. Exactly one ``<appender-ref>`` line should
+    be active; comment out the others with ``<!--`` and ``-->``.
 
-    #.  *Warn* Exceptions that can be continued from
+.. _for-logging-in-aimms-developer:
 
-    #.  *Error* Exceptions that should be handled, by a higher layer in the program, by the modeler, or by the user
+Turn on logging in aimms Developer
+----------------------------------
 
-    .. note:: Levels Trace and Debug can significantly decrease application performance and fill up your disk, and do not provide much use to the modeler. Therefore we don't recommend to enable them unless instructed by AIMMS Staff.
+#.  In the final configuration, make ``<appender-ref ref="MyFileAppender"/>`` the only active line. The template
+    comes this way.
 
-#.  **Appender** There are four ``appenders`` available:
+#.  Change the levels of the loggers you need, and save the file.
 
-    #.  to generate output for server sessions and WebUI data session on AIMMS PRO On-Premise,
+#.  Let aimms use the file. There are two alternatives:
 
-    #.  to generate output to AIMMS Cloud,
-    
-    #.  to generate text output, and
-    
-    #.  to generate XML output.
+    - **In the project folder:** put ``LoggerConfig.xml`` in the project folder, the folder with the ``.aimms`` file.
+      Open the project by double-clicking the ``.aimms`` file, or by right-clicking it and selecting the aimms
+      release you want. aimms then picks up ``LoggerConfig.xml`` from the project folder.
 
-    In the configuration file provided, the text output is activated; but explained how to reconfigure for the other outputs.
+      Double-clicking and the right-click menu work once the
+      `aimms Launcher <https://download.aimms.com/aimms/download/data/AIMMSLauncher/AIMMSLauncher-latest.exe>`_
+      has run on your computer.
 
-Next we will discuss how to control the logging, both where it goes, and how much is written.
+    - **With** ``--logcfg``: start aimms from the command line, and name a configuration file of your choice with
+      the option ``--logcfg``. This is useful when you keep several configurations, for example one per issue,
+      when the file is not in the project folder, or when you start aimms from a script:
 
-Control of the Logging
---------------------------
+      .. code-block:: none
 
-The sample ``LoggerConfig.xml`` file which this article provides, configures how much output several loggers produce during an AIMMS session.
+          cd /d "C:\Projects\MyApp"
+          "%localappdata%\AIMMS\IFA\Aimms\<version>\Bin\aimms.exe" --logcfg "C:\Logging\LoggerConfig-definitions.xml" MyApp.aimms
 
-There are three sections in the file ``LoggerConfig.xml``
-We will cover their purpose below as well as if and how to modify them accordingly before we start logging.
+      Replace ``<version>`` with the folder of the aimms release you use. Start aimms from the project folder, as
+      in the first line: the appenders of the template write to ``log/...``, relative to the folder aimms is
+      started from.
 
-#.  **Appenders** This section defines how and where the output can be sent to.
+      aimms 4.79 and older do not pick up ``LoggerConfig.xml`` from the project folder: there, ``--logcfg`` is the
+      only way to turn on the logging.
 
-    Depending on what you would like to log there are different possible outputs:
+#.  Reproduce the issue. The log is written to ``log/aimms-log.txt`` in the project folder.
 
-    #.  For logging of sessions on AIMMS Cloud -> ``stdout`` - this means that the cloud logs for a certain component will be increased (please note that cloud logs are accessible for AIMMS only, but you can request a copy - just send a request to support@aimms.com);
+Turn on logging for apps on aimms Cloud
+---------------------------------------
 
+#.  In the final configuration, make ``<appender-ref ref="stdout"/>`` the only active line.
 
-    #.  For logging of sessions of AIMMS PRO On-Premise -> to the folder AimmsPRO/Log/Sessions (for a solver session or for a WebUI data session, not for a WinUI session);
+#.  Change the levels of the loggers you need, and save the file.
 
+#.  Put ``LoggerConfig.xml`` in the project folder, export the project to an ``.aimmspack`` file and publish it.
 
-    #.  For logging of activities in AIMMS Developer there are two options:
-    
-    - a TXT output, which allows you to inspect the results using your favorite text editor.
-    
-        *MyFileAppender* - a plain text file appender, which sent output to the local file ``log/aimms-log.txt``.
+#.  Run the app and reproduce the issue.
 
-    - an XML output, which allows you to make selections of the log after the fact using a suitable viewer.
-    
-        *MyXMLFileAppender* An XML text file appender, which sends its output to the file ``log/aimms-log.xml``
+#.  In the aimms Cloud Portal, open the **Sessions** page, right-click the session and choose **Session logs**, which
+    you can view and download. See also
+    `Managing individual sessions <https://documentation.aimms.com/cloud/newportal-sessions.html#managing-individual-sessions>`_.
 
+This works for WebUI sessions, solver sessions and REST sessions.
 
+Turn on logging on aimms PRO On-Premise
+---------------------------------------
 
-    Unless instructed specifically by the AIMMS team please leave these as they are. The one(s) you choose to use will be defined in Section 3.
+For solver sessions and WebUI data sessions, make ``<appender-ref ref="logfile"/>`` the only active line in the final
+configuration, and publish the app with ``LoggerConfig.xml`` in the project folder. The session logs are written to
+the folder ``Log/Sessions`` in the data folder of aimms PRO.
 
-#.  **Loggers**
+For WinUI apps that are published on aimms PRO, see :doc:`../364/364-even-more-logging-published-apps`.
 
-    There are various loggers, and each logger has its own default level. 
-    The most typical loggers are presented in the template ``LoggerConfig.xml``.
+Read the log
+------------
 
-    Please make the changes only to the logger relevant to your issue leaving the rest of the loggers as they are.
+.. note::
 
-    If you are already in communication with the AIMMS team you will receive a request from AIMMS for modifying a particular logger to a certain level or adding a logger to the file.
+    The logs are written by and for the developers of aimms, so they are not always easy to interpret. An error or
+    warning in the log does not necessarily mean that something is wrong in your app. When in doubt, send the log to
+    aimms User Support.
 
-#.  **Final configuration**
+A good start is to search for ``[ERROR]`` and ``[WARN]``, and when one relates to your issue, to read the lines
+before it.
 
-    This section is used to select the appenders to be applied (as previously defined in Section 1). Normally, you'll just use one, and comment out the others, further to your needs or the instructions of the AIMMS team.
+Text log
+^^^^^^^^
 
-    With the accordingly tailored LoggerConfig file you are ready for deeper logging for a certain component.
-
-
-Start Logging
--------------
-
-For logging in AIMMS Developer
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-
-#.  Make sure that the line containing ``<appender-ref ref="MyFileAppender"/>`` in Section 3 of the ``LoggerConfig.xml`` file is the only uncommented line (without ``<!--`` in front and ``-->`` at the back). Usually this is how you download the file; 
-
-#.  Modify any of the log levels if needed or as instructed by the AIMMS team and save the file;  
-
-#.  Place the ``LoggerConfig.xml`` file in the AIMMS Project folder;  
-
-    As you may know, the AIMMS project folder is the folder that contains the ``.aimms`` file of the AIMMS project.
-
-
-#.  To start the logging you will need to start AIMMS by either:
-
-    - start AIMMS by double clicking the ``.aimms`` file, or
-
-    - by right-clicking the ``.aimms`` file and selecting the AIMMS Developer release of choice.
-
-
-#.  Reproduce the issue at hand so the relevant lines can be printed in the log.
-
-To configure the Windows explorer with this default action on ``.aimms`` files, and the adding of the context menu item, the `AIMMS Launcher <https://download.aimms.com/aimms/download/data/AIMMSLauncher/AIMMSLauncher-latest.exe>`_ needs to have been run once.
-
-.. note:: 
-
-    Evolution: With AIMMS 4.80 and newer the above is sufficient to start logging.
-    When are you are using AIMMS 4.79 or older, please check :doc:`dated logging technology <../329/329-vintage-more-logging>` to obtain similar logging, just less detailed and less conveniently activated and configurable.
-
-For logging of WebUI, solver and rest sessions in AIMMS Cloud
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-
-#.  Make sure that the line containing ``<appender-ref ref="stdout"/>`` in Section 3 of the ``LoggerConfig.xml`` file is the only uncommented line (without ``<!--`` in front and ``-->`` at the back);  
-
-#.  Modify any of the log levels if needed or instructed by the AIMMS team and save the file; 
-
-#.  Export the model in an .aimmspack file, with the amended LoggerConfig file included in the project folder (as described in the section For logging in AIMMS Developer);
-
-#.  Publish the .aimmspack in the portal; 
-
-#.  Run the app and reproduce the issue in question;
-
-#.  Please provide the relevant information to the AIMMS team so they can access the logs for you.
-
-
-For logging of WinUI sessions in AIMMS Cloud or in AIMMS PRO On-Premise
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-
-#.  Make sure there is a ``C:/temp`` folder on the user’s local machine. If not, create one manually; 
-
-#.  Amend the ``LoggerConfig.xml`` file the following way:
-
-    - in Section 1 of the ``LoggerConfig.xml`` file: for ``<appender name = MyFileAppender>`` set ``value="C:\temp\aimms-log.txt"`` (instead of ``value="log/aimms-log.txt"``)
-
-    - in Section 3 of the ``LoggerConfig.xml`` file: find the line ``<appender-ref ref="MyFileAppender" />`` and remove the comments in front of it, if any. Make sure that this is the only uncommented line from Section 3.
-
-#.  Upload the ``LoggerConfig.xml`` file locally in the folder of the app. In my case it will look like this: ``C:\Users\Desislava\AppData\Local\AIMMS\PRO\dessie-test2.aimms.cloud\Tunnel app 40181\42ead7a8-0a46-4436-9092-4e86490380ee``;  
-
-
-#.  Run the app on PRO or Cloud;
-
-
-#.  A file named ``aimms-log.txt`` will get created in ``C:\temp\`` containing logs from running the app. It will contain the log lines for the whole WinUI session.
-
-
-
-
-Inspecting Logging Information
-------------------------------
-
-.. note:: 
-
-    The logging is designed by developers of the AIMMS Optimization Tooling for themselves - as aid in developing an application. This is why the interpretation of these log files may not be obvious. Therefore, definite interpretation should be left to those developers. You can request such analysis by sending in a request to support@aimms.com 
-    
-    Most importantly, don't be unnecessarily alarmed: An error or warning message in the log file does NOT necessarily indicate a problem in the application. 
-
-
-A good tactic for analyzing these logs is to scan for ``[ERROR]`` or ``[WARN]``. 
-When an error or warning is related to the issue you are analyzing, check the lines just above it.
-In case you are unsure please seek help from the AIMMS team with the logs interpretation.
-
-
-Using a Text Editor to Analyze TXT Log Files
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Use a text editor to open the log file ``log/aimms-log.txt``. 
-
-Some example text:
+Open ``log/aimms-log.txt`` in a text editor. Each line has the pattern
+``date time thread [level] {logger} message``:
 
 .. code-block:: none
     :linenos:
@@ -220,54 +165,142 @@ Some example text:
     2019-12-23 10:15:28,986 0x00006358 [DEBUG] {AIMMS.Trace.Procedure} Starting Procedure  MainInitialization
     2019-12-23 10:15:28,986 0x00006358 [DEBUG] {AIMMS.Trace.Procedure} Starting Procedure  gss::pr_SeenErrorsAreHandled
     2019-12-23 10:15:29,010 0x00006358 [DEBUG] {AIMMS.Trace.Procedure} Finishing Procedure gss::pr_SeenErrorsAreHandled
-    
-Selected remarks:
 
-*   Line 1: I referenced the procedure ``guipro::progress::NextCheck`` outside the library ``AimmsProGUI``.
-    This error message appeared in the AIMMS IDE as well.
+- Line 1 is a warning of the compiler: the procedure ``guipro::progress::NextCheck`` is used outside its library.
+  The aimms IDE shows the same message.
 
-*   Lines 2-4 I have set the level of the logger ``AIMMS.Trace.Procedure`` to info. 
-    Putting that logger to trace will show all procedure calls.
-    You can see the message pattern ``Date{yyyy-MM-dd HH:mm:ss,SSS} ExecutionThread [MessageLevel] {Logger} Message``.  
+- Lines 2-4 come from the logger ``AIMMS.Trace.Procedure`` at level ``debug``: every procedure call is logged.
 
- 
-Using ``Log4View`` to Analyze ``.xml`` Log Files
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+XML log
+^^^^^^^
 
-.. available at `log4view.com <https://www.log4view.com/download-en>`_.
-
-``Log4View`` is a utility to analyze XML log files. 
-The community edition of ``Log4View`` is sufficient to analyze one XML log file at a time.
-
-With the Log4View utility you can filter the output of selected loggers, as shown in the image below.
+To filter the log per logger, make ``<appender-ref ref="MyXMLFileAppender"/>`` the only active line in the final
+configuration, and open ``log/aimms-log.xml`` in a log viewer such as `Log4View <https://www.log4view.com/>`_.
+Its community edition opens one log file at a time.
 
 .. image:: images/log4view.png
     :align: center
+    :alt: Log4View showing an aimms XML log, with the context menu to show or hide the messages of a logger.
 
-|
+Use cases
+---------
 
-Using Azure to Inspect Logs Created on the AIMMS Cloud
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Read what happened just before an error
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-The Azure logging information is only accessible to AIMMS staff.
-Please find a snapshot of the information below.
+An error message tells you what went wrong, but not always which steps led to it. The log shows the context:
 
-.. image:: images/azure-logging-snapshot.png
-    :align: center
+#.  Set ``AIMMS.Trace.Procedure`` to ``debug``: every procedure call is logged, also inside loops.
 
-|
+#.  When you need the individual statements, set ``AIMMS.Trace.Statement`` to ``trace``. This fills up your disk
+    quickly: use it only for a short run.
 
-Further Reading
----------------
+#.  Run the model until the error occurs, search the log for ``[ERROR]``, and read the lines before it.
 
-* Get log files :doc:`The parent article<../313/313-get-log-files>`
+Get more information on a reproducible error
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Guard solver session :doc:`Investigating behavior solver session<../310/310-investigate-behavior-pro-job>`
+When you can reproduce an error, raise the level of the loggers of the component involved, reproduce the error,
+and read or send the log. For example, when communicating data:
 
-* Save state  `Data state solver session <https://documentation.aimms.com/guardserversession/state-server-session.html>`_
+- With ODBC data sources: ``AIMMS.Database`` and its child loggers. ``info`` logs per model statement, ``debug``
+  per SQL statement and ``trace`` per field.
 
-* The AIMMS Debugger, see :doc:`creating-and-managing-a-model/debugging-and-profiling-an-aimms-model/index`
+- With HTTP requests: ``httpclient`` and ``net4cxx``.
 
-* Command-line options, see :any:`miscellaneous/calling-aimms/index`
+Size and time of case files between data session and solver session
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+A WebUI data session on aimms Cloud or aimms PRO sends its data to a solver session in a case file, and gets the
+results back the same way. The session logs always show the size of each case file and the time needed to transfer
+it, without extra logging.
 
+To find out what takes the time within a case file, turn on these loggers:
+
+- ``AIMMS.caseIO.reading.Timings`` at ``trace`` reports the time to read each component of a case file.
+
+- ``AIMMS.caseIO.writing`` and ``AIMMS.caseIO.reading`` at ``trace`` log the file positions, so you can see which
+  identifiers take up most of the case file.
+
+Turn the logging on for both sessions, as described above for aimms Cloud or aimms PRO On-Premise.
+
+Find out which definitions take time
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The :doc:`aimms profiler <creating-and-managing-a-model/debugging-and-profiling-an-aimms-model/the-aimms-profiler>` shows how much time statements and definitions take.
+When defined parameters use other defined parameters, it can be hard to see in the profiler which definition takes
+the time. The logger ``AIMMS.Trace.DataDefinition`` reports the time of each definition evaluation:
+
+#.  In ``LoggerConfig.xml``, set the level of ``AIMMS.Trace.DataDefinition`` to ``debug``:
+
+    .. code-block:: xml
+
+        <logger name="AIMMS.Trace.DataDefinition" >
+            <level value="debug"/>
+        </logger>
+
+#.  Optionally, set ``AIMMS.Trace.Procedure`` to ``info``, so the log also shows which procedure is running.
+
+#.  Run the slow part of your model, and look in the log for the definitions with the largest times.
+
+To limit the size of the log, raise the level of a logger only around the part you analyze, with
+`SetLoggerLevel <https://documentation.aimms.com/functionreference/system-interaction/environment-functions/setloggerlevel.html>`_.
+For example, to log every procedure call in that part:
+
+.. code-block:: aimms
+
+    sp_OldLevel := SetLoggerLevel("AIMMS.Trace.Procedure", "debug");
+    ! ... the statements you want to analyze ...
+    SetLoggerLevel("AIMMS.Trace.Procedure", sp_OldLevel);
+
+Here ``sp_OldLevel`` is a string parameter.
+
+Add your own log lines to the session log
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+When your app runs on aimms Cloud or aimms PRO, that is when ``pro::GetPROEndPoint()`` is not empty, the procedure
+``pro::management::LocalLogInfo`` writes a line to the session log. To find your own lines among the lines of
+aimms, start each of them with the name of your app:
+
+.. code-block:: aimms
+    :linenos:
+
+    File f_appLog {
+        Name: "log/MyApp-log.txt";
+        Device: Disk;
+        Mode: merge;
+    }
+
+    Procedure pr_log {
+        Arguments: (sp_msg);
+        Body: {
+            if pro::GetPROEndPoint() then
+                pro::management::LocalLogInfo("[MyApp] " + sp_msg);
+            else
+                put f_appLog ;
+                put CurrentToString("%c%y-%m-%d %H:%M:%S"), " [MyApp] ", sp_msg, / ;
+                putclose ;
+            endif ;
+        }
+        StringParameter sp_msg {
+            Property: Input;
+        }
+    }
+
+- Line 11: on aimms Cloud or aimms PRO, the line goes to the session log, with the prefix ``[MyApp]``. Search the
+  log for ``[MyApp]`` to see only your own lines.
+
+- Lines 13-15: in aimms Developer, the line goes to ``log/MyApp-log.txt`` in the project folder, with a time stamp
+  as in the session log. The mode ``merge`` (line 4) appends to the file, and ``putclose`` after each line keeps
+  the file complete, even when aimms stops unexpectedly.
+
+See also :doc:`../662/662-writing-to-session-log`.
+
+Related topics
+--------------
+
+- :doc:`../313/313-get-log-files`
+- :doc:`../310/310-investigate-behavior-pro-job`
+- `Data state of a solver session <https://documentation.aimms.com/guardserversession/state-server-session.html>`_
+- :doc:`creating-and-managing-a-model/debugging-and-profiling-an-aimms-model/index`
+- :any:`miscellaneous/calling-aimms/index`
