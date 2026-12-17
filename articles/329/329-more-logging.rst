@@ -234,6 +234,37 @@ For example, to log every procedure call in that part:
 
 Here ``sp_OldLevel`` is a string parameter.
 
+Add your own log lines to the session log
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+When your app runs on aimms Cloud or aimms PRO, that is when ``pro::GetPROEndPoint()`` is not empty, the procedure
+``pro::management::LocalLogInfo`` writes a line to the session log. To find your own lines among the lines of
+aimms, start each of them with the name of your app:
+
+.. code-block:: aimms
+    :linenos:
+
+    Procedure pr_log {
+        Arguments: (sp_msg);
+        Body: {
+            if pro::GetPROEndPoint() and not ProjectDeveloperMode() then
+                pro::management::LocalLogInfo("[MyApp] " + sp_msg);
+            else
+                put CurrentToString("%c%y-%m-%d %H:%M:%S") + " [MyApp] " + sp_msg, / ;
+            endif ;
+        }
+        StringParameter sp_msg {
+            Property: Input;
+        }
+    }
+
+- Line 5: on aimms Cloud or aimms PRO, the line goes to the session log, with the prefix ``[MyApp]``. Search the log
+  for ``[MyApp]`` to see only your own lines.
+
+- Line 7: in aimms Developer, the line is written with ``put``, with a time stamp, as the session log adds one.
+
+For a version that writes to a trace file in aimms Developer, see :doc:`../662/662-writing-to-session-log`.
+
 Related topics
 --------------
 
