@@ -143,9 +143,11 @@ For WinUI apps that are published on aimms PRO, see :doc:`../364/364-even-more-l
 Read the log
 ------------
 
-The logs are written by and for the developers of aimms, so they are not always easy to interpret. An error or
-warning in the log does not necessarily mean that something is wrong in your app. When in doubt, send the log to
-aimms User Support.
+.. note::
+
+    The logs are written by and for the developers of aimms, so they are not always easy to interpret. An error or
+    warning in the log does not necessarily mean that something is wrong in your app. When in doubt, send the log to
+    aimms User Support.
 
 A good start is to search for ``[ERROR]`` and ``[WARN]``, and when one relates to your issue, to read the lines
 before it.
