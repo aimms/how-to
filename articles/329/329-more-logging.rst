@@ -12,6 +12,22 @@ analyze an issue before you report it to `aimms User Support <https://www.aimms.
 
 :download:`Download the LoggerConfig.xml template <LoggerConfig.zip>`.
 
+This article covers:
+
+- `How logging works`_: loggers, log levels and appenders.
+- `The LoggerConfig.xml file`_: the three sections of the template.
+- How to turn on the logging: `in aimms Developer <Turn on logging in aimms Developer_>`_,
+  `on aimms Cloud <Turn on logging for apps on aimms Cloud_>`_ and
+  `on aimms PRO On-Premise <Turn on logging on aimms PRO On-Premise_>`_.
+- `Read the log`_: as text, or as XML in a log viewer.
+- `Use cases`_:
+
+  - `Read what happened just before an error`_
+  - `Get more information on a reproducible error`_
+  - `Size and time of case files between data session and solver session`_
+  - `Find out which definitions take time`_
+  - `Add your own log lines to the session log`_
+
 How logging works
 -----------------
 
@@ -194,7 +210,10 @@ Size and time of case files between data session and solver session
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 A WebUI data session on aimms Cloud or aimms PRO sends its data to a solver session in a case file, and gets the
-results back the same way. When this takes long, these loggers show where the time goes:
+results back the same way. The session logs always show the size of each case file and the time needed to transfer
+it, without extra logging.
+
+To find out what takes the time within a case file, turn on these loggers:
 
 - ``AIMMS.caseIO.reading.Timings`` at ``trace`` reports the time to read each component of a case file.
 
@@ -244,13 +263,21 @@ aimms, start each of them with the name of your app:
 .. code-block:: aimms
     :linenos:
 
+    File f_appLog {
+        Name: "log/MyApp-log.txt";
+        Device: Disk;
+        Mode: merge;
+    }
+
     Procedure pr_log {
         Arguments: (sp_msg);
         Body: {
-            if pro::GetPROEndPoint() and not ProjectDeveloperMode() then
+            if pro::GetPROEndPoint() then
                 pro::management::LocalLogInfo("[MyApp] " + sp_msg);
             else
-                put CurrentToString("%c%y-%m-%d %H:%M:%S") + " [MyApp] " + sp_msg, / ;
+                put f_appLog ;
+                put CurrentToString("%c%y-%m-%d %H:%M:%S"), " [MyApp] ", sp_msg, / ;
+                putclose ;
             endif ;
         }
         StringParameter sp_msg {
@@ -258,12 +285,14 @@ aimms, start each of them with the name of your app:
         }
     }
 
-- Line 5: on aimms Cloud or aimms PRO, the line goes to the session log, with the prefix ``[MyApp]``. Search the log
-  for ``[MyApp]`` to see only your own lines.
+- Line 11: on aimms Cloud or aimms PRO, the line goes to the session log, with the prefix ``[MyApp]``. Search the
+  log for ``[MyApp]`` to see only your own lines.
 
-- Line 7: in aimms Developer, the line is written with ``put``, with a time stamp, as the session log adds one.
+- Lines 13-15: in aimms Developer, the line goes to ``log/MyApp-log.txt`` in the project folder, with a time stamp
+  as in the session log. The mode ``merge`` (line 4) appends to the file, and ``putclose`` after each line keeps
+  the file complete, even when aimms stops unexpectedly.
 
-For a version that writes to a trace file in aimms Developer, see :doc:`../662/662-writing-to-session-log`.
+See also :doc:`../662/662-writing-to-session-log`.
 
 Related topics
 --------------
