@@ -12,12 +12,6 @@ analyze an issue before you report it to `aimms User Support <https://www.aimms.
 
 :download:`Download the LoggerConfig.xml template <LoggerConfig.zip>`.
 
-.. note::
-
-    aimms logging resembles `log4j <https://logging.apache.org/log4j/2.x/>`_, but it is not affected by the log4j
-    vulnerability: see `Apache log4j vulnerability does not affect aimms
-    <https://community.aimms.com/aimms-pro-cloud-platform-43/apache-log4j-vulnerability-does-not-affect-aimms-software-1123>`_.
-
 How logging works
 -----------------
 
@@ -51,9 +45,14 @@ The LoggerConfig.xml file
 
 The template has three sections:
 
-#.  **Appenders** define where output can go: ``MyFileAppender`` (text file ``log/aimms-log.txt``),
-    ``MyXMLFileAppender`` (XML file ``log/aimms-log.xml``), ``logfile`` (aimms PRO On-Premise) and ``stdout``
-    (aimms Cloud). Leave these as they are, unless aimms User Support asks otherwise.
+#.  **Appenders** define where output can go:
+
+    - ``MyFileAppender``: text file ``log/aimms-log.txt``
+    - ``MyXMLFileAppender``: XML file ``log/aimms-log.xml``
+    - ``logfile``: session logs of aimms PRO On-Premise
+    - ``stdout``: logs of aimms Cloud
+
+    Leave these as they are, unless aimms User Support asks otherwise.
 
 #.  **Loggers** set the level per logger. The template lists the most useful loggers, each with a comment on what
     it reports. Change only the loggers that relate to your issue.
@@ -71,65 +70,33 @@ Turn on logging in aimms Developer
 
 #.  Change the levels of the loggers you need, and save the file.
 
-#.  Put ``LoggerConfig.xml`` in the project folder: the folder with the ``.aimms`` file.
+#.  Let aimms use the file. There are two alternatives:
 
-#.  Open the project by double-clicking the ``.aimms`` file, or by right-clicking it and selecting the aimms
-    release you want. aimms then picks up ``LoggerConfig.xml`` from the project folder.
+    - **In the project folder:** put ``LoggerConfig.xml`` in the project folder, the folder with the ``.aimms`` file.
+      Open the project by double-clicking the ``.aimms`` file, or by right-clicking it and selecting the aimms
+      release you want. aimms then picks up ``LoggerConfig.xml`` from the project folder.
+
+      Double-clicking and the right-click menu work once the
+      `aimms Launcher <https://download.aimms.com/aimms/download/data/AIMMSLauncher/AIMMSLauncher-latest.exe>`_
+      has run on your computer.
+
+    - **With** ``--logcfg``: start aimms from the command line, and name a configuration file of your choice with
+      the option ``--logcfg``. This is useful when you keep several configurations, for example one per issue,
+      when the file is not in the project folder, or when you start aimms from a script:
+
+      .. code-block:: none
+
+          cd /d "C:\Projects\MyApp"
+          "%localappdata%\AIMMS\IFA\Aimms\<version>\Bin\aimms.exe" --logcfg "C:\Logging\LoggerConfig-definitions.xml" MyApp.aimms
+
+      Replace ``<version>`` with the folder of the aimms release you use. Start aimms from the project folder, as
+      in the first line: the appenders of the template write to ``log/...``, relative to the folder aimms is
+      started from.
+
+      aimms 4.79 and older do not pick up ``LoggerConfig.xml`` from the project folder: there, ``--logcfg`` is the
+      only way to turn on the logging.
 
 #.  Reproduce the issue. The log is written to ``log/aimms-log.txt`` in the project folder.
-
-Double-clicking and the right-click menu work once the
-`aimms Launcher <https://download.aimms.com/aimms/download/data/AIMMSLauncher/AIMMSLauncher-latest.exe>`_ has
-run on your computer.
-
-Use a configuration file of your choice with ``--logcfg``
----------------------------------------------------------
-
-With the command line option ``--logcfg`` you tell aimms which logger configuration file to use. This is useful
-when you keep several configurations, for example one per issue, when the file is not in the project folder, or
-when you start aimms from a script:
-
-.. code-block:: none
-
-    cd /d "C:\Projects\MyApp"
-    "%localappdata%\AIMMS\IFA\Aimms\<version>\Bin\aimms.exe" --logcfg "C:\Logging\LoggerConfig-definitions.xml" MyApp.aimms
-
-Replace ``<version>`` with the folder of the aimms release you use. Start aimms from the project folder, as in the
-first line: the appenders of the template write to ``log/...``, relative to the folder aimms is started from.
-
-aimms 4.79 and older do not pick up ``LoggerConfig.xml`` from the project folder: there, ``--logcfg`` is the only way
-to turn on the logging.
-
-Find out which definitions take time
-------------------------------------
-
-The :doc:`aimms profiler <creating-and-managing-a-model/debugging-and-profiling-an-aimms-model/the-aimms-profiler>` shows how much time statements and definitions take.
-When defined parameters use other defined parameters, it can be hard to see in the profiler which definition takes
-the time. The logger ``AIMMS.Trace.DataDefinition`` reports the time of each definition evaluation:
-
-#.  In ``LoggerConfig.xml``, set the level of ``AIMMS.Trace.DataDefinition`` to ``debug``:
-
-    .. code-block:: xml
-
-        <logger name="AIMMS.Trace.DataDefinition" >
-            <level value="debug"/>
-        </logger>
-
-#.  Optionally, set ``AIMMS.Trace.Procedure`` to ``info``, so the log also shows which procedure is running.
-
-#.  Run the slow part of your model, and look in the log for the definitions with the largest times.
-
-To limit the size of the log, raise the level of a logger only around the part you analyze, with
-`SetLoggerLevel <https://documentation.aimms.com/functionreference/system-interaction/environment-functions/setloggerlevel.html>`_.
-For example, to log every procedure call in that part:
-
-.. code-block:: aimms
-
-    sp_OldLevel := SetLoggerLevel("AIMMS.Trace.Procedure", "debug");
-    ! ... the statements you want to analyze ...
-    SetLoggerLevel("AIMMS.Trace.Procedure", sp_OldLevel);
-
-Here ``sp_OldLevel`` is a string parameter.
 
 Turn on logging for apps on aimms Cloud
 ---------------------------------------
@@ -196,6 +163,37 @@ Its community edition opens one log file at a time.
 .. image:: images/log4view.png
     :align: center
     :alt: Log4View showing an aimms XML log, with the context menu to show or hide the messages of a logger.
+
+Find out which definitions take time
+------------------------------------
+
+The :doc:`aimms profiler <creating-and-managing-a-model/debugging-and-profiling-an-aimms-model/the-aimms-profiler>` shows how much time statements and definitions take.
+When defined parameters use other defined parameters, it can be hard to see in the profiler which definition takes
+the time. The logger ``AIMMS.Trace.DataDefinition`` reports the time of each definition evaluation:
+
+#.  In ``LoggerConfig.xml``, set the level of ``AIMMS.Trace.DataDefinition`` to ``debug``:
+
+    .. code-block:: xml
+
+        <logger name="AIMMS.Trace.DataDefinition" >
+            <level value="debug"/>
+        </logger>
+
+#.  Optionally, set ``AIMMS.Trace.Procedure`` to ``info``, so the log also shows which procedure is running.
+
+#.  Run the slow part of your model, and look in the log for the definitions with the largest times.
+
+To limit the size of the log, raise the level of a logger only around the part you analyze, with
+`SetLoggerLevel <https://documentation.aimms.com/functionreference/system-interaction/environment-functions/setloggerlevel.html>`_.
+For example, to log every procedure call in that part:
+
+.. code-block:: aimms
+
+    sp_OldLevel := SetLoggerLevel("AIMMS.Trace.Procedure", "debug");
+    ! ... the statements you want to analyze ...
+    SetLoggerLevel("AIMMS.Trace.Procedure", sp_OldLevel);
+
+Here ``sp_OldLevel`` is a string parameter.
 
 Related topics
 --------------
