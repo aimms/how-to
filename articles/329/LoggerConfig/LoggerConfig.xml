@@ -5,16 +5,16 @@
 <log4j:configuration xmlns:log4j="http://jakarta.apache.org/log4j/">
 
     <!-- The use of this file in your AIMMS projects is explained in
-         https://how-to.aimms.com/articles/329/329-more-logging.html 
+         https://how-to.aimms.com/articles/329/329-more-logging.html
     -->
 
     <!-- Section 1: Appenders -->
-    
+
     <!-- Use this appender when logging on AIMMS PRO for a solver session, or for a WebUI data session -->
     <appender class="org.apache.log4j.rolling.RollingFileAppender" name="logfile">
         <rollingPolicy class="org.apache.log4j.rolling.FixedWindowRollingPolicy">
 
-            <!-- The following filenaming for log files is in use since AIMMS PRO 2.34.2 --> 
+            <!-- The following filenaming for log files is in use since AIMMS PRO 2.34.2 -->
             <param value="${AIMMSPRO_DATADIR}/Log/Sessions/%X{projectName}-%X{projectVersion}-%X{startupMode}-%X{timeStamp}-%X{sessionId}-%i.log" name="FileNamePattern"/>
 
             <!-- The following filenaming for log files is in use for AIMMS PRO 2.34.1 and older -->
@@ -28,15 +28,15 @@
         </triggeringPolicy>
         <layout class="org.apache.log4j.PatternLayout">
             <param value="%d{ISO8601} %t [%p] {%c} %m%n" name="ConversionPattern"/>
-        </layout>           
+        </layout>
     </appender>
 
     <!-- Use this appender when logging on the AIMMS Cloud -->
-    <appender name="stdout" class="org.apache.log4j.ConsoleAppender"> 
-        <param name="Target" value="System.out"/> 
-        <layout class="org.apache.log4j.PatternLayout"> 
-            <param name="ConversionPattern" value="%d{HH:mm:ss,SSS} %t [%p] {%c} %m%n"/> 
-        </layout> 
+    <appender name="stdout" class="org.apache.log4j.ConsoleAppender">
+        <param name="Target" value="System.out"/>
+        <layout class="org.apache.log4j.PatternLayout">
+            <param name="ConversionPattern" value="%d{HH:mm:ss,SSS} %t [%p] {%c} %m%n"/>
+        </layout>
     </appender>
 
     <!-- see http://wiki.apache.org/logging-log4j/Log4jXmlFormat for formatting options -->
@@ -55,99 +55,428 @@
         <param name="File" value="log/aimms-log.xml" />
         <param name="Append" value="true" />
         <layout class="org.apache.log4j.XMLLayout"/>
-    </appender>  
+    </appender>
 
     <!-- Section 2: Loggers -->
+
+    <!--- How to read this section
+          * Levels, from least to most output: fatal, error, warn, info, debug, trace.
+            A logger writes the messages of its own level and of all levels to the left of it.
+          * Logger names are hierarchical: a logger that is not listed here uses the level of its parent.
+            For example, AIMMS.Trace.Procedure inherits from AIMMS.Trace, and a logger without a listed
+            parent uses the level of the root, at the end of this file (info).
+          * The levels in this file are the levels aimms uses anyway. To find out more about an issue,
+            raise the level of only the loggers that cover it, and set them back afterwards:
+            debug and trace can make the log file large and your application slower.
+          * The text in the curly braces of a log line, for example {AIMMS.Trace.Procedure}, is the
+            name of the logger that wrote it.
+    -->
+
+    <!--- ===== Procedures, statements and definitions ===== -->
     <logger name="AIMMS.Trace" >
-        <level value="warn"/>
-    </logger>
-    <logger name="AIMMS.Trace.DataDefinition" >
-        <!-- When set to debug, this logger will report on timings of individual definition evaluations -->
+        <!--- Parent of the AIMMS.Trace.* loggers below. Writes nothing itself. -->
         <level value="warn"/>
     </logger>
     <logger name="AIMMS.Trace.Procedure">
         <!--- Tracing entering and leaving AIMMS Procedures.
               * Info: procedure calls outside a loop are logged.
               * Debug, Trace: all procedure calls are logged.
-              
-              The logger AIMMS.Trace.Procedure traces procedure calls by logging "Starting Procedure ..." each time a procedure is invoked.
-              When the log level is set to INFO, this works fine for top-level procedure calls. 
+              * Error: "Failing Procedure ..." when a procedure ends with an error.
+
+              The logger AIMMS.Trace.Procedure traces procedure calls by logging "Starting Procedure ..." each time a procedure is invoked,
+              and "Finishing Procedure ..." when it returns. The difference between the two time stamps is the time the procedure took.
+              When the log level is set to INFO, this works fine for top-level procedure calls.
               But inside a FOR or WHILE loop, that same message could be emitted thousands of times — once per iteration — flooding the log with repetitive noise.
-              
-              So AIMMS applies a simple rule: at INFO level, procedure tracing is suppressed inside loops. 
-              When execution enters the outermost loop, it logs the one-time message 
-              "Continuing execution within a loop; turning procedure tracing off" to let you know tracing is being suppressed. 
+
+              So AIMMS applies a simple rule: at INFO level, procedure tracing is suppressed inside loops.
+              When execution enters the outermost loop, it logs the one-time message
+              "Continuing execution within a loop; turning procedure tracing off" to let you know tracing is being suppressed.
               Procedure calls inside the loop are then silently skipped in the log.
-              
-              If you set the level to DEBUG, procedure tracing is never suppressed — you get "Starting Procedure ..." 
+
+              If you set the level to DEBUG, procedure tracing is never suppressed — you get "Starting Procedure ..."
               on every call regardless of whether it's inside a loop. The one-time message also doesn't appear at DEBUG level, since there's nothing to suppress.
         -->
         <level value="info"/>
     </logger>
     <logger name="AIMMS.Trace.Statement">
-        <!---  
+        <!---
               * Info: No tracing of statements (default)
-              * Trace: entering/leaving all statements are logged (serious disk filler).
-              
+              * Trace: entering/leaving all statements are logged (serious disk filler), for example
+                "Starting statement execution at line 12 in MyProcedure".
+
               * When the level is trace, and the hidden option statement_memory_impact_threshold is given a nonnegative value,
               * increases and decreases of memory usage, exceeding the value given at statement_memory_impact_threshold, are also logged.
         -->
         <level value="info"/>
     </logger>
+    <logger name="AIMMS.Trace.DataDefinition" >
+        <!--- Evaluation of the definitions of parameters and sets.
+              * Debug: start and finish of each definition evaluation, with its duration in milliseconds, for example
+                "Finishing definition evaluation of p_Cost, change_made=1 duration:12.34".
+                Use this to find the definitions that take time.
+              * Trace: also the checks aimms does to decide whether a definition must be evaluated again.
+        -->
+        <level value="warn"/>
+    </logger>
+    <logger name="AIMMS.Trace.CaseIO" >
+        <!--- * Trace: the definitions aimms evaluates before it saves a case, for example
+                "Updating 42 identifiers before case save".
+        -->
+        <level value="warn"/>
+    </logger>
+
+    <!--- Tracing changes to the data of individual identifiers.
+          Two steps are needed, so that aimms does not create a logger for every identifier:
+          1. Set AIMMS.Identifier.Tracer to debug (it switches identifier tracing on).
+          2. Add a logger AIMMS.Trace.Identifier.<name> at trace for each identifier to trace.
+             For an identifier in a library or module, replace :: by a dot: lib::p_X becomes
+             AIMMS.Trace.Identifier.lib.p_X, and the logger AIMMS.Trace.Identifier.lib must be at debug or trace.
+          Each change of the data of that identifier then writes "Data was changed". Combined with
+          AIMMS.Trace.Procedure or AIMMS.Trace.Statement, this shows where the data was changed.
+          Local identifiers cannot be traced. Set this up in this file before you start aimms:
+          changing these levels while the application runs may have no effect.
+    -->
+    <logger name="AIMMS.Identifier.Tracer" >
+        <level value="info"/>
+    </logger>
+    <!--- Example, for a parameter p_Demand in the main model:
+    <logger name="AIMMS.Trace.Identifier.p_Demand" >
+        <level value="trace"/>
+    </logger>
+    -->
+
+    <!--- ===== Generating and solving mathematical programs ===== -->
+    <logger name="AIMMS.Generator" >
+        <!--- Generating mathematical programs.
+              * Info: the time needed to generate each mathematical program, for example
+                "Generating the model 'MP' required 1.23 seconds."
+              * Trace: each constraint as it is generated, with its terms (serious disk filler).
+        -->
+        <level value="info"/>
+    </logger>
+    <logger name="AIMMS.Generator.Timings" >
+        <!--- * Info: the time in milliseconds of each phase of the generation, for example "new generation took 532 ms". -->
+        <level value="info"/>
+    </logger>
+    <logger name="AIMMS.Solver" >
+        <!--- Calling the solver.
+              * Info: which solver is called for which mathematical program, the solver status when it finishes,
+                and restarts. For example "Calling CPLEX 22.1 to solve MIP model 'MP'."
+              * Debug: also the solve time, coefficient ranges and bound statistics before scaling.
+              * Trace: also details of the basis and of presolve, for example rows that are redundant.
+        -->
+        <level value="info"/>
+    </logger>
+
+    <!--- ===== Memory ===== -->
+    <logger name="AIMMS.Memory" >
+        <!--- * Trace: the memory increase of each procedure execution and each case load, in KB, for example
+                "Memory increase in MainExecution: 1024, in use: 50000".
+        -->
+        <level value="info"/>
+    </logger>
+
+    <!--- ===== Compiling the model ===== -->
     <logger name="ModularCompiler">
         <!--- The AIMMS Compiler -->
-        <level value="info"/> 
+        <level value="info"/>
     </logger>
     <logger name="AIMMS.compilation.needed">
-        <!--- tracking which identifiers need compilation. 
-              Default value info. 
-              When this logger is set to trace, an identifier that requires compilation before use is traced. 
+        <!--- tracking which identifiers need compilation.
+              * Info (default): when aimms compiles a library automatically before it runs a procedure.
+              * Debug: also why parts of the model must be compiled again.
+              * Trace: an identifier that requires compilation before use is traced.
         -->
-        <level value="info"/> 
+        <level value="info"/>
+    </logger>
+    <logger name="Aimms.AutoLibAccessor">
+        <!--- The handler of the AIMMS repository of libraries (note the casing "Aimms.").
+              * Warn: only problems are logged.
+              * Info: which library catalog is used, and waits for the repository.
+        -->
+        <level value="warn"/>
     </logger>
     <logger name="autolib">
         <!--- The handler of the AIMMS repository of libraries
               Warn (default) only log exceptions.
-              Info - Wat the handler does
+              Info - What the handler does
               Trace - Details of how the handler does it.
         -->
-        <level value="warn"/> 
+        <level value="warn"/>
     </logger>
     <logger name="AIMMS.Engine" >
         <!--- The multi-threaded AIMMS Engine -->
         <level value="info"/>
     </logger>
-    <logger name="AIMMS.Generator" >
-        <level value="info"/>
-    </logger>
     <logger name="AIMMS.gui" >
         <level value="warn"/>
     </logger>
+
+    <!--- ===== Case files ===== -->
+    <logger name="AIMMS.DataManagement.DataManager" >
+        <!--- * Info: each case save and case load, and how long the save took, for example
+                "CaseSave( uri = '...', ...)" and "CaseSave : duration 120 ms".
+        -->
+        <level value="info"/>
+    </logger>
     <logger name="AIMMS.caseIO.reading" >
-        <!--- With TRACE file positions are logged -->
+        <!--- * Trace: start and end of reading each identifier, with the file position, the number of
+                data entries read, and the memory in use.
+        -->
         <level value="info"/>
     </logger>
     <logger name="AIMMS.caseIO.reading.Timings" >
-        <!--- Set to trace, this logger will report on timings of reading case file per component. -->
+        <!--- * Trace: after reading a case, the total read time, and the time spent on string conversions,
+                definition updates and definition evaluations, in seconds.
+        -->
         <level value="warn"/>
     </logger>
     <logger name="AIMMS.caseIO.writing" >
-        <!--- With TRACE file positions are logged -->
+        <!--- * Trace: start and end of writing each identifier, with the file position and the number of bytes written so far. -->
         <level value="info"/>
     </logger>
+
+    <!--- ===== Multi-threading ===== -->
     <logger name="AIMMS.aimmsmutex" >
-        <!--- With TRACE acquiring and releasing the mutex is logged -->
+        <!--- * Trace: each thread that acquires or releases the aimms lock, and what it was executing. -->
         <level value="info"/>
     </logger>
-    <logger name="ARMI" >
-        <level value="info"/>
+
+    <!--- ===== WebUI ===== -->
+    <!--- To find out which procedure a WebUI action runs, and how long it takes:
+          CubeEngineLink.AimmsProcedureSupport at info (the default) and CubeEngineLink.AimmsSession.RunProcedure at info.
+          For a slow page or widget: CubeEngine.ARMI and CubeEngine.Locking at info,
+          and CubeEngine.CubeView.CubeViewSetup.Performance at trace.
+          For upload and download problems: CubeEngineLink.WebUIServer.SessionResourcesServlet at info.
+    -->
+    <logger name="CubeEngine">
+    <!--
+       It shows you what happenes in the back-end of WebUI. For example, requests on your
+      websockets, how your widgets are being setup, etc..
+    -->
+    <level value="warn" />
     </logger>
-    <logger name="AimmsDLLSession" >
-        <level value="info"/>
+    <logger name="CubeEngine.ARMI">
+        <!--- * Info: each request from the browser to aimms, for example to set up a widget, change values
+                or run a procedure: "AimmsDLLSession::RunProcedureASync, procedureName='pr_Solve'".
+              Many lines: raise it only while you look into a WebUI issue.
+        -->
+        <level value="warn" />
+    </logger>
+    <logger name="CubeEngine.Locking">
+        <!--- * Info: when WebUI has to wait for aimms, for example because a procedure is still running:
+                "..., waited for 3 second(s) to acquire lock for GetWriteAccess, ...".
+        -->
+        <level value="warn" />
+    </logger>
+    <logger name="CubeEngine.CubeView.CubeViewSetup.Performance">
+        <!--- * Trace: "-> CubeViewSetup::Setup" and "<- CubeViewSetup::Setup" around the setup of each widget.
+                The difference between the time stamps is the setup time.
+        -->
+        <level value="warn" />
+    </logger>
+    <logger name="CubeEngineRuntimeError">
+        <!--- * Error: each error inside the WebUI back-end, with its status code and message. -->
+        <level value="info" />
+    </logger>
+    <logger name="Frontend">
+        <!--
+           It shows you what happens in your browser. For example, errors triggered, widgets
+          loaded, pages loaded, etc..
+          Each line names the part of WebUI that sent it (category=...) and the time in the browser (clientTime=...).
+        -->
+        <level value="warn" />
+    </logger>
+    <logger name="CubeEngineLink.AimmsProcedureSupport">
+        <!--- * Info: "starting procedure 'X'" and "finished procedure 'X'" for each procedure run from WebUI.
+                The difference between the time stamps is the time the procedure took.
+              * Error: why a procedure could not be run.
+        -->
+        <level value="info" />
+    </logger>
+    <logger name="CubeEngineLink.AimmsSession">
+        <!--- The link between WebUI and the aimms session.
+              * Error: procedures that could not run (no authorization, another procedure is still running)
+                and identifiers that could not be read or written.
+              * Info: also start and stop of the session.
+        -->
+        <level value="error"/>
+    </logger>
+    <logger name="CubeEngineLink.AimmsSession.RunProcedure">
+        <!--- * Info: the name of each procedure a WebUI action runs, for example "AimmsSession::RunProcedureASync, procedureName=pr_Solve". -->
+        <level value="error"/>
+    </logger>
+    <logger name="CubeEngineLink.WebUIServer">
+        <!--
+           It shows you what happens when back-end of WebUI process your http requests. For
+          example, when you upload file, download file, fetch your custom JS/CSS files.
+        -->
+      <level value="warn" />
+    </logger>
+    <logger name="CubeEngineLink.WebUIServer.SessionResourcesServlet">
+        <!--- File upload and download.
+              * Warn: files that could not be uploaded or served, for example "could not upload 'F' because of: ...".
+              * Info: also each upload and download.
+        -->
+        <level value="warn" />
+    </logger>
+    <logger name="CubeEngineLink.JsonSupport">
+        <!--- * Error: problems with webui.json.
+              * Info: also changes aimms makes to webui.json, for example removing an unused widget.
+        -->
+        <level value="error"/>
+    </logger>
+    <logger name="CubeEngineLink.WebUIServer.WebUIJsonServlet">
+        <level value="error"/>
     </logger>
     <logger name="AimmsSession" >
+        <!--- The session that serves WebUI. -->
         <level value="info"/>
     </logger>
+    <logger name="AimmsSession.AimmsDLLSession.Ping" >
+        <!--- * Trace: each keep-alive message from the browser. Keep it at warn. -->
+        <level value="warn"/>
+    </logger>
+    <logger name="beastweb">
+        <!--
+           It shows you what happens in HTTP layer between back-end of WebUI and your browser.
+           Mainly, it shows you the different HTTP requests send from your browsers
+        -->
+        <level value="warn" />
+    </logger>
+    <logger name="ARMI" >
+        <!--- The library for the communication between the browser and aimms. -->
+        <level value="info"/>
+    </logger>
+
+    <!--- ===== Database logging ===== -->
+    <!--- See also https://documentation.aimms.com/release-notes.html#aimms-improvements
+          https://documentation.aimms.com/release-notes.html#id99
+          https://documentation.aimms.com/release-notes.html#id99:~:text=We%20updated%20the%20logging%20for%20the%20AIMMS%20database%20functionality.%20All%20database%2Drelated%20activity%20is%20now%20logged%20on%20child%20loggers%20of%20AIMMS
+
+    -->
+    <logger name="AIMMS.Database">
+        <!--- Exchanging data with ODBC data sources (parent of the loggers below), the log levels are as follows:
+            o Info: connections, transactions and project-level activity
+            o DEBUG: each READ or WRITE statement, and how aimms writes the data
+            o TRACE: each SQL command sent per row, with its values
+          -->
+        <level value="info"/>
+    </logger>
+    <logger name="AIMMS.Database.Statement">
+        <!--- * Debug: "Entering ..." and "Exit ..." for each READ and WRITE statement. -->
+        <level value="info"/>
+    </logger>
+    <logger name="AIMMS.Database.a7idb">
+        <!--- initial analysis of the database read or write statement.
+              * Trace: the steps aimms takes to prepare a WRITE.
+          -->
+        <level value="info"/>
+    </logger>
+    <logger name="AIMMS.Database.dbms.Database">
+        <!--- * Info: connecting to a data source (the password is not logged), and begin, commit and rollback of transactions. -->
+        <level value="info"/>
+    </logger>
+    <logger name="AIMMS.Database.dbms.SqlExecuter">
+        <!-- The SQL that aimms sends to the database, with the values of its parameters:
+             "...: going to execute sql command: '...'" and "val[...] = '...'".
+             * Debug: direct SQL, stored procedures, and queries.
+             * Trace: also the SQL commands for each row that is read or written (serious disk filler).
+        -->
+        <level value="info"/>
+    </logger>
+    <logger name="AIMMS.Database.dbms.TableWriterSelector">
+        <!--- * Debug: which method aimms chooses to write to a table, and why. -->
+        <level value="info"/>
+    </logger>
+
+    <!--- ===== Data Exchange library (dex) ===== -->
+    <!--- Your own log lines: dex::AddLogEntry(logEntry, logLevel) writes logEntry to the logger
+          DataExchange.ApplicationLog at the given level ("trace", "debug", "info", "warn" or "error").
+          It does not need aimms PRO.
+          dex::SetLoggerLevel(loggerName, logLevel) changes the level of any logger while the application runs.
+    -->
+    <logger name="DataExchange" >
+        <!--- Parent of the DataExchange.* loggers below. -->
+        <level value="info"/>
+    </logger>
+    <logger name="DataExchange.DEX" >
+        <!--- Reading and writing data with mappings.
+              * Info: one line at the start of each read or write, for example
+                "Read from file data.json using mapping MyMap", and adding or deleting mappings.
+                There is no line at the end, and no duration.
+              * Error: each error, which is also raised to aimms.
+        -->
+        <level value="info"/>
+    </logger>
+    <logger name="DataExchange.ApplicationLog" >
+        <!--- The lines your model writes with dex::AddLogEntry. -->
+        <level value="info"/>
+    </logger>
+    <logger name="DataExchange.APIClient" >
+        <!--- Calling REST APIs with dex::client.
+              * Info: each new request, with its URL, method, and the request, response and trace files.
+                Credentials in the query parameters of the URL are masked as ***.
+              * Trace: also the response code and curl error code of each request, the headers and the curl options.
+                Warning: at trace, header values are NOT masked, so the log contains bearer tokens and API keys.
+                Do not share such a log, and set the level back afterwards.
+        -->
+        <level value="info"/>
+    </logger>
+    <logger name="ProxyResolver.PlatformResolver" >
+        <!--- * Info: the proxy settings dex::client found, and the one it chose. -->
+        <level value="info"/>
+    </logger>
+    <logger name="DataExchange.PollHandler" >
+        <!--- Polling procedures.
+              * Info: polling procedures added and removed.
+              * Trace: also each call of a polling procedure.
+        -->
+        <level value="info"/>
+    </logger>
+    <logger name="DataExchange.APIService" >
+        <!--- Your model as a REST service.
+              * Info: start and stop of the service, with its port.
+        -->
+        <level value="info"/>
+    </logger>
+    <logger name="DataExchange.APIService.TasksServlet" >
+        <!--- * Info: each incoming request, and the id of the new task. -->
+        <level value="info"/>
+    </logger>
+    <logger name="DataExchange.APITask" >
+        <!--- Tasks of your model as a REST service.
+              * Info: each task that starts executing.
+              * Trace: also each task that finishes, with its status.
+        -->
+        <level value="info"/>
+    </logger>
+    <logger name="DataExchange.DbEngine" >
+        <!--- Reading and writing databases with dex mappings.
+              * Trace: the connection string and each SQL query.
+                Warning: at trace, the connection string is NOT masked, so the log may contain database passwords.
+        -->
+        <level value="info"/>
+    </logger>
+
+    <!--- ===== Python bridge (pyaimms) ===== -->
+    <logger name="PYAIMMS.PythonChooser" >
+        <!--- Starting Python.
+              * Info: the whole start-up: the uv sync command and its output, the virtual environment used,
+                PYTHONHOME, VIRTUAL_ENV and PYTHONPATH, the Python version, and which Python is loaded.
+                Look here first when Python does not start or uses the wrong environment.
+              * Warn: each failed attempt to load a Python DLL.
+              * Error: "Failed to initialize Python".
+              Note: output of the Python logging module does not go to this log.
+        -->
+        <level value="info"/>
+    </logger>
+    <logger name="PYAIMMS.HandleGuard" >
+        <!--- * Debug: each handle to an aimms identifier that Python creates or deletes. -->
+        <level value="info"/>
+    </logger>
+
+    <!--- ===== Libraries used by aimms ===== -->
     <logger name="CDMService" >
         <level value="warn"/>
     </logger>
@@ -157,73 +486,6 @@
     <logger name="CDM" >
         <level value="warn"/>
     </logger>
-
-    <logger name="CubeEngine">
-    <!--
-       It shows you what happenes in the back-end of WebUI. For example, requests on your
-      websockets, how your widgets are being setup, etc..
-    -->
-    <level value="warn" />
-    </logger>
-    <logger name="Frontend">
-        <!--
-           It shows you what happens in your browser. For example, errors triggered, widgets
-          loaded, pages loaded, etc..
-        -->
-        <level value="warn" />
-    </logger>
-    <logger name="beastweb">
-        <!--
-           It shows you what happens in HTTP layer between back-end of WebUI and your browser.
-           Mainly, it shows you the different HTTP requests send from your browsers
-        -->
-        <level value="warn" />
-    </logger>
-    <logger name="CubeEngineLink.WebUIServer">
-        <!--
-           It shows you what happens when back-end of WebUI process your http requests. For
-          example, when you upload file, download file, fetch your custom JS/CSS files.
-        -->
-      <level value="warn" />
-    </logger>
-    <logger name="CubeEngineLink.JsonSupport">
-        <level value="error"/>
-    </logger>
-    <logger name="CubeEngineLink.WebUIServer.WebUIJsonServlet">
-        <level value="error"/>
-    </logger>
-    <logger name="CubeEngineLink.AimmsSession">
-        <level value="error"/>
-    </logger>
-
-
-    <!--- Database logging -->
-    <!--- See also https://documentation.aimms.com/release-notes.html#aimms-improvements 
-          https://documentation.aimms.com/release-notes.html#id99
-          https://documentation.aimms.com/release-notes.html#id99:~:text=We%20updated%20the%20logging%20for%20the%20AIMMS%20database%20functionality.%20All%20database%2Drelated%20activity%20is%20now%20logged%20on%20child%20loggers%20of%20AIMMS
-          
-    -->
-    <logger name="AIMMS.Database">
-        <!--- Exchanging data with ODBC data sources, the log levels are as follows:
-            o Info: model level
-            o DEBUG: statement level
-            o TRACE: field level
-          -->
-        <level value="info"/>
-    </logger>
-    <logger name="AIMMS.Database.a7idb">
-        <!--- initial analysis of the database read or write statement.
-            o Info: model level
-            o DEBUG: statement level
-            o TRACE: field level
-          -->
-        <level value="info"/>
-    </logger>
-    <logger name="AIMMS.Database.dbms.SqlExecuter">
-        <!-- Connecting wih ODBC data sources and managing transactions -->
-        <level value="info"/>
-    </logger>
-
     <!--- Various layers in the HTTP library -->
     <logger name="net4cxx" >
         <level value="warn"/>
@@ -237,18 +499,18 @@
         <priority value="info" />
 
         <!-- Use this appender when logging on AIMMS PRO for a solver session, or for a WebUI data session -->
-        <!-- <appender-ref ref="logfile" /> --> 
+        <!-- <appender-ref ref="logfile" /> -->
 
         <!-- Use this if you want to use your favorite text editor to inspect your log, created using AIMMS Developer -->
         <appender-ref ref="MyFileAppender" />
 
 
         <!-- Use this if you want Log4View to inspect your log, created using AIMMS Developer -->
-        <!-- <appender-ref ref="MyXMLFileAppender" />  --> 
+        <!-- <appender-ref ref="MyXMLFileAppender" />  -->
 
 
         <!-- Use this for applications published on AIMMS Cloud -->
-        <!-- <appender-ref ref="stdout" /> --> 
+        <!-- <appender-ref ref="stdout" /> -->
 
    </root>
 
