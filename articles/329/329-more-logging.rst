@@ -243,15 +243,17 @@ the time. The logger ``AIMMS.Trace.DataDefinition`` reports the time of each def
 
 #.  Run the slow part of your model, and look in the log for the definitions with the largest times.
 
-To limit the size of the log, raise the level of a logger only around the part you analyze, with
+To limit the size of the log, leave the level at ``warn`` in ``LoggerConfig.xml``, and raise it only around the part
+you analyze, with
 `SetLoggerLevel <https://documentation.aimms.com/functionreference/system-interaction/environment-functions/setloggerlevel.html>`_.
-For example, to log every procedure call in that part:
+For ``AIMMS.Trace.DataDefinition``, this works from aimms 27.1.3; in older releases, set the level in
+``LoggerConfig.xml``:
 
 .. code-block:: aimms
 
-    sp_OldLevel := SetLoggerLevel("AIMMS.Trace.Procedure", "debug");
+    sp_OldLevel := SetLoggerLevel("AIMMS.Trace.DataDefinition", "debug");
     ! ... the statements you want to analyze ...
-    SetLoggerLevel("AIMMS.Trace.Procedure", sp_OldLevel);
+    SetLoggerLevel("AIMMS.Trace.DataDefinition", sp_OldLevel);
 
 Here ``sp_OldLevel`` is a string parameter.
 
