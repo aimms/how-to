@@ -5,9 +5,8 @@ Get more log information
    :description: Turn on detailed aimms logging with LoggerConfig.xml, to find the cause of an error, slow definitions, or where an identifier gets its value.
    :keywords: logging, loggers, LoggerConfig, logcfg, log file, troubleshooting, support, performance, diagnostics
 
-To find out what happens in your app, turn on extra logging with a logger configuration file, ``LoggerConfig.xml``. This
-logging comes on top of the :doc:`log files <../313/313-get-log-files>` that aimms writes by default. It helps you answer
-questions such as:
+To find out what happens in your app, turn on extra logging. This logging comes on top of the
+:doc:`log files <../313/313-get-log-files>` that aimms writes by default. It helps you answer questions such as:
 
 - `What happened just before this error? <Read what happened just before an error_>`_
 - `I can reproduce the error, but what causes it? <Get more information on a reproducible error_>`_
