@@ -2,8 +2,8 @@ Find answers in the aimms log
 =============================
 
 .. meta::
-   :description: Turn on detailed aimms logging with LoggerConfig.xml, to find the cause of an error, slow definitions, or where an identifier gets its value.
-   :keywords: logging, loggers, LoggerConfig, logcfg, log file, troubleshooting, support, performance, diagnostics
+   :description: Choose what aimms logs, in aimms Developer and in published apps, and use the log to explain errors, slow models and unexpected values.
+   :keywords: logging, loggers, LoggerConfig, SetLoggerLevel, logcfg, log file, troubleshooting, support, performance, diagnostics
 
 To find out what happens in your app, turn on extra logging. This logging comes on top of the
 :doc:`log files <../313/313-get-log-files>` that aimms writes by default. It helps you answer questions such as:
