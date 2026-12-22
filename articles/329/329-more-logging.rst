@@ -5,31 +5,26 @@ Get more log information
    :description: Turn on detailed aimms logging with LoggerConfig.xml, to find the cause of an error, slow definitions, or where an identifier gets its value.
    :keywords: logging, loggers, LoggerConfig, logcfg, log file, troubleshooting, support, performance, diagnostics
 
-To find out what happens in your app, for example which steps led to an error, which definitions take time, or where an
-identifier gets its value, turn on extra logging with a logger configuration file, ``LoggerConfig.xml``. This logging
-comes on top of the :doc:`log files <../313/313-get-log-files>` that aimms writes by default.
+To find out what happens in your app, turn on extra logging with a logger configuration file, ``LoggerConfig.xml``. This
+logging comes on top of the :doc:`log files <../313/313-get-log-files>` that aimms writes by default. It helps you answer
+questions such as:
 
-If you need help, add the log to your question to `aimms User Support <https://www.aimms.com/support/>`_ or on the
-`aimms Community <https://community.aimms.com/>`_.
+- `What happened just before this error? <Read what happened just before an error_>`_
+- `I can reproduce the error, but what causes it? <Get more information on a reproducible error_>`_
+- `Why are my case files so large, or so slow? <Size and time of case files between data session and solver session_>`_
+- `Which definition makes my model slow? <Find out which definitions take time_>`_
+- `Which statement changed my parameter? <Find out where an identifier gets its value_>`_
+- `How do I get my own messages in the log? <Add your own log lines to the session log_>`_
+
+First, get to know the technique: `how logging works`_, what is in `the LoggerConfig.xml file`_, how to turn on the logging
+(`in aimms Developer <Turn on logging in aimms Developer_>`_, `on aimms Cloud <Turn on logging for apps on aimms Cloud_>`_
+or `on aimms PRO On-Premise <Turn on logging on aimms PRO On-Premise_>`_), and how to `read the log`_. After that, the
+`use cases`_ answer the questions above, one by one.
 
 :download:`Download the LoggerConfig.xml template <LoggerConfig.zip>`.
 
-This article covers:
-
-- `How logging works`_: loggers, log levels and appenders.
-- `The LoggerConfig.xml file`_: the three sections of the template.
-- How to turn on the logging: `in aimms Developer <Turn on logging in aimms Developer_>`_,
-  `on aimms Cloud <Turn on logging for apps on aimms Cloud_>`_ and
-  `on aimms PRO On-Premise <Turn on logging on aimms PRO On-Premise_>`_.
-- `Read the log`_: as text, or as XML in a log viewer.
-- `Use cases`_:
-
-  - `Read what happened just before an error`_
-  - `Get more information on a reproducible error`_
-  - `Size and time of case files between data session and solver session`_
-  - `Find out which definitions take time`_
-  - `Find out where an identifier gets its value`_
-  - `Add your own log lines to the session log`_
+If you need help, add the log to your question to `aimms User Support <https://www.aimms.com/support/>`_ or on the
+`aimms Community <https://community.aimms.com/>`_.
 
 How logging works
 -----------------
