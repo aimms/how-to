@@ -2,13 +2,15 @@ Get more log information
 ========================
 
 .. meta::
-   :description: Turn on detailed aimms logging with a LoggerConfig.xml file, to analyze an issue or a slow model before you report it to aimms User Support.
+   :description: Turn on detailed aimms logging with LoggerConfig.xml, to find the cause of an error, slow definitions, or where an identifier gets its value.
    :keywords: logging, loggers, LoggerConfig, logcfg, log file, troubleshooting, support, performance, diagnostics
 
-aimms always writes :doc:`log files <../313/313-get-log-files>`. When you need more detail, for example to
-analyze an issue before you report it to `aimms User Support <https://www.aimms.com/support/>`_ or on the
-`aimms Community <https://community.aimms.com/>`_, you can turn on extra logging with a logger configuration file,
-``LoggerConfig.xml``.
+To find out what happens in your app, for example which steps led to an error, which definitions take time, or where an
+identifier gets its value, turn on extra logging with a logger configuration file, ``LoggerConfig.xml``. This logging
+comes on top of the :doc:`log files <../313/313-get-log-files>` that aimms writes by default.
+
+If you need help, add the log to your question to `aimms User Support <https://www.aimms.com/support/>`_ or on the
+`aimms Community <https://community.aimms.com/>`_.
 
 :download:`Download the LoggerConfig.xml template <LoggerConfig.zip>`.
 
