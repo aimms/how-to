@@ -1,5 +1,5 @@
-Get more log information
-========================
+Find answers in the aimms log
+=============================
 
 .. meta::
    :description: Turn on detailed aimms logging with LoggerConfig.xml, to find the cause of an error, slow definitions, or where an identifier gets its value.
