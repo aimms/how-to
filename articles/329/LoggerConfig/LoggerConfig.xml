@@ -125,16 +125,16 @@
         <level value="warn"/>
     </logger>
 
-    <!--- Tracing changes to the data of individual identifiers.
-          Two steps are needed, so that aimms does not create a logger for every identifier:
-          1. Set AIMMS.Identifier.Tracer to debug (it switches identifier tracing on).
-          2. Add a logger AIMMS.Trace.Identifier.<name> at trace for each identifier to trace.
+    <!--- Tracing changes to the data of individual identifiers: where does an identifier get its value?
+          1. Set AIMMS.Identifier.Tracer to debug in this file, before you start aimms. aimms decides at the first
+             change of an identifier whether that identifier can be traced, so changing this level later has no effect.
+          2. Set the logger AIMMS.Trace.Identifier.<name> to trace for each identifier to trace, in this file or in
+             your model with SetLoggerLevel.
              For an identifier in a library or module, replace :: by a dot: lib::p_X becomes
-             AIMMS.Trace.Identifier.lib.p_X, and the logger AIMMS.Trace.Identifier.lib must be at debug or trace.
+             AIMMS.Trace.Identifier.lib.p_X, and the logger AIMMS.Trace.Identifier.lib must be at debug in this file.
           Each change of the data of that identifier then writes "Data was changed". Combined with
           AIMMS.Trace.Procedure or AIMMS.Trace.Statement, this shows where the data was changed.
-          Local identifiers cannot be traced. Set this up in this file before you start aimms:
-          changing these levels while the application runs may have no effect.
+          Local identifiers cannot be traced.
     -->
     <logger name="AIMMS.Identifier.Tracer" >
         <level value="info"/>

@@ -1,32 +1,29 @@
-Get more log information
-========================
+Find answers in the aimms log
+=============================
 
 .. meta::
-   :description: Turn on detailed aimms logging with a LoggerConfig.xml file, to analyze an issue or a slow model before you report it to aimms User Support.
-   :keywords: logging, loggers, LoggerConfig, logcfg, log file, troubleshooting, support, performance, diagnostics
+   :description: Choose what aimms logs, in aimms Developer and in published apps, and use the log to explain errors, slow models and unexpected values.
+   :keywords: logging, loggers, LoggerConfig, SetLoggerLevel, logcfg, log file, troubleshooting, support, performance, diagnostics
 
-aimms always writes :doc:`log files <../313/313-get-log-files>`. When you need more detail, for example to
-analyze an issue before you report it to `aimms User Support <https://www.aimms.com/support/>`_ or on the
-`aimms Community <https://community.aimms.com/>`_, you can turn on extra logging with a logger configuration file,
-``LoggerConfig.xml``.
+To find out what happens in your app, turn on extra logging. This logging comes on top of the
+:doc:`log files <../313/313-get-log-files>` that aimms writes by default. It helps you answer questions such as:
+
+- `What happened just before this error? <Read what happened just before an error_>`_
+- `I can reproduce the error, but what causes it? <Get more information on a reproducible error_>`_
+- `Why are my case files so large, or so slow? <Size and time of case files between data session and solver session_>`_
+- `Which definition makes my model slow? <Find out which definitions take time_>`_
+- `Which statement changed my parameter? <Find out where an identifier gets its value_>`_
+- `How do I get my own messages in the log? <Add your own log lines to the session log_>`_
+
+First, get to know the technique: `how logging works`_, what is in `the LoggerConfig.xml file`_, how to turn on the logging
+(`in aimms Developer <Turn on logging in aimms Developer_>`_, `on aimms Cloud <Turn on logging for apps on aimms Cloud_>`_
+or `on aimms PRO On-Premise <Turn on logging on aimms PRO On-Premise_>`_), and how to `read the log`_. After that, the
+`use cases`_ answer the questions above, one by one.
 
 :download:`Download the LoggerConfig.xml template <LoggerConfig.zip>`.
 
-This article covers:
-
-- `How logging works`_: loggers, log levels and appenders.
-- `The LoggerConfig.xml file`_: the three sections of the template.
-- How to turn on the logging: `in aimms Developer <Turn on logging in aimms Developer_>`_,
-  `on aimms Cloud <Turn on logging for apps on aimms Cloud_>`_ and
-  `on aimms PRO On-Premise <Turn on logging on aimms PRO On-Premise_>`_.
-- `Read the log`_: as text, or as XML in a log viewer.
-- `Use cases`_:
-
-  - `Read what happened just before an error`_
-  - `Get more information on a reproducible error`_
-  - `Size and time of case files between data session and solver session`_
-  - `Find out which definitions take time`_
-  - `Add your own log lines to the session log`_
+If you need help, add the log to your question to `aimms User Support <https://www.aimms.com/support/>`_ or on the
+`aimms Community <https://community.aimms.com/>`_.
 
 How logging works
 -----------------
@@ -231,31 +228,74 @@ The :doc:`aimms profiler <creating-and-managing-a-model/debugging-and-profiling-
 When defined parameters use other defined parameters, it can be hard to see in the profiler which definition takes
 the time. The logger ``AIMMS.Trace.DataDefinition`` reports the time of each definition evaluation:
 
-#.  In ``LoggerConfig.xml``, set the level of ``AIMMS.Trace.DataDefinition`` to ``debug``:
+#.  Turn on this logger around the part of your model that you want to analyze, with
+    `SetLoggerLevel <https://documentation.aimms.com/functionreference/system-interaction/environment-functions/setloggerlevel.html>`_
+    (aimms 27.1.3 or later):
+
+    .. code-block:: aimms
+
+        sp_oldLevel := SetLoggerLevel("AIMMS.Trace.DataDefinition", "debug");
+
+        pr_work();  ! The part to analyze.
+
+        SetLoggerLevel("AIMMS.Trace.DataDefinition", sp_oldLevel);
+
+    Here ``sp_oldLevel`` is a string parameter.
+
+#.  Run your model with ``LoggerConfig.xml`` in use, and look in the log for the definitions with the largest
+    ``duration``, in milliseconds:
+
+    .. code-block:: none
+
+        [DEBUG] {AIMMS.Trace.DataDefinition} Starting definition evaluation of parameter "p_d"
+        [DEBUG] {AIMMS.Trace.DataDefinition} Finishing definition evaluation of parameter "p_d", change_made=1 duration:2.15
+
+Find out where an identifier gets its value
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+When an identifier has an unexpected value, the log can show which statements changed its data. For example, for the
+parameter ``p_2``:
+
+#.  In ``LoggerConfig.xml``, set the level of ``AIMMS.Identifier.Tracer`` to ``debug``, and start aimms with this file:
 
     .. code-block:: xml
 
-        <logger name="AIMMS.Trace.DataDefinition" >
+        <logger name="AIMMS.Identifier.Tracer" >
             <level value="debug"/>
         </logger>
 
-#.  Optionally, set ``AIMMS.Trace.Procedure`` to ``info``, so the log also shows which procedure is running.
+    This logger makes it possible to trace identifiers. It needs this level from the start: aimms decides at the first
+    change of an identifier whether that identifier can be traced.
 
-#.  Run the slow part of your model, and look in the log for the definitions with the largest times.
+#.  Turn on the logger of the identifier, and the logger of the statements, around the part of your model that you want
+    to analyze (aimms 27.1.3 or later):
 
-To limit the size of the log, leave the level at ``warn`` in ``LoggerConfig.xml``, and raise it only around the part
-you analyze, with
-`SetLoggerLevel <https://documentation.aimms.com/functionreference/system-interaction/environment-functions/setloggerlevel.html>`_.
-For ``AIMMS.Trace.DataDefinition``, this works from aimms 27.1.3; in older releases, set the level in
-``LoggerConfig.xml``:
+    .. code-block:: aimms
 
-.. code-block:: aimms
+        sp_oldLevelStatement := SetLoggerLevel("AIMMS.Trace.Statement", "trace");
+        sp_oldLevelP2        := SetLoggerLevel("AIMMS.Trace.Identifier.p_2", "trace");
 
-    sp_OldLevel := SetLoggerLevel("AIMMS.Trace.DataDefinition", "debug");
-    ! ... the statements you want to analyze ...
-    SetLoggerLevel("AIMMS.Trace.DataDefinition", sp_OldLevel);
+        pr_work();  ! The part to analyze.
 
-Here ``sp_OldLevel`` is a string parameter.
+        SetLoggerLevel("AIMMS.Trace.Identifier.p_2", sp_oldLevelP2);
+        SetLoggerLevel("AIMMS.Trace.Statement", sp_oldLevelStatement);
+
+    Here ``sp_oldLevelStatement`` and ``sp_oldLevelP2`` are string parameters.
+
+#.  Run your model, and search the log for ``Data was changed``:
+
+    .. code-block:: none
+
+        [TRACE] {AIMMS.Trace.Statement} Starting statement execution at line 2 in internal procedure "pr_work"
+        [TRACE] {AIMMS.Trace.Identifier.p_2} Data was changed
+        [TRACE] {AIMMS.Trace.Statement} Finishing statement execution at line 2 in internal procedure "pr_work"
+
+    The line before it shows where: ``p_2`` was changed by the statement at line 2 of the procedure ``pr_work``.
+    A statement that assigns the value that ``p_2`` already has is not logged as a change.
+
+For an identifier in a library, use a dot instead of ``::``. For example, the logger of ``lib::p_2`` is
+``AIMMS.Trace.Identifier.lib.p_2``. Also add the logger ``AIMMS.Trace.Identifier.lib`` at level ``debug`` to
+``LoggerConfig.xml``. Local identifiers of a procedure cannot be traced.
 
 Add your own log lines to the session log
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
