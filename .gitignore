@@ -58,6 +58,8 @@ Handouts/.vscode
 Handouts/_build/
 .Rproj.user
 /articles/585/Develop, Test, and Deploy a Service — AIMMS How-To.pdf
+/articles/585/notes.txt
+/articles/585/585-AIMMS-client.txt
 /venv/
 .venv-sphinx/
 /.idea/
