@@ -10,13 +10,13 @@ Link an SQLite Database to a Project
    :keywords: SQLite, ODBC driver, database, DSN, connection string, database table, data exchange
 
 
-Say you have a wonderful AIMMS application that needs to link a Database Table identifier |db| (an AIMMS identifier) to your amazing SQL database that is, however, an SQLite database. To be able to read it, AIMMS needs the appropriate driver. This article presents how to:
+To read data from an SQLite database with a Database Table identifier |db|, aimms needs an ODBC driver for SQLite. This article explains how to:
 
 #. Install the SQLite driver
 
 #. Connect your SQLite database
 
-#. Verify that you can access it through AIMMS
+#. Verify that you can access it from aimms
 
 
 Install the SQLite Driver
@@ -25,178 +25,182 @@ Install the SQLite Driver
 SQLite Driver
 ^^^^^^^^^^^^^^
 
-To install SQLite ODBC driver, please refer to the following website, and download ``sqliteodbc.exe`` or ``sqliteodbc_w64.exe``, depending on your AIMMS' configuration (and NOT your computer's configuration):
+Download the driver from the `SQLite ODBC Driver <http://www.ch-werner.de/sqliteodbc>`__ website. Choose the installer that matches your aimms version, not your computer: ``sqliteodbc_w64.exe`` for 64-bit aimms, or ``sqliteodbc.exe`` for 32-bit aimms.
 
-`SQLite ODBC Driver <http://www.ch-werner.de/sqliteodbc>`__ 
+Run the installer and follow the instructions.
 
-Then just run the ``.exe`` and follow the instructions.
-
-.. note:: This driver is open source under a BSD-type license. You may read the `license terms <http://www.ch-werner.de/sqliteodbc/license.terms>`_ for details.
+.. note:: This driver is open source under a BSD-type license. See the `license terms <http://www.ch-werner.de/sqliteodbc/license.terms>`_ for details.
 
 Verify the Installation
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-To verify that the driver is properly installed, please open the "Administrative Tools" of your computer (type "administrative tools" in Windows search bar). You should see a window like this :
+To verify that the driver is installed, type "administrative tools" in the Windows search bar and open the **Administrative Tools** window:
 
 .. image:: images/2odbc.png
     :align: center
+    :alt: The Administrative Tools window, with ODBC Data Sources (64-bit) selected
 
 |
 
-Then open the "ODBC Data Sources (64-bit)" (or 32-bit) and reach the :menuselection:`Drivers` tab. Normally, you should find 3 new drivers, named **SQLite ODBC (UTF-8)**, **SQLite ODBC** and **SQLite3 ODBC**. The window may include other drivers (as Microsoft Access for example) :
+Open **ODBC Data Sources (64-bit)** (or 32-bit) and select the :menuselection:`Drivers` tab. The list contains three new drivers: **SQLite ODBC (UTF-8) Driver**, **SQLite ODBC Driver**, and **SQLite3 ODBC Driver**. It may also contain other drivers, such as the ones for Microsoft Access:
 
 .. image:: images/3odbc.png
     :align: center
+    :alt: The Drivers tab of the ODBC Data Source Administrator, with the three SQLite drivers in the list
 
 |
-
-Congrats! The installation is successful.
 
 .. _download-sqlite-db-sample:
 
 Download an SQLite Database Sample to Test
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-In order to test our installation, you could use your own generated SQLite database, or download a sample `here <https://www.sqlitetutorial.net/wp-content/uploads/2018/03/chinook.zip>`_. 
-The downloaded database is named ``chinook.db``, and we will use it in the rest of this tutorial.
+To test the connection, use your own SQLite database or download the `Chinook sample database <https://www.sqlitetutorial.net/wp-content/uploads/2018/03/chinook.zip>`_. 
+The rest of this article uses this sample, which is named ``chinook.db``.
 
-Connect your SQLite Database to an AIMMS Identifier
+Connect your SQLite Database to an aimms Identifier
 ---------------------------------------------------
 
 Generate the Connection File
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-To read one database, AIMMS needs to know the name of the driver it should use and the location of your SQLite database. There are 3 different ways to give those indications to an AIMMS database identifier:
+To read a database, aimms needs to know which driver to use and where the database is. You can provide this information to a Database Table identifier in three ways:
 
-* By generating a **.dsn file**, that you will store somewhere on your computer (almost equivalent to a text file .txt) and link it to your AIMMS identifier
-* By generating a **system** ``.dsn`` **file**, that your computer will store for you in a specific place
-* By creating a **connection string**, that will have the same role as a ``.dsn`` file, but directly written into the AIMMS application. This appears to be particularly useful when, for instance, a password is needed to read a certain database, and you don't want to rewrite it each time you open your application or the database.
+* A **.dsn file**: a text file that you store on your computer and link to the identifier.
+* A **system** ``.dsn`` **file**: a data source that Windows stores for you.
+* A **connection string**: the same information as in a ``.dsn`` file, but stored in the aimms application. This is useful when, for instance, the database needs a password and you don't want to enter it each time you open the application or the database.
 
 Generate a ``.dsn`` File Connected to your SQLite Database
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Every database has its own ``.dsn`` file, so you need to generate one for each of your databases. In addition to that, every ODBC driver has a different ``.dsn`` file structure.
+Each database needs its own ``.dsn`` file, and the structure of the file depends on the ODBC driver.
 
-To generate the appropriate ``.dsn`` file from your SQLite ODBC driver, please select the tab :menuselection:`File DSN` 
-from the ODBC Data Sources administrator (the one that we opened just before to check that the installation was completed). 
-Then click the :menuselection:`Add` button in the upper right of the window. You should see this pop-up window:
+To generate the ``.dsn`` file, select the :menuselection:`File DSN` tab in the ODBC Data Source Administrator, 
+and click :menuselection:`Add`. The following window opens:
 
 .. image:: images/4odbc.png
     :align: center
+    :alt: The Create New Data Source window, with SQLite3 ODBC Driver selected
 
 |
 
-Select the driver you want to use (in our case, SQLite3 ODBC Driver) and click :menuselection:`Next`.
+Select the driver, in this example **SQLite3 ODBC Driver**, and click :menuselection:`Next`.
 
-At this point, the computer is asking you the name of the ``.dsn`` file you want to create. Here, it is named ``test``.
+Enter a name for the ``.dsn`` file. In this example, the name is ``test``.
 
 .. image:: images/5odbc.png
     :align: center
+    :alt: The Create New Data Source window, with test as the name of the file data source
 
 |
 
-After that, you will have access to the 'SQLite ODBC Driver Connect', which finally asks you to browse and select your SQLite database. 
-In this example, the database is named ``chinook.db``.
+In the **SQLite3 ODBC Driver Connect** window, browse to your SQLite database. 
+In this example, the database is ``chinook.db``.
 
-.. image:: images/8odbc.png
+.. image:: images/6odbc.png
     :align: center
+    :alt: The SQLite3 ODBC Driver Connect window, with the path of chinook.db as the database name
 
 |
 
-After clicking :menuselection:`OK`, you should see a new ``.dsn`` file (named ``test`` here) in the file explorer of your ODBC Data Source Administrator.
+Click :menuselection:`OK`. The new ``.dsn`` file, ``test`` in this example, is now listed on the :menuselection:`File DSN` tab.
 
-Then you may go directly to the section fill-out-db-table-id_ in order to complete the connection with your AIMMS database.
+To complete the connection, continue with fill-out-db-table-id_.
 
 Generate a ``.dsn`` System File Connected to your SQLite Database
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-To generate the appropriate ``.dsn`` system file from your SQLite ODBC driver, please reach the tab :menuselection:`System DSN` from the ODBC Data Sources administrator (the one that we've opened just before to check that the installation was completed).
+To generate the system ``.dsn`` file, select the :menuselection:`System DSN` tab in the ODBC Data Source Administrator.
 
-* click :menuselection:`Add` in the upper right of the window.
-* select SQLite3 ODBC Driver as shown below.
+* Click :menuselection:`Add`.
+* Select **SQLite3 ODBC Driver**, as shown below, and click :menuselection:`Next`.
 
  
 .. image:: images/7odbc.png
     :align: center
+    :alt: The Create New Data Source window, with SQLite3 ODBC Driver selected
 
 |
 
-When the SQLite3 configuration window pops up:
+In the **SQLite3 ODBC DSN Configuration** window:
 
-* define the System DSN file name (here, *chinook SQLite3*),
-* define the location of your SQLite database (*db* in this case):
-* click :menuselection:`OK`
+* Enter a name for the data source, in this example ``chinook SQLite3``.
+* Enter the location of your SQLite database, in this example ``chinook.db``.
+* Click :menuselection:`OK`.
 
 .. image:: images/8odbc.png
     :align: center
+    :alt: The SQLite3 ODBC DSN Configuration window, with chinook SQLite3 as the data source name
 
 |
 
-You should now see that there is a new System DSN file in the :menuselection:`System DSN` tab:
+The new data source is now listed on the :menuselection:`System DSN` tab:
 
 .. image:: images/9odbc.png
     :align: center
+    :alt: The System DSN tab, with chinook SQLite3 in the list of data sources
 
 |
 
-Congrats! You may go directly to the `Fill out an AIMMS Database Table identifier`_ in order to complete the connection with your AIMMS database.
+To complete the connection, continue with `Fill out an aimms Database Table identifier`_.
 
 Create a Connection String
 ^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-A connection string is an AIMMS string parameter |sp| that you could fill out thanks to a procedure. This procedure should use the :aimms:func:`SQLCreateConnectionString` function. Let's build that connection string as follows:
+A connection string is stored in a string parameter |sp|. A procedure fills it with the function :aimms:func:`SQLCreateConnectionString`:
 
-* Create an AIMMS string parameter |sp| named ``ConnectionString`` .
-* Check, Commit and Close.
-* Create a new procedure |proc|  named ``WriteTheConnectionString`` (the name is not important)
-* Double click on procedure's name and write the following code in its body field:
+* Create a string parameter |sp| named ``ConnectionString``.
+* Click **Check, commit, and close**.
+* Create a procedure |proc| named ``WriteTheConnectionString``. You can choose another name.
+* Open the procedure and enter the following code in its body:
 
 .. code-block:: aimms
 
     ConnectionString := SQLCreateConnectionString (
         DatabaseInterface              :  'odbc',
         DriverName                     :  "SQLite3 ODBC Driver",
-        DatabaseName                   :  "C:\\Users\\Arthur.AIMMS\\Documents\\SQLite\\sqlite-dll-win64-x64-3150000\\chinook.db", !The path of your database
+        DatabaseName                   :  "C:\\Data\\chinook.db", !The path of your database
         AdditionalConnectionParameters :  "") ; 
 
 
-As you may see, this function fills out your string parameter with a "coded" string that will be read by your AIMMS datasource table identifier. This function allows you to define a user name and a password as well, by default empty, to access your SQLite database.
+The function returns the connection string that the Database Table identifier uses to find the database. It also has optional arguments for a user name and a password.
 
-For more details on :aimms:func:`SQLCreateConnectionString` function syntax, right-click on :aimms:func:`SQLCreateConnectionString` 
-in the body field and select the :menuselection:`Help On` item.
+For more details, right-click :aimms:func:`SQLCreateConnectionString` in the body
+and select :menuselection:`Help On`.
 
-Finally, you should run the procedure ``WriteTheConnectionString``, in order to fill out your string parameter |sp|. 
+Run the procedure ``WriteTheConnectionString`` to fill the string parameter |sp|. 
 
 .. _fill-out-db-table-id:
 
-Fill out an AIMMS Database Table identifier
+Fill out an aimms Database Table identifier
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Let's start a super simple new AIMMS project, containing only one Database Table named ``Table1`` :
+This example uses a new aimms project that contains one Database Table, named ``Table1``:
 
 .. image:: images/10aimms.png
     :align: center
+    :alt: The attribute window of the Database Table Table1 in aimms Developer, with all attributes empty
 
 |
 
-* Create a new Database Table,
-* Specify ``Table1``,
-* Activate the :menuselection:`Data Source` wizard,
+* Create a Database Table.
+* Name it ``Table1``.
+* Open the :menuselection:`Data Source` wizard, and follow the steps for your type of link:
 
 
 +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------+
 | Link    Type                      |        Action                                                                                                                                 |
 +===================================+===============================================================================================================================================+
-| Link with a ``.dsn`` file         | * Choose the :menuselection:`Select File Data Source...` command in the menu that pops up,                                                    |
-|                                   | * Select your DSN file ("*dsn*" in our case).                                                                                                 |
-|                                   | * Press the :menuselection:`Save`                                                                                                             |
+| Link with a ``.dsn`` file         | * Choose :menuselection:`Select File Data Source...` in the menu.                                                                             |
+|                                   | * Select your DSN file (``test`` in this example).                                                                                            |
+|                                   | * Click :menuselection:`Save`.                                                                                                                |
 +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------+
-| Link with a system ``.dsn`` file  |  * Choose the :menuselection:`Select User/System Data Source...` command in the menu that pops up,                                            |
-|                                   |  * Select your DSN System file (``chinook SQLite3`` in our case).                                                                             |
-|                                   |  * Press the :menuselection:`Save`                                                                                                            |
+| Link with a system ``.dsn`` file  | * Choose :menuselection:`Select User/System Data Source...` in the menu.                                                                      |
+|                                   | * Select your system data source (``chinook SQLite3`` in this example).                                                                       |
+|                                   | * Click :menuselection:`Save`.                                                                                                                |
 +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------+
-| Link with a connection string     |  * Choose the :menuselection:`Select String Parameter/Connection String...` command in the menu that pops up,                                 |
-|                                   |  * Select the String Parameter |sp| you've just created (named ``ConnectionString`` in our case)                                              |
+| Link with a connection string     | * Choose :menuselection:`Select String Parameter/Connection String...` in the menu.                                                           |
+|                                   | * Select the string parameter |sp| that you created (``ConnectionString`` in this example).                                                   |
 +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------+
 
 
@@ -204,43 +208,38 @@ Let's start a super simple new AIMMS project, containing only one Database Table
 Verify the Database Link
 -------------------------
 
-Once you have linked the data source, you are now ready and able to select a table from this source. Execute the following steps:
+After you link the data source, select a table from it:
 
-* Activate the :menuselection:`Table Name` wizard,
-* Choose the :menuselection:`Select Table/Query Name...` command from the pop-up menu,
-* You should see table names from your database, if not, please see the instructions bellow.
+* Open the :menuselection:`Table Name` wizard.
+* Choose :menuselection:`Select Table/Query Name...` in the menu.
+* Check that the list contains the tables of your database. If it doesn't, see the warning below.
 
 .. warning::
     
-    If you receive the following error message when trying to link with a connection string: 
+    When you link with a connection string, you may get the following error message: 
 
     .. image:: images/11aimms.png
         :align: center
+        :alt: Error message: The data source contains no tables or views.
 
     |
      
-    your connection string might be empty. Please check if ``ConnectionString`` parameter is empty by accessing its data (right click on its icon and choose :menuselection:`Data...`). It should be filled out with the following string:
+    In that case, the connection string may be empty. To check this, right-click the string parameter ``ConnectionString`` and choose :menuselection:`Data...`. It should contain the following string:
 
     .. code-block:: none
 
 
-        DRIVER={SQLite3 ODBC Driver};DATABASE=C:\Users\Arthur.AIMMS\Documents\SQLite\sqlite-dll-win64-x64-3150000\chinook.db;
+        DRIVER={SQLite3 ODBC Driver};DATABASE=C:\Data\chinook.db;
 
 Example Download
 -------------------
 
-You will need the SQLite ODBC driver to be installed to run this example, as described in `Install the SQLite driver`_:
+To run this example, first install the SQLite ODBC driver, as described in `Install the SQLite driver`_:
 
-:download:`Database read AIMMS example<model/databaseConnection.zip>`
+:download:`Database read aimms example<model/databaseConnection.zip>`
 
 .. note:: 
-    Please `tell us <https://community.aimms.com/aimms-developer-12/how-to-link-an-sqlite-database-to-a-project-47>`_ if you think this example could be improved !
-
-Conclusion
-----------
-
-In this article we installed the SQLite driver, and linked our SQLite database to an AIMMS database table identifier |db| that we now may further use in our AIMMS application. We presented 3 different ways to link the database, namely the ``.dsn`` file, the system ``.dsn`` file and the connection string. 
-We finally concluded by verifying that we were able to read our SQLite database through our AIMMS database table identifier.
+    To suggest an improvement to this example, reply to `the post about this article <https://community.aimms.com/aimms-developer-12/how-to-link-an-sqlite-database-to-a-project-47>`_ in the aimms Community.
 
 .. seealso::
 
@@ -248,4 +247,3 @@ We finally concluded by verifying that we were able to read our SQLite database 
     * :aimms:func:`SQLCreateConnectionString`  
     * `SQLite ODBC Driver <http://www.ch-werner.de/sqliteodbc/>`_
     * `SQLite Website <https://sqlite.org/index.html>`_
-
