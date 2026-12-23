@@ -2,7 +2,8 @@ Deploying
 ==========
 
 .. meta::
-   :description: Help and support with building models and developing apps in AIMMS IDE.
+   :description: Publish and run your aimms app on aimms Cloud: keep it responsive during a solve, schedule jobs, and exchange data between sessions.
+   :keywords: deployment, aimms Cloud, aimms PRO, solver session, data session, publish app, jobs, WebUI
 
 
 
