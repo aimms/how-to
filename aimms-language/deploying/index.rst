@@ -20,7 +20,6 @@ Deploying
    /articles/40/40-data-server-load-results
    /articles/305/305-number-of-solves
    /articles/35/35-web-ui-progress-window
-   /articles/155/155-Catering-unresponsive-server-unstable-connection
    /articles/36/36-intermediate-solution
    /articles/664/664-publish-run-delete
    /articles/535/535-waiting-for-sub-jobs-to-complete
