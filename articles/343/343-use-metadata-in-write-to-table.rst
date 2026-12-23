@@ -90,7 +90,7 @@ Based on the above example, we now introduce the following existing database ter
           Also, the key referenced may consist of multiple columns.
           In this article, we restrict ourselves to just a single column, and in the parent table that is the key column.
 
-When a customer is removed from the table ``Customers``, when there are still orders for that customer, we will get an inconsistency as well.
+Removing a customer from the table ``Customers`` while there are still orders for that customer also leads to an inconsistency.
 
 Given the above foreign constraints, there are at least two options available to the database when attempting to delete a customer with existing orders:
 
