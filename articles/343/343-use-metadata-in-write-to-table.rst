@@ -7,7 +7,7 @@ Write to a Database Efficiently
 
 This article explores a heuristic for writing to databases safely and efficiently.
 
-When AIMMS writes data to a database table, it uses structural information of the database table to determine a safe and efficient strategy for writing.
+When aimms writes data to a database table, it uses structural information of the database table to determine a safe and efficient strategy for writing.
 
 In this article we discuss:
 
@@ -41,6 +41,7 @@ This is represented in the following database schema.
 
 .. image:: images/343-database-schema.png
     :align: center
+    :alt: Database schema: the parent tables Customers and Products each have a one-to-many relationship with the child table Orders. The key of Orders is customerId, productId, and deliveryDate.
 
 As you can see from this schema, both a customer and a product have an ``Id``.  The table ``Orders`` refers to these ``Id`` s. In mathematics we have the following relations:
 
@@ -89,7 +90,7 @@ Based on the above example, we now introduce the following existing database ter
           Also, the key referenced may consist of multiple columns.
           In this article, we restrict ourselves to just a single column, and in the parent table that is the key column.
 
-When a customer is removed from the table ``Customers``, when there are still orders for that customer, we will get an inconsistency as well.
+Removing a customer from the table ``Customers`` while there are still orders for that customer also leads to an inconsistency.
 
 Given the above foreign constraints, there are at least two options available to the database when attempting to delete a customer with existing orders:
 
@@ -98,13 +99,13 @@ Given the above foreign constraints, there are at least two options available to
 #.  Realize that deletion, and delete the corresponding orders as well. 
     This is known as **cascading** deletes.
 
-.. tip:: It is generally considered to be good practice to enforce all Foreign Key relations; as it will enhance the quality of the data. Note that by enforcing these constraints in the database, any application that reads and modifies data in that database needs to adhere to these constraints. This is also true for AIMMS applications!
+.. tip:: It is generally considered to be good practice to enforce all Foreign Key relations; as it will enhance the quality of the data. Note that by enforcing these constraints in the database, any application that reads and modifies data in that database needs to adhere to these constraints. This is also true for aimms applications!
 
 
 Available Strategies
 --------------------
 
-An AIMMS ``write to table`` statement will delete, update and insert some rows in a database table.
+An aimms ``write to table`` statement will delete, update and insert some rows in a database table.
 This can be implemented using the SQL statements ``DELETE``, ``UPDATE``, and ``INSERT``. 
 
 A. Strategy A:
@@ -145,12 +146,12 @@ As an example, consider the operation to change the address of a customer, using
 
 When the table at hand is a parent table in a Foreign Key constraint, then the safe Strategy A is preferred. Otherwise, the efficient Strategy B is preferred. 
 
-AIMMS uses the knowledge of whether Foreign Keys are present or not based on the values of two options: ``Database_foreign_key_handling`` and ``Database_string_valued_foreign_keys``, according to the following table:
+aimms uses the knowledge of whether Foreign Keys are present or not based on the values of two options: ``Database_foreign_key_handling`` and ``Database_string_valued_foreign_keys``, according to the following table:
 
 
 
 .. csv-table:: Foreign key presence
-    :header: "Presence", "Strategy", "Advantage", "Consquence when assumption invalid"
+    :header: "Presence", "Strategy", "Advantage", "Consequence when assumption invalid"
     :widths: 8, 10, 10, 40
     
     "Yes", "A",  "Safe", "Less efficient strategy used"
@@ -167,9 +168,9 @@ When writing to a table it is important to know whether the table at hand is use
     
     * ``'check'`` The ODBC function `SQLForeignKeys <https://docs.microsoft.com/en-us/sql/odbc/reference/syntax/sqlforeignkeys-function>`_ is used to determine this.
 
-    * ``'ignore'`` AIMMS assumes that the table is not used as a parent table in a Foreign Key constraint.
+    * ``'ignore'`` aimms assumes that the table is not used as a parent table in a Foreign Key constraint.
 
-    * ``'assume'`` AIMMS assumes that the table is used as a parent table in a Foreign Key constraint.
+    * ``'assume'`` aimms assumes that the table is used as a parent table in a Foreign Key constraint.
     
     The default of the option ``database_foreign_key_handling`` is ``'check'``.
 
@@ -180,11 +181,11 @@ When writing to a table it is important to know whether the table at hand is use
 
     * ``'check'`` The ODBC function `SQLForeignKeys <https://docs.microsoft.com/en-us/sql/odbc/reference/syntax/sqlforeignkeys-function>`_ is used to determine this.
 
-    * ``'ignore'`` AIMMS assumes that the table is not used as a child table in a Foreign Key constraint.
+    * ``'ignore'`` aimms assumes that the table is not used as a child table in a Foreign Key constraint.
 
-    * ``'assume'`` AIMMS assumes that the table is used as a child table in a Foreign Key constraint.
+    * ``'assume'`` aimms assumes that the table is used as a child table in a Foreign Key constraint.
 
-    The default of the option ``database_foreign_key_handling`` is ``'check'`` up to AIMMS 4.73 and is ``'ignore'`` for AIMMS 4.74 and upwards.
+    The default of the option ``database_string_valued_foreign_keys`` is ``'ignore'``.
 
 
 Pros and Cons of the Setting 'check'
@@ -233,11 +234,16 @@ The "key data" are tables that correspond to the sets and one-dimensional parame
 *   Products
 
 When these tables have derived columns, they can also appear as child table in a Foreign Key.
-In our Customer-Order example, both tables ``Customers`` and ``Orders`` are key tables. 
-You may recall that in the Foreign Key of that example, ``Customers`` is the parent table, and ``Orders`` is the child table.
+In our example, the tables ``Customers`` and ``Products`` are key tables. 
+Both are parent tables of the table ``Orders``, which depends on them through its two foreign keys.
 
-When writing to these tables, it is important that data of other tables remain intact and that the writing operations succeed whenever possible. 
-This is achieved by setting the option ``Database_foreign_key_handling`` to ``'Assume'`` and therefore have the required safe writing strategy.
+Writing to a parent table can damage its child tables. 
+With Strategy B, the rows of ``Customers`` are first deleted and then inserted again. 
+Depending on the foreign key constraint, the database refuses that deletion, or it also deletes the orders of these customers. 
+In the second case, you write customers and lose orders.
+
+To avoid this, set the option ``Database_foreign_key_handling`` to ``'Assume'`` when you write to a key table. 
+aimms then uses the safe Strategy A, which leaves the rows in ``Orders`` that refer to existing customers and products intact.
 
 In our example, tables are best written to with the options ``Database_foreign_key_handling`` and ``Database_string_valued_foreign_keys`` set to ``'Assume'`` and ``'Ignore'`` respectively, as follows:
 
