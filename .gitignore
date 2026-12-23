@@ -72,3 +72,7 @@ Handouts/_build/
 # uv environment
 .venv/
 __pycache__/
+
+# Local database credentials of example models, not for git
+articles/343/model/dbsettings.txt
+articles/362/model/MySQL.credentials
